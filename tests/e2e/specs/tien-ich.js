@@ -7,7 +7,7 @@ const PHIEN_ADMIN_11 = path.join(__dirname, '..', 'test-results', 'phien-admin-1
 const PHIEN_CHUP = path.join(__dirname, '..', 'test-results', 'phien-chup.json');
 const PHIEN_NHAN_VIEN = path.join(__dirname, '..', 'test-results', 'phien-nhan-vien.json');
 const ANH = path.join(__dirname, '..', '..', '..', 'database', 'seed-images', 'iphone-15.webp');
-const THU_MUC_ANH = path.join(__dirname, '..', '..', '..', 'screenshots');
+const THU_MUC_ANH = process.env.THU_MUC_ANH || path.join(__dirname, '..', '..', '..', 'screenshots');
 
 async function dangNhap(page, tenDangNhap, matKhau = MAT_KHAU) {
   await page.goto('/quan-tri/dang-nhap');
