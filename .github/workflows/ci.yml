@@ -1,0 +1,60 @@
+name: Kiểm tra và đóng gói
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cu-phap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kiểm tra cú pháp PHP
+        run: find app database -name '*.php' -print0 | xargs -0 -n1 -P4 php -l | grep -v '^No syntax' && exit 1 || exit 0
+      - name: Kiểm tra cú pháp shell
+        run: for f in scripts/*.sh tests/tai/*.sh database/init/*.sh; do bash -n "$f"; done
+
+  kiem-thu:
+    needs: cu-phap
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: tests/e2e/package-lock.json
+      - name: Tạo cấu hình kiểm thử
+        run: |
+          cp .env.example .env
+          mkdir -p var
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            sed -i "s/^APP_VERSION=.*/APP_VERSION=${GITHUB_REF_NAME#v}/" .env
+          fi
+      - name: Build image và khởi động
+        run: docker compose up -d --build --wait
+      - name: Tạo bảng và nạp dữ liệu mẫu
+        run: |
+          set -a; . ./.env; set +a
+          docker compose exec -T -e DB_ROOT_PASSWORD app php bin/migrate.php
+          docker compose exec -T -e SEED_PASSWORD app php bin/seed.php
+      - name: Kiểm thử giao diện và bảo mật bằng Playwright
+        working-directory: tests/e2e
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          npm test
+      - name: Nhật ký khi lỗi
+        if: failure()
+        run: docker compose logs --tail 100
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anh-man-hinh
+          path: screenshots/
