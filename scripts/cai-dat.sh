@@ -23,6 +23,7 @@ main() {
     echo "COMPOSE_PROJECT_NAME=$TEN" >> "$VOLTA_HOME/.env"
     echo "Đã tạo $VOLTA_HOME/.env với mật khẩu ngẫu nhiên. Hãy sửa APP_URL và HTTP_BIND nếu cần."
   fi
+  [ -s "$VOLTA_HOME/var/lich-su-trien-khai.log" ] || touch "$VOLTA_HOME/var/bao-tri"
   for don_vi in "$VOLTA_HOME"/ma-nguon/ops/systemd/*; do
     sed -e "s#@HOME@#$VOLTA_HOME#g" -e "s#@TEN@#$TEN#g" "$don_vi" > "/etc/systemd/system/$TEN-$(basename "$don_vi")"
   done
