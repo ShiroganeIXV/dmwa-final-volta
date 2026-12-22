@@ -1,0 +1,13 @@
+.git
+.github
+.env
+.env.*
+node_modules
+tests
+screenshots
+bao-cao
+docs
+var
+backups
+tools
+*.md
