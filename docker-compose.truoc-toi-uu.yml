@@ -1,0 +1,8 @@
+services:
+  app:
+    volumes:
+      - ./tests/tai/tat-opcache.ini:/usr/local/etc/php/conf.d/zzz-tat-opcache.ini:ro
+  web:
+    volumes:
+      - /dev/null:/etc/nginx/toi-uu.conf
+      - /dev/null:/etc/nginx/tinh.inc

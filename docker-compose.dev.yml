@@ -1,0 +1,13 @@
+services:
+  db:
+    ports:
+      - "127.0.0.1:33090:3306"
+    networks: [noi_bo, bien]
+  app:
+    volumes:
+      - ./app:/var/www/app
+      - ./database:/var/www/database
+      - ./docker/app/php.dev.ini:/usr/local/etc/php/conf.d/zzz-dev.ini:ro
+  web:
+    volumes:
+      - ./app/public:/var/www/app/public:ro

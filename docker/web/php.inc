@@ -1,0 +1,10 @@
+fastcgi_pass app:9000;
+include fastcgi_params;
+fastcgi_param SCRIPT_FILENAME /var/www/app/public/index.php;
+fastcgi_param SCRIPT_NAME /index.php;
+fastcgi_param REMOTE_ADDR $remote_addr;
+fastcgi_param HTTPS $la_https if_not_empty;
+fastcgi_param HTTP_PROXY "";
+fastcgi_connect_timeout 3s;
+fastcgi_read_timeout 30s;
+fastcgi_hide_header X-Powered-By;
