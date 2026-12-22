@@ -1,0 +1,6 @@
+{
+  "name": "volta-e2e",
+  "private": true,
+  "scripts": { "test": "node node_modules/@playwright/test/cli.js test" },
+  "devDependencies": { "@playwright/test": "1.49.1" }
+}
