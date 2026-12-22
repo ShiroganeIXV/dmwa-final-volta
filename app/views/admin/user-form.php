@@ -1,5 +1,5 @@
 <?php $field = static fn (array $data): string => Volta\Core\View::capture('admin/field', $data + ['errors' => $errors]); $isNew = !$account['id']; ?>
-<div class="head"><h1><?= $isNew ? 'Thêm tài khoản' : 'Sửa tài khoản ' . e($account['username']) ?></h1><a href="/quan-tri/tai-khoan">Về danh sách</a></div>
+<div class="head"><h1><?= $isNew ? 'Thêm tài khoản' : 'Sửa tài khoản ' . e($account['username']) ?></h1><a class="back" href="/quan-tri/tai-khoan"><?= icon('arrow-left', 18) ?>Về danh sách</a></div>
 <form class="panel narrow" method="post" action="/quan-tri/tai-khoan/<?= (int) $account['id'] ?: 'them' ?>">
   <?= csrf_field() ?>
   <?php if ($isNew) { echo $field(['name' => 'username', 'label' => 'Tên đăng nhập', 'value' => $account['username'], 'attributes' => 'maxlength="40" autocomplete="off" required']); } ?>

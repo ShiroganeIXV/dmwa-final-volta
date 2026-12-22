@@ -12,7 +12,7 @@ use Volta\Services\ImageService;
 final class ProductController
 {
     private const PER_PAGE = 15;
-    private const BLANK = ['id' => 0, 'sku' => '', 'name' => '', 'category_id' => 0, 'description' => '', 'price' => '', 'stock' => '', 'low_stock_threshold' => 10, 'status' => 'active'];
+    private const BLANK = ['id' => 0, 'sku' => '', 'name' => '', 'category_id' => 0, 'description' => '', 'price' => '', 'stock' => '', 'low_stock_threshold' => 10, 'status' => 'active', 'specs' => '', 'is_featured' => 0];
 
     public function index(): void
     {
@@ -171,7 +171,14 @@ final class ProductController
             'stock' => $input->integer('stock', 'tồn kho', 0, 1_000_000),
             'low_stock_threshold' => $input->integer('low_stock_threshold', 'mức báo sắp hết', 0, 1_000_000),
             'status' => $input->choice('status', 'trạng thái', ['active', 'hidden']),
+            'specs' => $input->text('specs', 'thông số', 0, 5000),
+            'is_featured' => $input->raw('is_featured') === '1' ? 1 : 0,
         ];
+        foreach (array_filter(array_map('trim', preg_split('/\R/u', $data['specs']) ?: [])) as $line) {
+            if (!isset($input->errors['specs']) && !preg_match('/^[^:]+:\s*\S/u', $line)) {
+                $input->errors['specs'] = 'Mỗi dòng thông số cần theo dạng “Tên: giá trị”. Xem lại dòng “' . mb_substr($line, 0, 40) . '”.';
+            }
+        }
         if (!isset($input->errors['sku']) && !preg_match('/^[A-Z0-9-]+$/', $data['sku'])) {
             $input->errors['sku'] = 'Mã sản phẩm chỉ gồm chữ không dấu, số và dấu gạch ngang.';
         } elseif (!isset($input->errors['sku']) && ProductRepository::skuExists($data['sku'], $exceptId)) {
@@ -200,7 +207,7 @@ final class ProductController
 
     private static function describeChanges(array $before, array $after, int $newImages): string
     {
-        $labels = ['sku' => 'mã', 'name' => 'tên', 'category_id' => 'danh mục', 'price' => 'giá', 'stock' => 'tồn kho', 'low_stock_threshold' => 'mức báo sắp hết', 'status' => 'trạng thái'];
+        $labels = ['sku' => 'mã', 'name' => 'tên', 'category_id' => 'danh mục', 'price' => 'giá', 'stock' => 'tồn kho', 'low_stock_threshold' => 'mức báo sắp hết', 'status' => 'trạng thái', 'is_featured' => 'nổi bật'];
         $changes = [];
         foreach ($labels as $field => $label) {
             if ((string) $before[$field] !== (string) $after[$field]) {
@@ -209,6 +216,9 @@ final class ProductController
         }
         if ($before['description'] !== $after['description']) {
             $changes[] = 'mô tả';
+        }
+        if (trim((string) $before['specs']) !== $after['specs']) {
+            $changes[] = 'thông số';
         }
         if ($newImages) {
             $changes[] = "thêm $newImages ảnh";

@@ -13,9 +13,15 @@ final class ShopController
 
     public function home(): void
     {
+        $categories = CategoryRepository::publicList();
+        $shelves = [];
+        foreach (array_slice(array_filter($categories, static fn (array $c): bool => (int) $c['product_count'] >= 5), 0, 5) as $category) {
+            $shelves[] = ['category' => $category, 'items' => ProductRepository::search(['category_id' => $category['id'], 'sort' => 'moi-cap-nhat'], 1, 5, true)['items']];
+        }
         View::render('shop/home', [
             'title' => 'Volta, cửa hàng thiết bị điện tử',
-            'categories' => CategoryRepository::publicList(),
+            'categories' => $categories, 'shelves' => $shelves,
+            'featured' => ProductRepository::featured(6),
             'latest' => ProductRepository::search(['sort' => 'moi-cap-nhat'], 1, 8, true),
         ]);
     }

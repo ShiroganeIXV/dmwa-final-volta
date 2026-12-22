@@ -1,4 +1,4 @@
-<div class="head"><h1>Tài khoản</h1><a class="btn" href="/quan-tri/tai-khoan/them">Thêm tài khoản</a></div>
+<div class="head"><h1>Tài khoản</h1><a class="btn" href="/quan-tri/tai-khoan/them"><?= icon('plus', 18) ?>Thêm tài khoản</a></div>
 <div class="scroll"><table>
   <thead><tr><th>Tên đăng nhập</th><th>Họ tên</th><th>Email</th><th>Vai trò</th><th>Tình trạng</th><th>Đăng nhập gần nhất</th><th>Thao tác</th></tr></thead>
   <tbody><?php foreach ($users as $row): ?><tr>

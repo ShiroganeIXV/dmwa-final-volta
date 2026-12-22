@@ -16,7 +16,7 @@ final class ProductRepository
         'gia-giam' => 'p.price DESC, p.id DESC',
     ];
 
-    private const LIST_COLUMNS = 'p.id, p.sku, p.name, p.slug, p.price, p.stock, p.low_stock_threshold, p.status, p.created_at, p.updated_at,
+    private const LIST_COLUMNS = 'p.id, p.sku, p.name, p.slug, p.price, p.stock, p.low_stock_threshold, p.status, p.specs, p.is_featured, p.created_at, p.updated_at,
         c.name AS category_name, c.slug AS category_slug, i.file_name AS image';
 
     private const LIST_JOINS = 'FROM products p
@@ -37,6 +37,12 @@ final class ProductRepository
         };
         $cacheable = $publicOnly && ($filters['q'] ?? '') === '' && empty($filters['min']) && empty($filters['max']);
         return $cacheable ? Cache::remember('list:' . json_encode([$filters, $page, $perPage]), $load) : $load();
+    }
+
+    public static function featured(int $limit): array
+    {
+        return Cache::remember("featured:$limit", static fn (): array => Db::all('SELECT ' . self::LIST_COLUMNS . ' ' . self::LIST_JOINS . "
+            WHERE p.is_featured = 1 AND p.status = 'active' AND i.id IS NOT NULL ORDER BY p.category_id, p.id LIMIT $limit"));
     }
 
     private static function conditions(array $filters, bool $publicOnly): array
@@ -95,7 +101,7 @@ final class ProductRepository
             if ($product) {
                 $product['images'] = self::images((int) $product['id']);
                 $product['related'] = Db::all('SELECT ' . self::LIST_COLUMNS . ' ' . self::LIST_JOINS . "
-                    WHERE p.category_id = ? AND p.status = 'active' AND p.id <> ? ORDER BY p.updated_at DESC, p.id DESC LIMIT 4", [$product['category_id'], $product['id']]);
+                    WHERE p.category_id = ? AND p.status = 'active' AND p.id <> ? ORDER BY p.updated_at DESC, p.id DESC LIMIT 5", [$product['category_id'], $product['id']]);
             }
             return $product;
         });
@@ -119,16 +125,16 @@ final class ProductRepository
     public static function create(array $data): int
     {
         return Db::insert(
-            'INSERT INTO products (sku, name, slug, category_id, description, price, stock, low_stock_threshold, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
-            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['low_stock_threshold'], $data['status']]
+            'INSERT INTO products (sku, name, slug, category_id, description, price, stock, low_stock_threshold, status, specs, is_featured) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['low_stock_threshold'], $data['status'], $data['specs'], $data['is_featured']]
         );
     }
 
     public static function update(int $id, array $data): void
     {
         Db::run(
-            'UPDATE products SET sku = ?, name = ?, slug = ?, category_id = ?, description = ?, price = ?, stock = ?, low_stock_threshold = ?, status = ?, updated_at = NOW() WHERE id = ?',
-            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['low_stock_threshold'], $data['status'], $id]
+            'UPDATE products SET sku = ?, name = ?, slug = ?, category_id = ?, description = ?, price = ?, stock = ?, low_stock_threshold = ?, status = ?, specs = ?, is_featured = ?, updated_at = NOW() WHERE id = ?',
+            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['low_stock_threshold'], $data['status'], $data['specs'], $data['is_featured'], $id]
         );
     }
 

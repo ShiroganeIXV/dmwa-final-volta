@@ -1,0 +1,116 @@
+DT|141651|iPhone 18 Pro 256GB
+DT|141654|iPhone 18 Pro Max 256GB
+DT|112580|iPhone 17 256GB
+DT|112586|iPhone 17 Pro 256GB
+DT|112584|iPhone Air 256GB
+DT|100812|iPhone 16e 128GB
+DT|43152|iPhone 15 128GB
+DT|125121|Samsung Galaxy S26 Ultra 256GB
+DT|125096|Samsung Galaxy S26 256GB
+DT|84109|Samsung Galaxy S25 Ultra 256GB
+DT|84111|Samsung Galaxy S25 FE 128GB
+DT|137019|Samsung Galaxy Z Fold8 256GB
+DT|137040|Samsung Galaxy Z Flip8 256GB
+DT|126024|Samsung Galaxy A57 128GB
+DT|124254|OPPO Find X10 256GB
+DT|140055|OPPO Find X10 Pro Max 512GB
+DT|128180|Xiaomi 17T Pro 512GB
+DT|135321|Xiaomi Redmi Note 17 Pro Max 512GB
+DT|132812|Xiaomi POCO F9 Ultra 256GB
+DT|137089|Sony Xperia 1 VIII 256GB
+LT|125698|MacBook Air M5 13 inch
+LT|125874|MacBook Neo 13 inch
+LT|146318|MacBook Pro 14 inch M6
+LT|125750|MacBook Pro 16 inch M5 Max
+LT|137232|ASUS Zenbook 14 UX3405CA
+LT|139037|ASUS Vivobook 14 X1407CA
+LT|131476|ASUS TUF Gaming A15 FA506NCG
+LT|135170|Dell 14 DC14250
+LT|121562|Dell 15 DC15250
+LT|110161|HP OmniBook 5 AI 16
+LT|126343|HP Victus 15
+LT|144019|Lenovo LOQ 15IRH11E
+LT|132661|Lenovo Yoga Slim 7 14
+LT|138964|Lenovo ThinkPad E16 Gen 3
+LT|131928|Acer Predator Helios Neo 16S
+LT|116688|MSI Cyborg 15 A13UC
+MB|101619|iPad A16 128GB
+MB|125581|iPad Air 11 inch M4 128GB
+MB|45060|iPad mini 7 128GB
+MB|115959|iPad Pro 11 inch M5 256GB
+MB|143002|Samsung Galaxy Tab S12 Ultra 256GB
+MB|112268|Samsung Galaxy Tab S11 128GB
+MB|104324|Samsung Galaxy Tab S10 FE 128GB
+MB|110950|Samsung Galaxy Tab A11 64GB
+MB|121955|Xiaomi Pad 8 128GB
+MB|112015|Xiaomi Pad Mini 256GB
+MB|127766|Lenovo Legion Tab Gen 5 256GB
+MB|115737|Lenovo Yoga Tab 256GB
+MB|127182|Huawei MatePad 11.5 S 256GB
+MB|118249|HONOR Pad 10 256GB
+DH|141656|Apple Watch Series 12 42mm
+DH|141661|Apple Watch Ultra 4 49mm
+DH|112721|Apple Watch SE 3 40mm
+DH|136332|Samsung Galaxy Watch9 40mm
+DH|97475|Samsung Galaxy Watch Ultra2
+DH|105887|Samsung Galaxy Watch8 Classic 46mm
+DH|78315|Garmin Forerunner 165
+DH|106324|Garmin Forerunner 970
+DH|89661|Garmin Fenix 8 47mm
+DH|141523|Huawei Watch GT7 46mm
+DH|131429|Huawei Watch Fit 5 Pro
+DH|127795|Xiaomi Watch S5
+DH|141527|Xiaomi Mi Band 11
+DH|106541|Amazfit T-Rex 3 Pro
+AT|112582|Apple AirPods Pro 3
+AT|42499|Apple AirPods 4
+AT|127021|Apple AirPods Max 2
+AT|58850|Sony WH-1000XM6
+AT|97714|Samsung Galaxy Buds 4 Pro
+AT|108078|Bose QuietComfort Ultra Earbuds
+AT|42485|Marshall Major 5
+AT|55556|Anker Soundcore Liberty 4 NC
+AT|42523|Loa JBL Flip 7
+AT|42483|Loa JBL Charge 6
+AT|42924|Loa Marshall Acton III
+AT|101609|Loa Harman Kardon Aura Studio 5
+AT|92407|Loa Bose SoundLink Flex 2
+MA|78226|Canon EOS R50 kèm ống kính 18-45mm
+MA|86275|Canon EOS R8
+MA|117567|Canon EOS R6 Mark III
+MA|104437|Canon PowerShot V1
+MA|102058|Sony Alpha 6700
+MA|85184|Sony Alpha 7 IV
+MA|87963|Sony ZV-E10 II
+MA|118357|Fujifilm X100VI
+MA|91045|Fujifilm X-T5
+MA|114771|Fujifilm X-M5
+MA|114707|Ricoh GR IV
+MA|64352|Fujifilm Instax Mini Evo
+MA|71385|DJI Osmo Pocket 3
+MA|87608|GoPro Hero 13 Black
+MA|78144|Insta360 X4
+TM|126702|Robot hút bụi Dreame X60 Ultra
+TM|135050|Robot hút bụi Roborock Qrevo 2 Pro
+TM|112213|Robot hút bụi Ecovacs X11 OmniCyclone
+TM|127292|Robot hút bụi Xiaomi H50
+TM|128660|Robot hút bụi DJI ROMO S
+TM|109838|Robot hút bụi Eufy Omni E28
+TM|113622|Camera EZVIZ C6N G1 8MP
+TM|87199|Camera Imou A52P 5MP
+TM|89086|Camera TP-Link Tapo C212
+TM|78320|Camera ngoài trời EZVIZ H9C 10MP
+TM|78476|Máy lọc không khí Levoit Core 600S
+GM|70923|Sony PlayStation 5 Slim
+GM|111558|ASUS ROG Xbox Ally X
+GM|105601|MSI Claw 8 AI Plus
+GM|115142|MSI Claw A8
+GM|145477|Tay cầm IINE Hecate L1261
+GM|145444|Tay cầm IINE Astraea L1260
+GM|140050|Tay cầm IINE Athena L969
+GM|145355|Tay cầm IINE Retro Chronos L1194
+GM|77808|Tay cầm Dareu H101X
+GM|130100|Tay cầm Dareu H102
+GM|77773|Tay cầm Dareu H105
+GM|111291|Tay cầm Rapoo V610M
+GM|98168|Tay cầm Rapoo V600SE

@@ -3,7 +3,7 @@ $field = static fn (array $data): string => Volta\Core\View::capture('admin/fiel
 $options = ['' => 'Chọn danh mục'] + array_column($categories, 'name', 'id');
 $id = (int) $product['id'];
 ?>
-<div class="head"><h1><?= $id ? e($product['name']) : 'Thêm sản phẩm' ?></h1><a href="/quan-tri/san-pham">Về danh sách</a></div>
+<div class="head"><h1><?= $id ? e($product['name']) : 'Thêm sản phẩm' ?></h1><a class="back" href="/quan-tri/san-pham"><?= icon('arrow-left', 18) ?>Về danh sách</a></div>
 <div class="two">
 <form class="panel" method="post" enctype="multipart/form-data" action="/quan-tri/san-pham/<?= $id ?: 'them' ?>">
   <?= csrf_field() ?>
@@ -13,6 +13,7 @@ $id = (int) $product['id'];
   </div>
   <?= $field(['name' => 'name', 'label' => 'Tên sản phẩm', 'value' => $product['name'], 'attributes' => 'maxlength="180" required']) ?>
   <?= $field(['name' => 'description', 'label' => 'Mô tả', 'type' => 'textarea', 'value' => $product['description'], 'attributes' => 'maxlength="5000" required']) ?>
+  <?= $field(['name' => 'specs', 'label' => 'Thông số kỹ thuật', 'type' => 'textarea', 'value' => $product['specs'], 'hint' => 'Mỗi dòng một thông số theo dạng “Tên: giá trị”. Các dòng đầu, nếu ngắn, hiện ở thẻ sản phẩm.', 'attributes' => 'maxlength="5000"']) ?>
   <div class="pair">
     <?= $field(['name' => 'price', 'label' => 'Giá bán (đ)', 'type' => 'number', 'value' => $product['price'], 'attributes' => 'min="1000" step="1" required']) ?>
     <?= $field(['name' => 'stock', 'label' => 'Tồn kho', 'type' => 'number', 'value' => $product['stock'], 'attributes' => 'min="0" step="1" required']) ?>
@@ -21,6 +22,7 @@ $id = (int) $product['id'];
   <?= $field(['name' => 'low_stock_threshold', 'label' => 'Báo sắp hết khi còn', 'type' => 'number', 'value' => $product['low_stock_threshold'], 'attributes' => 'min="0" step="1" required']) ?>
   <?= $field(['name' => 'status', 'label' => 'Trạng thái', 'type' => 'select', 'options' => ['active' => 'Đang bán', 'hidden' => 'Đang ẩn'], 'value' => $product['status']]) ?>
   </div>
+  <label class="check"><input type="checkbox" name="is_featured" value="1" <?= (int) $product['is_featured'] ? 'checked' : '' ?>>Bày ở kệ hàng đầu trang chủ</label>
   <div class="field">
     <label for="images">Thêm ảnh</label>
     <input id="images" name="images[]" type="file" accept="image/jpeg,image/png,image/webp" multiple>

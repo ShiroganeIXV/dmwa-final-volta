@@ -5,7 +5,7 @@
 *.md
 !README.md
 *.txt
-!tools/du-lieu/san-pham.txt
+!tools/du-lieu/*.txt
 !robots.txt
 *.docx
 *.doc

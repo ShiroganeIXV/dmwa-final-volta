@@ -1,1146 +1,1780 @@
 [
  {
-  "title": "IPhone 11",
-  "name": "iPhone 11 128GB",
-  "price": 9990000,
-  "desc": "Màn hình Liquid Retina 6,1 inch, chip Apple A13 Bionic, cụm camera kép 12 MP.",
   "cat": "DT",
-  "image": "iphone-11.webp",
-  "credit": "TheGoldenBox",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_11_Green.svg"
+  "name": "iPhone 18 Pro 256GB",
+  "price": 38690000,
+  "desc": "iPhone 18 Pro 256GB là điện thoại thông minh. Thông số chính: màn hình 6.3 inch, bộ nhớ 256 GB, chip A20 Pro, pin Lithium-ion tích hợp, tần số quét 120Hz.",
+  "specs": "Màn hình: 6.3 inch\nBộ nhớ: 256 GB\nChip: A20 Pro\nPin: Lithium-ion tích hợp\nCamera sau: 48 MP Fusion Main, f/1,48 / f/1,8 / f/2,8 / f/4,0; 48 MP Fusion Ultra Wide, f/2,2\nCamera trước: 18 MP Center Stage; f/1,9 Tự động lấy nét theo pha Focus Pixels\nTần số quét: 120Hz\nCông nghệ màn hình: Super Retina XDR\nĐộ phân giải: 2622 x 1206 pixels\nSạc: Nhanh 50% trong khoảng 15 phút với bộ tiếp hợp từ 60W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68, chống nước ở độ sâu tối đa 6 mét trong tối đa 30 phút\nMạng: 5G\nSIM: Nano-SIM + eSIM\nHệ điều hành: iOS 27\nKích thước: 150 × 71,9 × 8,75 mm\nKhối lượng: 211 g",
+  "featured": false,
+  "images": [
+   "iphone-18-pro-141651-1.webp",
+   "iphone-18-pro-141651-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-18-pro.html"
  },
  {
-  "title": "IPhone 12",
-  "name": "iPhone 12 128GB",
-  "price": 11990000,
-  "desc": "Màn hình OLED 6,1 inch, chip Apple A14 Bionic, hỗ trợ mạng 5G và sạc MagSafe.",
   "cat": "DT",
-  "image": "iphone-12.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_12_Blue.svg"
+  "name": "iPhone 18 Pro Max 256GB",
+  "price": 41290000,
+  "desc": "iPhone 18 Pro Max 256GB là điện thoại thông minh. Thông số chính: màn hình 6.9 inch, bộ nhớ 256 GB, chip Apple A20 Pro, pin Lithium-ion tích hợp, tần số quét 120Hz.",
+  "specs": "Màn hình: 6.9 inch\nBộ nhớ: 256 GB\nChip: Apple A20 Pro\nPin: Lithium-ion tích hợp\nCamera sau: 48 MP Fusion Main, f/1,48 / f/1,8 / f/2,8 / f/4,0; 48 MP Fusion Ultra Wide, f/2,2\nCamera trước: 18 MP Center Stage, f/1,9; Tự động lấy nét theo pha Focus Pixels\nTần số quét: 120Hz\nCông nghệ màn hình: Super Retina XDR\nĐộ phân giải: 2868 x 1320 pixels\nSạc: Nhanh 50% trong khoảng 15 phút với bộ tiếp hợp từ 60W hỗ trợ Cung Cấp Điện Áp Linh Hoạt\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: Nano-SIM + eSIM\nHệ điều hành: iOS 27\nKích thước: 163,4 x 78 x 8,75 mm\nKhối lượng: 249 g",
+  "featured": false,
+  "images": [
+   "iphone-18-pro-max-141654-1.webp",
+   "iphone-18-pro-max-141654-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-18-pro-max.html"
  },
  {
-  "title": "IPhone 13",
-  "name": "iPhone 13 128GB",
-  "price": 13490000,
-  "desc": "Màn hình OLED 6,1 inch, chip Apple A15 Bionic, camera kép đặt chéo.",
   "cat": "DT",
-  "image": "iphone-13.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_13_vector.svg"
+  "name": "iPhone 17 256GB",
+  "price": 28290000,
+  "desc": "iPhone 17 256GB là điện thoại thông minh. Thông số chính: màn hình 6.3 inch, bộ nhớ 256 GB, chip Apple A19, pin Xem video: 30 giờ; Xem video trực tuyến: 27 giờ, camera trước 18MP Center Stage, f/1.9, PDAF.",
+  "specs": "Màn hình: 6.3 inch\nBộ nhớ: 256 GB\nChip: Apple A19\nPin: Xem video: 30 giờ; Xem video trực tuyến: 27 giờ\nCamera sau: 48MP Fusion Main f/1.6 OIS; 12MP Tele 2x f/1.6 OIS; 48MP Ultra Wide f/2.2 120°\nCamera trước: 18MP Center Stage, f/1.9, PDAF\nTần số quét: 120Hz\nCông nghệ màn hình: Super Retina XDR OLED\nĐộ phân giải: 2622 x 1206 pixels\nSạc: Không dây MagSafe 25W; Sạc không dây Qi2 25W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68; Chống nước tối đa 6m trong 30 phút\nMạng: 5G\nSIM: Kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim\nHệ điều hành: iOS 26\nKích thước: 149.6 × 71.5 × 7.95 mm\nKhối lượng: 177 g",
+  "featured": false,
+  "images": [
+   "iphone-17-256gb-112580-1.webp",
+   "iphone-17-256gb-112580-2.webp",
+   "iphone-17-256gb-112580-3.webp",
+   "iphone-17-256gb-112580-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-17-256gb.html"
  },
  {
-  "title": "IPhone 14",
-  "name": "iPhone 14 128GB",
-  "price": 15990000,
-  "desc": "Màn hình OLED 6,1 inch, chip Apple A15 Bionic, có tính năng phát hiện va chạm.",
   "cat": "DT",
-  "image": "iphone-14.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_14_vector.svg"
+  "name": "iPhone 17 Pro 256GB",
+  "price": 31990000,
+  "desc": "iPhone 17 Pro 256GB là điện thoại thông minh. Thông số chính: màn hình 6.3 inch, bộ nhớ 256 GB, chip A19 Pro, camera trước Camera 18MP Center Stage Khẩu độ ƒ/1.9, tần số quét 120Hz.",
+  "specs": "Màn hình: 6.3 inch\nBộ nhớ: 256 GB\nChip: A19 Pro\nCamera sau: Chính: 48MP khẩu độ ƒ/1.6 OIS hỗ trợ chụp 24MP hoặc 48MP; Góc Siêu Rộng: 48MP khẩu độ ƒ/2.2 góc nhìn 120°\nCamera trước: Camera 18MP Center Stage Khẩu độ ƒ/1.9\nTần số quét: 120Hz\nCông nghệ màn hình: Super Retina XDR\nĐộ phân giải: 2622 x 1206 pixels\nSạc: Không dây MagSafe lên đến 25W; Sạc không dây Qi2 lên đến 25W\nCổng sạc: USB Type-C\nKháng nước, bụi: Đạt mức IP68 (chống nước ở độ sâu tối đa 6 mét trong vòng tối đa 30 phút) theo tiêu chuẩn IEC 60529\nSIM: Kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim\nHệ điều hành: iOS 26\nKích thước: 150 x 71.9 x 8.75 mm\nKhối lượng: 204 g",
+  "featured": false,
+  "images": [
+   "iphone-17-pro-112586-1.webp",
+   "iphone-17-pro-112586-2.webp",
+   "iphone-17-pro-112586-3.webp",
+   "iphone-17-pro-112586-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-17-pro.html"
  },
  {
-  "title": "IPhone 14 Pro",
-  "name": "iPhone 14 Pro 256GB",
-  "price": 22990000,
-  "desc": "Dynamic Island, màn hình 120 Hz, chip Apple A16 Bionic, camera chính 48 MP.",
   "cat": "DT",
-  "image": "iphone-14-pro.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_14_Pro_vector.svg"
- },
- {
-  "title": "IPhone 15",
-  "name": "iPhone 15 128GB",
-  "price": 18990000,
-  "desc": "Cổng USB-C, Dynamic Island, chip Apple A16 Bionic, camera chính 48 MP.",
-  "cat": "DT",
-  "image": "iphone-15.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Vector.svg"
- },
- {
-  "title": "IPhone 15 Pro",
-  "name": "iPhone 15 Pro 256GB",
-  "price": 25990000,
-  "desc": "Khung titan, chip Apple A17 Pro, nút Tác vụ, màn hình 120 Hz.",
-  "cat": "DT",
-  "image": "iphone-15-pro.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Vector.svg"
- },
- {
-  "title": "IPhone 16",
-  "name": "iPhone 16 128GB",
-  "price": 21490000,
-  "desc": "Chip Apple A18, nút Điều khiển camera, màn hình OLED 6,1 inch.",
-  "cat": "DT",
-  "image": "iphone-16.webp",
-  "credit": "Rafael Fernandez",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Vector.svg"
- },
- {
-  "title": "IPhone SE (3rd generation)",
-  "name": "iPhone SE 2022 64GB",
-  "price": 8490000,
-  "desc": "Màn hình 4,7 inch, Touch ID, chip Apple A15 Bionic.",
-  "cat": "DT",
-  "image": "iphone-se-3rd-generation.webp",
-  "credit": "TheGoldenBox",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPhone_SE_(2nd_generation)_white_vector.svg"
- },
- {
-  "title": "Samsung Galaxy S21",
-  "name": "Samsung Galaxy S21 128GB",
-  "price": 8990000,
-  "desc": "Màn hình 6,2 inch 120 Hz, cụm ba camera, hỗ trợ 5G.",
-  "cat": "DT",
-  "image": "samsung-galaxy-s21.webp",
-  "credit": "Marcusph",
-  "license": "CC BY 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:GalaxyS21.png"
- },
- {
-  "title": "Samsung Galaxy S22",
-  "name": "Samsung Galaxy S22 128GB",
-  "price": 10990000,
-  "desc": "Màn hình 6,1 inch 120 Hz, camera chính 50 MP, khung nhôm.",
-  "cat": "DT",
-  "image": "samsung-galaxy-s22.webp",
-  "credit": "C4UNTRYB4LL193",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:SamsungGalaxyS22Series.png"
- },
- {
-  "title": "Samsung Galaxy S23",
-  "name": "Samsung Galaxy S23 128GB",
-  "price": 14490000,
-  "desc": "Snapdragon 8 Gen 2, màn hình 6,1 inch 120 Hz, camera chính 50 MP.",
-  "cat": "DT",
-  "image": "samsung-galaxy-s23.webp",
-  "credit": "Hajoon0102",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Galaxy_S23.png"
- },
- {
-  "title": "Samsung Galaxy S24",
-  "name": "Samsung Galaxy S24 256GB",
-  "price": 18490000,
-  "desc": "Bộ tính năng Galaxy AI, màn hình 6,2 inch 120 Hz, camera chính 50 MP.",
-  "cat": "DT",
-  "image": "samsung-galaxy-s24.webp",
-  "credit": "C.Stadler/Bwag",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG"
- },
- {
-  "title": "Samsung Galaxy Z Flip 5",
-  "name": "Samsung Galaxy Z Flip5 256GB",
-  "price": 16990000,
-  "desc": "Điện thoại gập vỏ sò, màn hình phụ 3,4 inch, Snapdragon 8 Gen 2.",
-  "cat": "DT",
-  "image": "samsung-galaxy-z-flip-5.webp",
-  "credit": "Vosveteit",
-  "license": "CC BY 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung-Galaxy-Z-Flip-5_vonkajsi-displej.jpg"
- },
- {
-  "title": "Samsung Galaxy Z Fold 5",
-  "name": "Samsung Galaxy Z Fold5 256GB",
-  "price": 29990000,
-  "desc": "Màn hình gập 7,6 inch, Snapdragon 8 Gen 2, hỗ trợ bút S Pen.",
-  "cat": "DT",
-  "image": "samsung-galaxy-z-fold-5.webp",
-  "credit": "Vasonesiku",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Fold_5.jpg"
- },
- {
-  "title": "Nothing Phone 1",
-  "name": "Nothing Phone (1) 256GB",
-  "price": 7990000,
-  "desc": "Mặt lưng trong suốt với đèn Glyph, màn hình OLED 120 Hz.",
-  "cat": "DT",
-  "image": "nothing-phone-1.webp",
-  "credit": "Raju",
-  "license": "CC BY 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Nothing_phone(1)_White_(back).svg"
- },
- {
-  "title": "Xiaomi Mi 11",
-  "name": "Xiaomi Mi 11 256GB",
-  "price": 9290000,
-  "desc": "Snapdragon 888, camera chính 108 MP, màn hình AMOLED 120 Hz.",
-  "cat": "DT",
-  "image": "xiaomi-mi-11.webp",
-  "credit": "30000lightyears",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_11_front.jpg"
- },
- {
-  "title": "OnePlus 9",
-  "name": "OnePlus 9 128GB",
-  "price": 8790000,
-  "desc": "Snapdragon 888, camera tinh chỉnh cùng Hasselblad, sạc nhanh 65 W.",
-  "cat": "DT",
-  "image": "oneplus-9.webp",
-  "credit": "金琛玮",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:OnePlus_9_Pro_Camera_Module_with_Hasselblad_logo.jpg"
- },
- {
-  "title": "Fairphone 4",
-  "name": "Fairphone 4 256GB",
-  "price": 11490000,
-  "desc": "Thiết kế mô-đun dễ tự thay pin và linh kiện, hỗ trợ 5G.",
-  "cat": "DT",
-  "image": "fairphone-4.webp",
-  "credit": "Fairphone",
-  "license": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Flat_UI_Speckle_(51534331732).png"
- },
- {
-  "title": "MacBook Pro (Apple silicon)",
-  "name": "MacBook Pro 14 inch 512GB",
-  "price": 42990000,
-  "desc": "Màn hình Liquid Retina XDR, chip Apple silicon, cổng HDMI và khe thẻ SD.",
-  "cat": "LT",
-  "image": "macbook-pro-apple-silicon.webp",
-  "credit": "EvanTech10",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_14%22_PROLED_Silver_(Screen_On).png"
- },
- {
-  "title": "ThinkPad X1 Carbon",
-  "name": "Lenovo ThinkPad X1 Carbon",
-  "price": 36990000,
-  "desc": "Khung sợi carbon nhẹ, bàn phím TrackPoint, dành cho doanh nhân.",
-  "cat": "LT",
-  "image": "thinkpad-x1-carbon.webp",
-  "credit": "Intel Free Press",
-  "license": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_X1_Ultrabook.jpg"
- },
- {
-  "title": "ThinkPad T series",
-  "name": "Lenovo ThinkPad T14",
-  "price": 24490000,
-  "desc": "Dòng máy văn phòng bền bỉ, bàn phím có TrackPoint, dễ nâng cấp.",
-  "cat": "LT",
-  "image": "thinkpad-t-series.webp",
-  "credit": "Edvard10",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:ThinkPad_T14.jpg"
- },
- {
-  "title": "ThinkPad X series",
-  "name": "Lenovo ThinkPad X13",
-  "price": 22990000,
-  "desc": "Máy nhỏ gọn cho người hay di chuyển, bàn phím có TrackPoint.",
-  "cat": "LT",
-  "image": "thinkpad-x-series.webp",
-  "credit": "Robert Kloosterhuis",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:ThinkPad_X220.jpg"
- },
- {
-  "title": "Dell XPS",
-  "name": "Dell XPS 13",
-  "price": 33990000,
-  "desc": "Viền màn hình mỏng, vỏ nhôm, thiết kế gọn nhẹ.",
-  "cat": "LT",
-  "image": "dell-xps.webp",
-  "credit": "Tinh tế Photo",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:DELL_XPS_13_and_15_(37080596413).jpg"
- },
- {
-  "title": "Dell Latitude",
-  "name": "Dell Latitude 14",
-  "price": 21990000,
-  "desc": "Dòng máy doanh nghiệp, nhiều cổng kết nối, dễ quản lý tập trung.",
-  "cat": "LT",
-  "image": "dell-latitude.webp",
-  "credit": "PolarisLakewell",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Dell_Latitude_E6540.jpg"
- },
- {
-  "title": "Dell Inspiron",
-  "name": "Dell Inspiron 15",
-  "price": 15990000,
-  "desc": "Máy phổ thông cho học tập và công việc hằng ngày.",
-  "cat": "LT",
-  "image": "dell-inspiron.webp",
-  "credit": "User Danielm on nl.wikipedia",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Dell_inspiron.jpg"
- },
- {
-  "title": "Surface Laptop Go",
-  "name": "Microsoft Surface Laptop Go",
-  "price": 14990000,
-  "desc": "Màn hình cảm ứng 12,4 inch, gọn nhẹ cho học sinh sinh viên.",
-  "cat": "LT",
-  "image": "surface-laptop-go.webp",
-  "credit": "Ckazemi",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:A_platinum_Microsoft_Surface_Laptop_Go.jpg"
- },
- {
-  "title": "Surface Book 2",
-  "name": "Microsoft Surface Book 2",
+  "name": "iPhone Air 256GB",
   "price": 23990000,
-  "desc": "Màn hình tháo rời dùng như máy tính bảng, hỗ trợ bút cảm ứng.",
-  "cat": "LT",
-  "image": "surface-book-2.webp",
-  "credit": "Tinh tế Photo",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Book_2_-_Top_(38828932021).jpg"
+  "desc": "iPhone Air 256GB là điện thoại thông minh. Thông số chính: màn hình 6.5 inch, bộ nhớ 256 GB, chip A19 Pro, pin Xem video: 27 giờ; Xem video trực tuyến: 22 giờ, camera sau 48MP Fusion Main f/1.6.",
+  "specs": "Màn hình: 6.5 inch\nBộ nhớ: 256 GB\nChip: A19 Pro\nPin: Xem video: 27 giờ; Xem video trực tuyến: 22 giờ\nCamera sau: 48MP Fusion Main f/1.6\nCamera trước: 18MP Center Stage f/1.6\nTần số quét: 120Hz\nCông nghệ màn hình: Super Retina XDR\nĐộ phân giải: 2736 x 1260 pixels\nSạc: Không dây MagSafe 20W; Sạc không dây Qi2 20W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68; Chống nước tối đa 6m trong 30 phút\nMạng: 5G\nSIM: 2 eSIM\nHệ điều hành: iOS 26\nKích thước: 156.2 × 74.7 × 5.6 mm\nKhối lượng: 165 g",
+  "featured": false,
+  "images": [
+   "iphone-air-256gb-112584-1.webp",
+   "iphone-air-256gb-112584-2.webp",
+   "iphone-air-256gb-112584-3.webp",
+   "iphone-air-256gb-112584-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-air-256gb.html"
  },
  {
-  "title": "HP EliteBook",
-  "name": "HP EliteBook 840",
-  "price": 25990000,
-  "desc": "Dòng máy doanh nghiệp vỏ nhôm, chú trọng bảo mật.",
-  "cat": "LT",
-  "image": "hp-elitebook.webp",
-  "credit": "Dienthoaiquangcao12",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:HP_Elitebook_820_G4.png"
+  "cat": "DT",
+  "name": "iPhone 16e 128GB",
+  "price": 14290000,
+  "desc": "iPhone 16e 128GB là điện thoại thông minh. Thông số chính: màn hình 6.1 inch, bộ nhớ 128 GB, chip A18, camera sau Hệ thống camera 2 trong 1, công nghệ màn hình Super Retina XDR.",
+  "specs": "Màn hình: 6.1 inch\nBộ nhớ: 128 GB\nChip: A18\nPin: Thời gian xem video Lên đến 26 giờ; Thời gian xem video (trực tuyến) Lên đến 21 giờ\nCamera sau: Hệ thống camera 2 trong 1\nCamera trước: Camera 12MP Khẩu độ ƒ/1.9; Camera TrueDepth hỗ trợ nhận diện khuôn mặt\nCông nghệ màn hình: Super Retina XDR\nĐộ phân giải: 2532 x 1170 pixels\nSạc: Khả năng sạc nhanh Sạc lên đến 50% trong 30 phút với bộ tiếp hợp 20W trở lên (được bán riêng)\nCổng sạc: USB Type-C\nKháng nước, bụi: Đạt mức IP68 (chống nước ở độ sâu tối đa 6 mét trong vòng tối đa 30 phút) theo tiêu chuẩn IEC 60529\nMạng: 5G\nSIM: Kép (nano-Sim và e-Sim) - Hỗ trợ 2 e-Sim\nHệ điều hành: iOS 18\nKích thước: Rộng: 71.5 mm - Cao: 146.7 mm - Dày: 7.80 mm\nKhối lượng: 167 gram",
+  "featured": false,
+  "images": [
+   "iphone-16e-100812-1.webp",
+   "iphone-16e-100812-2.webp",
+   "iphone-16e-100812-3.webp",
+   "iphone-16e-100812-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-16e.html"
  },
  {
-  "title": "Acer Aspire",
-  "name": "Acer Aspire 5",
-  "price": 12990000,
-  "desc": "Laptop phổ thông, đủ dùng cho văn phòng và học trực tuyến.",
-  "cat": "LT",
-  "image": "acer-aspire.webp",
-  "credit": "Maurizio Pesce from Milan, Italia",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_Switch_12_S_(24109486459).jpg"
- },
- {
-  "title": "IPad (9th generation)",
-  "name": "iPad Gen 9 64GB",
-  "price": 7990000,
-  "desc": "Màn hình Retina 10,2 inch, chip A13 Bionic, nút Home có Touch ID.",
-  "cat": "MB",
-  "image": "ipad-9th-generation.webp",
-  "credit": "Piscopro",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPad_10.2%E2%80%91inch.png"
- },
- {
-  "title": "IPad (10th generation)",
-  "name": "iPad Gen 10 64GB",
-  "price": 9490000,
-  "desc": "Màn hình 10,9 inch, chip A14 Bionic, cổng USB-C.",
-  "cat": "MB",
-  "image": "ipad-10th-generation.webp",
-  "credit": "Riski394",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPad_10.png"
- },
- {
-  "title": "IPad Air (5th generation)",
-  "name": "iPad Air 5 64GB",
-  "price": 13990000,
-  "desc": "Màn hình 10,9 inch, chip Apple M1, camera trước Center Stage.",
-  "cat": "MB",
-  "image": "ipad-air-5th-generation.webp",
-  "credit": "ajay_suresh",
-  "license": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPad_Air_4.png"
- },
- {
-  "title": "IPad Mini (6th generation)",
-  "name": "iPad mini 6 64GB",
-  "price": 11990000,
-  "desc": "Màn hình 8,3 inch, chip A15 Bionic, cổng USB-C.",
-  "cat": "MB",
-  "image": "ipad-mini-6th-generation.webp",
-  "credit": "Theknine2",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPad_Mini_6_in_hand.jpg"
- },
- {
-  "title": "IPad Pro",
-  "name": "iPad Pro 11 inch 128GB",
+  "cat": "DT",
+  "name": "iPhone 15 128GB",
   "price": 20990000,
-  "desc": "Màn hình ProMotion 120 Hz, hỗ trợ Apple Pencil và Magic Keyboard.",
-  "cat": "MB",
-  "image": "ipad-pro.webp",
-  "credit": "彭家杰",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_on_iPad_Pro.jpg"
+  "desc": "iPhone 15 128GB là điện thoại thông minh. Thông số chính: màn hình 6.1 inch, RAM 6 GB, bộ nhớ 128 GB, chip Apple A16 Bionic 6 nhân, pin 3349 mAh.",
+  "specs": "Màn hình: 6.1 inch\nRAM: 6 GB\nBộ nhớ: 128 GB\nChip: Apple A16 Bionic 6 nhân\nPin: 3349 mAh\nCamera sau: Chính 48 MP & Phụ 12 MP\nCamera trước: 12MP, ƒ/1.9\nTần số quét: 60Hz\nCông nghệ màn hình: Super Retina XDR OLED\nĐộ phân giải: 2556 x 1179 pixels\nSạc: Hỗ trợ sạc tối đa: 20 W; Sạc pin nhanh; Tiết kiệm pin; Sạc không dây; Sạc không dây MagSafe\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: 2 SIM (nano‑SIM và eSIM)\nHệ điều hành: iOS 17\nKích thước: 147.6 x 71.6 x 7.80 mm\nKhối lượng: 171 g",
+  "featured": false,
+  "images": [
+   "iphone-15-43152-1.webp",
+   "iphone-15-43152-2.webp",
+   "iphone-15-43152-3.webp",
+   "iphone-15-43152-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/iphone-15.html"
  },
  {
-  "title": "Samsung Galaxy Tab S7",
-  "name": "Samsung Galaxy Tab S7 128GB",
-  "price": 11990000,
-  "desc": "Màn hình 11 inch 120 Hz, kèm bút S Pen.",
-  "cat": "MB",
-  "image": "samsung-galaxy-tab-s7.webp",
-  "credit": "Louis PL",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S7%2B.png"
+  "cat": "DT",
+  "name": "Samsung Galaxy S26 Ultra 256GB",
+  "price": 31990000,
+  "desc": "Samsung Galaxy S26 Ultra 256GB là điện thoại thông minh. Thông số chính: màn hình 6.9 inch, RAM 12 GB, bộ nhớ 256 GB, chip Snapdragon 8 Elite Gen 5, pin 5000 mAh.",
+  "specs": "Màn hình: 6.9 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Snapdragon 8 Elite Gen 5\nPin: 5000 mAh\nCamera sau: Góc rộng 200 MP, f/1.4; Góc siêu rộng 50 MP, f/1.9; Tele 50 MP, f/2.9; Tele 10 MP, f/2.4\nCamera trước: 12 MP, f/2.2\nTần số quét: 120Hz\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: 3120 x 1440 pixels (Quad HD+)\nSạc: Ngược không dây; Sạc không dây; Sạc nhanh Super Fast Charging 3.0\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: 2 Nano SIM hoặc 2 eSIM hoặc 1 Nano SIM + 1 eSIM\nHệ điều hành: Android 16\nKích thước: 163.6 x 78.1 x 7.9mm\nKhối lượng: 214 g",
+  "featured": true,
+  "images": [
+   "dien-thoai-samsung-galaxy-s26-ultra-125121-1.webp",
+   "dien-thoai-samsung-galaxy-s26-ultra-125121-2.webp",
+   "dien-thoai-samsung-galaxy-s26-ultra-125121-3.webp",
+   "dien-thoai-samsung-galaxy-s26-ultra-125121-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26-ultra.html"
  },
  {
-  "title": "Samsung Galaxy Tab S8",
-  "name": "Samsung Galaxy Tab S8 128GB",
-  "price": 14990000,
-  "desc": "Snapdragon 8 Gen 1, màn hình 11 inch 120 Hz, kèm bút S Pen.",
-  "cat": "MB",
-  "image": "samsung-galaxy-tab-s8.webp",
-  "credit": "Dylan240",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S8_Ultra.jpg"
+  "cat": "DT",
+  "name": "Samsung Galaxy S26 256GB",
+  "price": 22290000,
+  "desc": "Samsung Galaxy S26 256GB là điện thoại thông minh. Thông số chính: màn hình 6.3 inch, RAM 12 GB, bộ nhớ 256 GB, chip Exynos 2600 (2nm), pin 4300 mAh.",
+  "specs": "Màn hình: 6.3 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Exynos 2600 (2nm)\nPin: 4300 mAh\nCamera sau: Góc rộng 50MP, f/1.8; Góc siêu rộng 12MP, f/2.2; Tele 10MP, f/2.4\nCamera trước: 12 MP, f/2.2\nTần số quét: 120Hz\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: 2340 x 1080-pixel\nSạc: Nhanh Super Fast Charging; Sạc không dây; Sạc ngược không dây\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: 2 Nano SIM hoặc 2 eSIM hoặc 1 Nano SIM + 1 eSIM\nHệ điều hành: Android 16\nKích thước: 149.6 x 71.7 x 7.2mm\nKhối lượng: 167 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-samsung-galaxy-s26-125096-1.webp",
+   "dien-thoai-samsung-galaxy-s26-125096-2.webp",
+   "dien-thoai-samsung-galaxy-s26-125096-3.webp",
+   "dien-thoai-samsung-galaxy-s26-125096-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26.html"
  },
  {
-  "title": "Samsung Galaxy Tab S6",
-  "name": "Samsung Galaxy Tab S6 128GB",
-  "price": 8990000,
-  "desc": "Màn hình Super AMOLED 10,5 inch, kèm bút S Pen.",
-  "cat": "MB",
-  "image": "samsung-galaxy-tab-s6.webp",
-  "credit": "AnVuong1222004 (11)",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S6.png"
+  "cat": "DT",
+  "name": "Samsung Galaxy S25 Ultra 256GB",
+  "price": 25490000,
+  "desc": "Samsung Galaxy S25 Ultra 256GB là điện thoại thông minh. Thông số chính: màn hình 6.9 inch, RAM 12 GB, bộ nhớ 256 GB, chip Snapdragon 8 Elite dành cho Galaxy (3nm), pin 5000 mAh.",
+  "specs": "Màn hình: 6.9 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Snapdragon 8 Elite dành cho Galaxy (3nm)\nPin: 5000 mAh\nCamera sau: Camera siêu rộng 50MP; Camera góc rộng 200 MP; Camera Tele (5x) 50MP; Camera Tele (3x) 10MP\"\nCamera trước: 12 MP\nTần số quét: 120Hz\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: 3120 x 1440 pixels (Quad HD+)\nSạc: Nhanh 45W; Super Fast Charging 2.0*; Fast Wireless Charging 2.0; Wireless PowerShare\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: 2 Nano-SIM + eSIM\nHệ điều hành: Android 15\nKích thước: Dài 162.8mm - Ngang 77.6mm - Dày 8.2mm\nKhối lượng: 218 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-samsung-galaxy-s25-ultra-84109-1.webp",
+   "dien-thoai-samsung-galaxy-s25-ultra-84109-2.webp",
+   "dien-thoai-samsung-galaxy-s25-ultra-84109-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-ultra.html"
  },
  {
-  "title": "Surface Go",
-  "name": "Microsoft Surface Go",
-  "price": 9990000,
-  "desc": "Máy tính bảng Windows 10 inch, gọn nhẹ.",
-  "cat": "MB",
-  "image": "surface-go.webp",
-  "credit": "Munzimus_Octavius",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:SurfaceGo1.jpg"
+  "cat": "DT",
+  "name": "Samsung Galaxy S25 FE 128GB",
+  "price": 12890000,
+  "desc": "Samsung Galaxy S25 FE 128GB là điện thoại thông minh. Thông số chính: màn hình 6.7 inch, RAM 8 GB, bộ nhớ 128 GB, chip Exynos 2400, pin 4900 mAh.",
+  "specs": "Màn hình: 6.7 inch\nRAM: 8 GB\nBộ nhớ: 128 GB\nChip: Exynos 2400\nPin: 4900 mAh\nCamera sau: 50MP, f/1.8 góc rộng; 12MP, f/2.2 góc siêu rộng; 8MP, f/2.4 Tele\nCamera trước: 12MP, f/2.2\nTần số quét: 120Hz\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: 1080 x 2340 pixels (FullHD+)\nSạc: Siêu nhanh 2.0 (45W); Sạc nhanh không dây 2.0; Chia sẻ pin không dây\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: 2 Nano-SIM + eSIM\nHệ điều hành: Android 16, One UI 8\nKích thước: 161.3 × 76.6 × 7.4 mm\nKhối lượng: 190 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-samsung-galaxy-s25-fe-84111-1.webp",
+   "dien-thoai-samsung-galaxy-s25-fe-84111-2.webp",
+   "dien-thoai-samsung-galaxy-s25-fe-84111-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-fe.html"
  },
  {
-  "title": "Surface Pro X",
-  "name": "Microsoft Surface Pro X",
-  "price": 18990000,
-  "desc": "Màn hình 13 inch, bộ xử lý ARM, thân máy mỏng.",
-  "cat": "MB",
-  "image": "surface-pro-x.webp",
-  "credit": "Dienthoaiquangcao12",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Surface_Pro_X.png"
+  "cat": "DT",
+  "name": "Samsung Galaxy Z Fold8 256GB",
+  "price": 39990000,
+  "desc": "Samsung Galaxy Z Fold8 256GB là điện thoại thông minh. Thông số chính: màn hình Chính: 7.6 inch - Phụ: 5.5 inch, RAM 12 GB, bộ nhớ 256 GB, chip Snapdragon® 8 Elite Gen 5, pin 4800 mAh.",
+  "specs": "Màn hình: Chính: 7.6 inch - Phụ: 5.5 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Snapdragon® 8 Elite Gen 5\nPin: 4800 mAh\nCamera sau: Góc rộng 50 MP, f/1.9; Góc siêu rộng 50 MP, f/1.8\nCamera trước: 10 MP, f/2.2; 10 MP\nTần số quét: 120Hz\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: Chính: 2448 x 1848 pixels (QXGA+) - Phụ: 1972 x 1248 pixels (FHD+)\nSạc: Nhanh có dây 45W; Sạc nhanh không dây; Sạc ngược không dây\nCổng sạc: USB Type-C\nKháng nước, bụi: IP48\nMạng: 5G\nSIM: Nano-SIM + eSIM\nHệ điều hành: Android 17, One UI 9\nKích thước: Khi mở: 161.4 x 123.9 x 4.5 mm; Khi gập: 123.9 x 81.9 x 9.7 mm\nKhối lượng: 201 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-samsung-galaxy-z-fold-8-137019-1.webp",
+   "dien-thoai-samsung-galaxy-z-fold-8-137019-2.webp",
+   "dien-thoai-samsung-galaxy-z-fold-8-137019-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-8.html"
  },
  {
-  "title": "Pixel Tablet",
-  "name": "Google Pixel Tablet 128GB",
-  "price": 10990000,
-  "desc": "Màn hình 11 inch, chip Tensor G2, dùng được cùng đế loa sạc.",
-  "cat": "MB",
-  "image": "pixel-tablet.webp",
-  "credit": "EnSingHemm",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Pixel_Tablet_front.svg"
+  "cat": "DT",
+  "name": "Samsung Galaxy Z Flip8 256GB",
+  "price": 26090000,
+  "desc": "Samsung Galaxy Z Flip8 256GB là điện thoại thông minh. Thông số chính: màn hình Chính: 6.9 inch - Phụ: 4.1 inch, RAM 12 GB, bộ nhớ 256 GB, chip Exynos 2600, pin 4300 mAh.",
+  "specs": "Màn hình: Chính: 6.9 inch - Phụ: 4.1 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Exynos 2600\nPin: 4300 mAh\nCamera sau: Góc rộng 50 MP, f/1.8; Góc siêu rộng 12 MP, f/2.2\nCamera trước: 10 MP, f/2.2\nTần số quét: 120Hz\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: Chính: 1080 × 2520 pixels (FHD+) - Phụ: 1048 × 948 pixels\nSạc: Nhanh 25 W; Sạc nhanh không dây; Chia sẻ pin không dây\nCổng sạc: USB Type-C\nKháng nước, bụi: IP48\nMạng: 5G\nSIM: Nano-SIM + eSIM\nHệ điều hành: Android 17, One UI 9\nKích thước: Khi mở: 166.9 × 75.4 × 6.1 mm; Khi gập: 85.7 × 75.4 × 13.1 mm\nKhối lượng: 180 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-samsung-galaxy-z-flip-8-137040-1.webp",
+   "dien-thoai-samsung-galaxy-z-flip-8-137040-2.webp",
+   "dien-thoai-samsung-galaxy-z-flip-8-137040-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-flip-8.html"
  },
  {
-  "title": "Amazon Fire HD",
-  "name": "Amazon Fire HD 10",
-  "price": 3990000,
-  "desc": "Máy tính bảng giải trí giá tốt, chạy Fire OS.",
-  "cat": "MB",
-  "image": "amazon-fire-hd.webp",
-  "credit": "Frmorrison",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Kindle_Fire_HD_8.9.jpg"
+  "cat": "DT",
+  "name": "Samsung Galaxy A57 128GB",
+  "price": 11490000,
+  "desc": "Samsung Galaxy A57 128GB là điện thoại thông minh. Thông số chính: màn hình 6.7 inch, RAM 8 GB, bộ nhớ 128 GB, chip Exynos 1680, pin 5000 mAh.",
+  "specs": "Màn hình: 6.7 inch\nRAM: 8 GB\nBộ nhớ: 128 GB\nChip: Exynos 1680\nPin: 5000 mAh\nCamera sau: Camera chính: 50MP; Góc siêu rộng 12MP; Macro 5MP\nCamera trước: 12MP\nTần số quét: 120Hz\nCông nghệ màn hình: Super AMOLED Plus\nĐộ phân giải: 1080 x 2340 pixels (FullHD+)\nSạc: Nhanh Super Fast Charging 2.0; Sạc nhanh 45W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nHệ điều hành: Android 16\nKích thước: 161.5 × 76.8 × 6.9 mm\nKhối lượng: 182 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-samsung-galaxy-a57-126024-1.webp",
+   "dien-thoai-samsung-galaxy-a57-126024-2.webp",
+   "dien-thoai-samsung-galaxy-a57-126024-3.webp",
+   "dien-thoai-samsung-galaxy-a57-126024-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-samsung-galaxy-a57.html"
  },
  {
-  "title": "Apple Watch Series 9",
-  "name": "Apple Watch Series 9 45mm",
-  "price": 10490000,
-  "desc": "Chip S9, thao tác chạm hai lần, màn hình sáng tới 2.000 nit.",
-  "cat": "DH",
-  "image": "apple-watch-series-9.webp",
-  "credit": "KK IN HK",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.jpg"
+  "cat": "DT",
+  "name": "OPPO Find X10 256GB",
+  "price": 31290000,
+  "desc": "OPPO Find X10 256GB là điện thoại thông minh. Thông số chính: màn hình 6.59 inch, RAM 12 GB, bộ nhớ 256 GB, chip MediaTek Dimensity 9600M 5G, pin 8000 mAh.",
+  "specs": "Màn hình: 6.59 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: MediaTek Dimensity 9600M 5G\nPin: 8000 mAh\nCamera sau: Chính 200 MP, f/1.6; Tele 200 MP, f/2.6; Góc siêu rộng 50 MP, f/2.0; Camera đa quang phổ 3.2 MP, f/2.4\nCamera trước: 50 MP, f/2.0\nTần số quét: 120Hz\nCông nghệ màn hình: AMOLED\nSạc: Nhanh SUPERVOOC 80W; Sạc nhanh UFCS 80W; Sạc không dây AIRVOOC 50W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP66; IP68; IP69\nMạng: 5G\nSIM: 2 Nano SIM hoặc 2 eSIM hoặc 1 Nano SIM + 1 eSIM\nHệ điều hành: ColorOS 17.0, nền tảng Android 17\nKích thước: 156.51 x 74.29 x 8.35 mm\nKhối lượng: ~216 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-oppo-find-x10-124254-1.webp",
+   "dien-thoai-oppo-find-x10-124254-2.webp",
+   "dien-thoai-oppo-find-x10-124254-3.webp",
+   "dien-thoai-oppo-find-x10-124254-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-oppo-find-x10.html"
  },
  {
-  "title": "Apple Watch Ultra",
-  "name": "Apple Watch Ultra 49mm",
+  "cat": "DT",
+  "name": "OPPO Find X10 Pro Max 512GB",
+  "price": 45990000,
+  "desc": "OPPO Find X10 Pro Max 512GB là điện thoại thông minh. Thông số chính: màn hình 6.78 inch, RAM 16 GB, bộ nhớ 512 GB, chip Dimensity 9600 Pro 5G, pin 8000 mAh.",
+  "specs": "Màn hình: 6.78 inch\nRAM: 16 GB\nBộ nhớ: 512 GB\nChip: Dimensity 9600 Pro 5G\nPin: 8000 mAh\nCamera sau: Góc siêu rộng 200 MP, f/2.2; Góc rộng 200 MP, f/1.5; Camera tele 200 MP, f/2.1; Camera đa phổ 3,2 MP, f/2.4\nCamera trước: 50 MP, f/2.0\nTần số quét: 120Hz\nCông nghệ màn hình: AMOLED\nSạc: Nhanh SUPERVOOC 80W; Sạc nhanh UFCS 80W; Sạc không dây AIRVOOC 50W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP66; IP68; IP69\nMạng: 5G\nSIM: 2 Nano SIM hoặc 2 eSIM hoặc 1 Nano SIM + 1 eSIM\nHệ điều hành: ColorOS 17, nền tảng Android 17\nKích thước: 161,32 × 76,57 × 8,40 mm\nKhối lượng: 233 g (màu Trắng); 235 g (màu Xám Titan)",
+  "featured": false,
+  "images": [
+   "dien-thoai-oppo-find-x10-pro-max-140055-1.webp",
+   "dien-thoai-oppo-find-x10-pro-max-140055-2.webp",
+   "dien-thoai-oppo-find-x10-pro-max-140055-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-oppo-find-x10-pro-max.html"
+ },
+ {
+  "cat": "DT",
+  "name": "Xiaomi 17T Pro 512GB",
   "price": 19990000,
-  "desc": "Vỏ titan, GPS hai tần số, dành cho thể thao ngoài trời và lặn.",
-  "cat": "DH",
-  "image": "apple-watch-ultra.webp",
-  "credit": "Genetichazzard",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_Series_4_Natural_Titanium_Case.jpg"
+  "desc": "Xiaomi 17T Pro 512GB là điện thoại thông minh. Thông số chính: màn hình 6.83 inch, RAM 12 GB, bộ nhớ 512 GB, chip MediaTek Dimensity 9500, pin 7000 mAh.",
+  "specs": "Màn hình: 6.83 inch\nRAM: 12 GB\nBộ nhớ: 512 GB\nChip: MediaTek Dimensity 9500\nPin: 7000 mAh\nCamera sau: Camera chính Leica 50MP f/1.67 OIS; Camera tele Leica 5X 50MP f/3.0 OIS; Camera góc siêu rộng Leica 12MP f/2.2\nCamera trước: 32MP f/2.2, 90°, tiêu cự 21mm\nTần số quét: Từ 144Hz trở lên\nCông nghệ màn hình: AMOLED\nSạc: Nhanh HyperCharge 100W có dây; sạc nhanh HyperCharge 50W không dây\nKháng nước, bụi: IP68\nMạng: 5G\nKích thước: 162.2 x 77.5 x 8.25mm\nKhối lượng: 219 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-xiaomi-17t-pro-128180-1.webp",
+   "dien-thoai-xiaomi-17t-pro-128180-2.webp",
+   "dien-thoai-xiaomi-17t-pro-128180-3.webp",
+   "dien-thoai-xiaomi-17t-pro-128180-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-xiaomi-17t-pro.html"
  },
  {
-  "title": "Samsung Galaxy Watch",
-  "name": "Samsung Galaxy Watch 46mm",
-  "price": 4490000,
-  "desc": "Vành xoay vật lý, màn hình AMOLED tròn, chống nước.",
-  "cat": "DH",
-  "image": "samsung-galaxy-watch.webp",
-  "credit": "User natchayapong from Pixabay.com",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg"
+  "cat": "DT",
+  "name": "Xiaomi Redmi Note 17 Pro Max 512GB",
+  "price": 14790000,
+  "desc": "Xiaomi Redmi Note 17 Pro Max 512GB là điện thoại thông minh. Thông số chính: màn hình 6.83 inch, RAM 8 GB, bộ nhớ 512 GB, chip Snapdragon 6 Gen 5 5G 8 nhân, pin 10000 mAh.",
+  "specs": "Màn hình: 6.83 inch\nRAM: 8 GB\nBộ nhớ: 512 GB\nChip: Snapdragon 6 Gen 5 5G 8 nhân\nPin: 10000 mAh\nCamera sau: Camera chính: 50 MP; Camera phụ: 8 MP\nCamera trước: 32 MP\nTần số quét: 120Hz\nCông nghệ màn hình: AMOLED\nSạc: HyperCharge, 100 W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP66, IP68, IP69, IP69K\nMạng: 5G\nSIM: 2 Nano-SIM\nHệ điều hành: Xiaomi HyperOS 3\nKích thước: 163.4 x 78.27 x 8.5 mm\nKhối lượng: 229 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-xiaomi-redmi-note-17-pro-max-5g-135321-1.webp",
+   "dien-thoai-xiaomi-redmi-note-17-pro-max-5g-135321-2.webp",
+   "dien-thoai-xiaomi-redmi-note-17-pro-max-5g-135321-3.webp",
+   "dien-thoai-xiaomi-redmi-note-17-pro-max-5g-135321-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-xiaomi-redmi-note-17-pro-max-5g.html"
  },
  {
-  "title": "Samsung Galaxy Watch 4",
-  "name": "Samsung Galaxy Watch4 44mm",
-  "price": 3990000,
-  "desc": "Chạy Wear OS, đo thành phần cơ thể và điện tâm đồ.",
-  "cat": "DH",
-  "image": "samsung-galaxy-watch-4.webp",
-  "credit": "Ka Kit Pang",
-  "license": "CC BY 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch_series.jpg"
- },
- {
-  "title": "Samsung Galaxy Watch 5",
-  "name": "Samsung Galaxy Watch5 44mm",
-  "price": 4990000,
-  "desc": "Mặt kính sapphire, cảm biến nhiệt độ, chạy Wear OS.",
-  "cat": "DH",
-  "image": "samsung-galaxy-watch-5.webp",
-  "credit": "Dinkun Chen",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch_5_(cropped).jpg"
- },
- {
-  "title": "Pixel Watch",
-  "name": "Google Pixel Watch",
-  "price": 6290000,
-  "desc": "Mặt kính vòm tròn, tích hợp theo dõi sức khỏe Fitbit.",
-  "cat": "DH",
-  "image": "pixel-watch.webp",
-  "credit": "KKPCW（Kyu3）",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_Watch_-_1.jpg"
- },
- {
-  "title": "Garmin Forerunner",
-  "name": "Garmin Forerunner",
-  "price": 7990000,
-  "desc": "Đồng hồ chạy bộ có GPS, phân tích bài tập chi tiết.",
-  "cat": "DH",
-  "image": "garmin-forerunner.webp",
-  "credit": "TheKleptomaniac",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Forerunner_945_Music.jpg"
- },
- {
-  "title": "Garmin Fenix",
-  "name": "Garmin Fenix",
-  "price": 15990000,
-  "desc": "Đồng hồ thể thao đa môn, vỏ bền, pin dài ngày.",
-  "cat": "DH",
-  "image": "garmin-fenix.webp",
-  "credit": "Crishazzard",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Garmin_Fenix_6x_Pro_Solar.jpg"
- },
- {
-  "title": "Pebble (watch)",
-  "name": "Pebble Classic",
-  "price": 1990000,
-  "desc": "Màn hình e-paper tiết kiệm pin, bốn nút bấm vật lý.",
-  "cat": "DH",
-  "image": "pebble-watch.webp",
-  "credit": "Pebble Technology",
-  "license": "CC BY-SA 1.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Pebble_watch_trio_group_04.png"
- },
- {
-  "title": "Xiaomi Mi Band 5",
-  "name": "Xiaomi Mi Band 5",
-  "price": 690000,
-  "desc": "Vòng đeo theo dõi sức khỏe, màn hình AMOLED 1,1 inch.",
-  "cat": "DH",
-  "image": "xiaomi-mi-band-5.webp",
-  "credit": "Back ache",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_Fit_5.jpg"
- },
- {
-  "title": "Xiaomi Mi Band 4",
-  "name": "Xiaomi Mi Band 4",
-  "price": 590000,
-  "desc": "Vòng đeo màn hình màu AMOLED, chống nước 5 ATM.",
-  "cat": "DH",
-  "image": "xiaomi-mi-band-4.webp",
-  "credit": "Wefk423",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Mi_Band_4_default_face.jpg"
- },
- {
-  "title": "Moto 360 (1st generation)",
-  "name": "Motorola Moto 360",
-  "price": 2490000,
-  "desc": "Đồng hồ mặt tròn cổ điển chạy Android Wear.",
-  "cat": "DH",
-  "image": "moto-360-1st-generation.webp",
-  "credit": "Raysonho @ Open Grid Scheduler / Grid Engine",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Moto360Cropped.JPG"
- },
- {
-  "title": "AirPods",
-  "name": "Apple AirPods",
-  "price": 2990000,
-  "desc": "Tai nghe không dây, tự kết nối nhanh với thiết bị Apple.",
-  "cat": "AT",
-  "image": "airpods.webp",
-  "credit": "Arnaud",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:AirPods_5.jpg"
- },
- {
-  "title": "AirPods Pro",
-  "name": "Apple AirPods Pro",
-  "price": 5490000,
-  "desc": "Chống ồn chủ động, chế độ xuyên âm, nút tai silicon.",
-  "cat": "AT",
-  "image": "airpods-pro.webp",
-  "credit": "Auggie G",
-  "license": "CC BY 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_with_case.jpg"
- },
- {
-  "title": "AirPods Max",
-  "name": "Apple AirPods Max",
-  "price": 12490000,
-  "desc": "Tai nghe chụp tai chống ồn, khung thép, núm Digital Crown.",
-  "cat": "AT",
-  "image": "airpods-max.webp",
-  "credit": "Arne Müseler",
-  "license": "CC BY-SA 3.0 de",
-  "source": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_1.jpg"
- },
- {
-  "title": "EarPods",
-  "name": "Apple EarPods",
-  "price": 490000,
-  "desc": "Tai nghe có dây kèm micro và nút điều khiển.",
-  "cat": "AT",
-  "image": "earpods.webp",
-  "credit": "TheMostAmazingTechnik",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Earpods.jpg"
- },
- {
-  "title": "Samsung Galaxy Buds",
-  "name": "Samsung Galaxy Buds",
-  "price": 1990000,
-  "desc": "Tai nghe không dây nhỏ gọn, hộp sạc không dây.",
-  "cat": "AT",
-  "image": "samsung-galaxy-buds.webp",
-  "credit": "Kārlis Dambrāns",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_buds.jpg"
- },
- {
-  "title": "Samsung Galaxy Buds Live",
-  "name": "Samsung Galaxy Buds Live",
-  "price": 1790000,
-  "desc": "Kiểu dáng hạt đậu, chống ồn chủ động dạng mở.",
-  "cat": "AT",
-  "image": "samsung-galaxy-buds-live.webp",
-  "credit": "Hajoon0102",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Buds_Live.jpg"
- },
- {
-  "title": "Pixel Buds",
-  "name": "Google Pixel Buds",
-  "price": 2690000,
-  "desc": "Tai nghe không dây tích hợp Google Assistant.",
-  "cat": "AT",
-  "image": "pixel-buds.webp",
-  "credit": "Robert Nelson from Tarpon Springs, Florida, USA",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Pixel_Buds_in_charging_case_with_product_box.jpg"
- },
- {
-  "title": "HomePod",
-  "name": "Apple HomePod",
-  "price": 7490000,
-  "desc": "Loa thông minh âm thanh vòm, tích hợp Siri.",
-  "cat": "AT",
-  "image": "homepod.webp",
-  "credit": "Seasider53",
-  "license": "CC BY 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:HomePod_2024.jpg"
- },
- {
-  "title": "HomePod Mini",
-  "name": "Apple HomePod mini",
-  "price": 2490000,
-  "desc": "Loa thông minh cỡ nhỏ, làm trung tâm nhà thông minh.",
-  "cat": "AT",
-  "image": "homepod-mini.webp",
-  "credit": "Arne Müseler",
-  "license": "CC BY-SA 3.0 de",
-  "source": "https://commons.wikimedia.org/wiki/File:Apple_HomePod_mini.jpg"
- },
- {
-  "title": "Google Nest (smart speakers)",
-  "name": "Google Home Mini",
-  "price": 990000,
-  "desc": "Loa thông minh nhỏ gọn, điều khiển bằng giọng nói.",
-  "cat": "AT",
-  "image": "google-nest-smart-speakers.webp",
-  "credit": "Fabian.aichwald",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Google_Home_Mini_Verpackung.jpg"
- },
- {
-  "title": "IPod Touch (7th generation)",
-  "name": "iPod touch Gen 7 32GB",
-  "price": 4490000,
-  "desc": "Máy nghe nhạc cảm ứng, chip A10 Fusion.",
-  "cat": "AT",
-  "image": "ipod-touch-7th-generation.webp",
-  "credit": "Apple Inc.",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:IPod_Touch_7.png"
- },
- {
-  "title": "IPod Nano",
-  "name": "iPod nano",
-  "price": 2990000,
-  "desc": "Máy nghe nhạc bỏ túi, nhỏ và nhẹ.",
-  "cat": "AT",
-  "image": "ipod-nano.webp",
-  "credit": "Domaina",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:7th_Generation_iPod_Nano.svg"
- },
- {
-  "title": "IPod Classic",
-  "name": "iPod classic",
-  "price": 4990000,
-  "desc": "Máy nghe nhạc bánh xe cảm ứng, bộ nhớ lớn.",
-  "cat": "AT",
-  "image": "ipod-classic.webp",
-  "credit": "es:Usuario:House",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:6G_iPod.svg"
- },
- {
-  "title": "Canon EOS R5",
-  "name": "Canon EOS R5",
-  "price": 79990000,
-  "desc": "Cảm biến full-frame 45 MP, quay video 8K, chống rung trong thân.",
-  "cat": "MA",
-  "image": "canon-eos-r5.webp",
-  "credit": "Harrison Jones",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_(cropped).jpg"
- },
- {
-  "title": "Canon EOS R6",
-  "name": "Canon EOS R6",
-  "price": 49990000,
-  "desc": "Cảm biến full-frame 20 MP, chụp liên tiếp 20 khung hình/giây.",
-  "cat": "MA",
-  "image": "canon-eos-r6.webp",
-  "credit": "GodeNehler",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Canon_R6_und_RF_85_2,0-8065.jpg"
- },
- {
-  "title": "Canon EOS R",
-  "name": "Canon EOS R",
-  "price": 32990000,
-  "desc": "Máy ảnh không gương lật full-frame 30 MP, ngàm RF.",
-  "cat": "MA",
-  "image": "canon-eos-r.webp",
-  "credit": "[Tycho] talk , http://shansov.net",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R.jpg"
- },
- {
-  "title": "Canon EOS RP",
-  "name": "Canon EOS RP",
+  "cat": "DT",
+  "name": "Xiaomi POCO F9 Ultra 256GB",
   "price": 22990000,
-  "desc": "Full-frame 26 MP nhỏ gọn, ngàm RF.",
-  "cat": "MA",
-  "image": "canon-eos-rp.webp",
-  "credit": "James Scantlebury",
-  "license": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Canon_RP_%2B_35mm.jpg"
+  "desc": "Xiaomi POCO F9 Ultra 256GB là điện thoại thông minh. Thông số chính: màn hình 6.9 inch, RAM 12 GB, bộ nhớ 256 GB, chip Snapdragon 8 Elite Gen 5, pin 8050 mAh.",
+  "specs": "Màn hình: 6.9 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Snapdragon 8 Elite Gen 5\nPin: 8050 mAh\nCamera sau: Chính 200 MP, f/1.68, OIS; Tele tiềm vọng 50 MP, f/3.0; Góc siêu rộng 50 MP, f/2.4\nCamera trước: 32 MP\nTần số quét: Từ 144Hz trở lên\nCông nghệ màn hình: AMOLED\nSạc: HyperCharge 100W; Sạc không dây 50W; Sạc ngược có dây lên đến 27W; Sạc ngược không dây lên đến 22,5W\nCổng sạc: USB Type-C\nKháng nước, bụi: IP68\nMạng: 5G\nSIM: Nano SIM hoặc eSIM\nHệ điều hành: Xiaomi HyperOS 3\nKích thước: 163,49 x 77,94 x 8,74 mm\nKhối lượng: 235 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-xiaomi-poco-f9-ultra-132812-1.webp",
+   "dien-thoai-xiaomi-poco-f9-ultra-132812-2.webp",
+   "dien-thoai-xiaomi-poco-f9-ultra-132812-3.webp",
+   "dien-thoai-xiaomi-poco-f9-ultra-132812-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-xiaomi-poco-f9-ultra.html"
  },
  {
-  "title": "Canon EOS 5D Mark IV",
-  "name": "Canon EOS 5D Mark IV",
-  "price": 42990000,
-  "desc": "DSLR full-frame 30 MP, quay phim 4K.",
-  "cat": "MA",
-  "image": "canon-eos-5d-mark-iv.webp",
-  "credit": "Basile Morin",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_5D_Mark_IV_and_EF_11-24mm_F4L_USM.jpg"
+  "cat": "DT",
+  "name": "Sony Xperia 1 VIII 256GB",
+  "price": 33290000,
+  "desc": "Sony Xperia 1 VIII 256GB là điện thoại thông minh. Thông số chính: màn hình 6.5 inch, RAM 12 GB, bộ nhớ 256 GB, chip Snapdragon® 8 Elite Gen 5, pin 5000 mAh.",
+  "specs": "Màn hình: 6.5 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Snapdragon® 8 Elite Gen 5\nPin: 5000 mAh\nCamera sau: 52 MP, f/1.9; Tele 50 MP, f/2.8; Góc siêu rộng 50 MP, f/2.0\nCamera trước: 12MP, f/2.0\nTần số quét: 120Hz\nCông nghệ màn hình: OLED\nĐộ phân giải: 1080 x 2340 pixels (FullHD+)\nSạc: USB PD (sạc nhanh); Sạc không dây Qi; Battery Share\nCổng sạc: USB Type-C\nKháng nước, bụi: IPX5, IPX8, IP6X\nMạng: 5G\nSIM: 2 SIM (Nano-SIM)\nHệ điều hành: Android 16\nKích thước: 162 × 74 × 8.3 mm\nKhối lượng: 200 g",
+  "featured": false,
+  "images": [
+   "dien-thoai-sony-xperia-1-viii-137089-1.webp",
+   "dien-thoai-sony-xperia-1-viii-137089-2.webp",
+   "dien-thoai-sony-xperia-1-viii-137089-3.webp",
+   "dien-thoai-sony-xperia-1-viii-137089-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dien-thoai-sony-xperia-1-viii.html"
  },
  {
-  "title": "Canon EOS 90D",
-  "name": "Canon EOS 90D",
+  "cat": "LT",
+  "name": "MacBook Air M5 13 inch",
+  "price": 34890000,
+  "desc": "MacBook Air M5 13 inch là máy tính xách tay. Thông số chính: màn hình 13.6 inch, RAM 16 GB, ổ cứng 512 GB, độ phân giải 2560 x 1664 pixels, tấm nền IPS.",
+  "specs": "Màn hình: 13.6 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Chip Apple M5; CPU 10 lõi với 4 lõi siêu xử lý và 6 lõi tiết kiệm điện\nĐồ họa: GPU 8 lõi; Neural Accelerators; Công nghệ dò tia tốc độ cao bằng phần cứng; Neural Engine 16 lõi\nĐộ phân giải: 2560 x 1664 pixels\nTấm nền: IPS\nPin: Li-Po 53,8 watt‑giờ tích hợp; Thời gian xem video trực tuyến lên đến 18 giờ\nWebcam: Camera 12MP Center Stage có hỗ trợ chế độ Desk View; Quay video HD 1080p\nWi-Fi: 7 (802.11be)\nBluetooth: 6\nHệ điều hành: macOS\nKích thước: 1.13 x 30.41 cm x 21.5 cm (Dày x Rộng x Dài)\nKhối lượng: 1.23 kg",
+  "featured": true,
+  "images": [
+   "macbook-air-13-m5-10-cpu-8-gpu-16gb-512gb-125698-1.webp",
+   "macbook-air-13-m5-10-cpu-8-gpu-16gb-512gb-125698-2.webp",
+   "macbook-air-13-m5-10-cpu-8-gpu-16gb-512gb-125698-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/macbook-air-13-m5-10-cpu-8-gpu-16gb-512gb.html"
+ },
+ {
+  "cat": "LT",
+  "name": "MacBook Neo 13 inch",
+  "price": 18790000,
+  "desc": "MacBook Neo 13 inch là máy tính xách tay. Thông số chính: màn hình 13 inch, RAM 8 GB, ổ cứng 256 GB, độ phân giải 2408 x 1506 pixels, tấm nền IPS.",
+  "specs": "Màn hình: 13 inch\nRAM: 8 GB\nỔ cứng: 256 GB\nCPU: Chip Apple A18 Pro; CPU 6 lõi với 2 lõi hiệu năng và 4 lõi tiết kiệm điện\nĐồ họa: GPU 5 lõi; Công nghệ dò tia tốc độ cao bằng phần cứng; Neural Engine 16 lõi; Băng thông bộ nhớ 60GB/s\nĐộ phân giải: 2408 x 1506 pixels\nTấm nền: IPS\nPin: Thời gian xem video trực tuyến lên đến 16 giờ; Thời gian duyệt web trên mạng không dây lên đến 11 giờ\nWebcam: Camera FaceTime HD 1080p; Quay video HD 1080p; Bộ xử lý tín hiệu hình ảnh tiên tiến với video điện toán\nWi-Fi: 6E (802.11ax)\nBluetooth: 6\nHệ điều hành: macOS\nKích thước: 1.27 x 29.75 x 20.64 cm (Cao x Rộng x Dài)\nKhối lượng: 1.23 kg",
+  "featured": false,
+  "images": [
+   "macbook-neo-13-a18-pro-6-cpu-5-gpu-8gb-256gb-125874-1.webp",
+   "macbook-neo-13-a18-pro-6-cpu-5-gpu-8gb-256gb-125874-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/macbook-neo-13-a18-pro-6-cpu-5-gpu-8gb-256gb.html"
+ },
+ {
+  "cat": "LT",
+  "name": "MacBook Pro 14 inch M6",
+  "price": 54690000,
+  "desc": "MacBook Pro 14 inch M6 là máy tính xách tay. Thông số chính: màn hình 14.2 inch, RAM 16 GB, ổ cứng 1 TB, độ phân giải 3024 x 1964 pixels, tần số quét 120 Hz.",
+  "specs": "Màn hình: 14.2 inch\nRAM: 16 GB\nỔ cứng: 1 TB\nCPU: Chip Apple M6; CPU 12 lõi với:; 2 lõi siêu xử lý; 4 lõi hiệu năng; 6 lõi tiết kiệm điện\nĐồ họa: GPU 12 lõi; Trợ tốc thần kinh Neural Accelerators; Công nghệ dò tia tăng tốc bằng phần cứng\nĐộ phân giải: 3024 x 1964 pixels\nTần số quét: 120 Hz\nLoại RAM: Băng thông bộ nhớ 153GB/s\nPin: Lên đến 24 giờ xem video trực tuyến, 16 giờ duyệt web không dây; Dung lượng pin Li-Po 72.4 Wh\nWebcam: Camera 12MP Center Stage (hỗ trợ chế độ Desk View); Khả năng quay video HD 1080p\nWi-Fi: 7 (802.11be); Chip mạng không dây Apple N1\nBluetooth: 6; Công nghệ mạng Thread\nHệ điều hành: macOS\nKích thước: Cao: 1.55 cm x Rộng: 31.26 cm x Dài: 22.12 cm\nKhối lượng: 1.55 kg",
+  "featured": false,
+  "images": [
+   "macbook-pro-14-inch-m6-12-cpu-12-gpu-16gb-1tb-2026-146318-1.webp",
+   "macbook-pro-14-inch-m6-12-cpu-12-gpu-16gb-1tb-2026-146318-2.webp",
+   "macbook-pro-14-inch-m6-12-cpu-12-gpu-16gb-1tb-2026-146318-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/macbook-pro-14-inch-m6-12-cpu-12-gpu-16gb-1tb-2026.html"
+ },
+ {
+  "cat": "LT",
+  "name": "MacBook Pro 16 inch M5 Max",
+  "price": 131990000,
+  "desc": "MacBook Pro 16 inch M5 Max là máy tính xách tay. Thông số chính: màn hình 16.2 inch, RAM 48 GB, ổ cứng 2 TB, độ phân giải 3456 x 2234 pixels, tần số quét 120 Hz.",
+  "specs": "Màn hình: 16.2 inch\nRAM: 48 GB\nỔ cứng: 2 TB\nCPU: Chip Apple M5 Max; CPU 18 lõi với 6 lõi siêu xử lý và 12 lõi hiệu năng\nĐồ họa: GPU 40 lõi; Neural Accelerators; Công nghệ dò tia tốc độ cao bằng phần cứng; Neural Engine 16 lõi\nĐộ phân giải: 3456 x 2234 pixels\nTần số quét: 120 Hz\nPin: Li-Po 100 watt-giờ; Thời gian xem video trực tuyến lên đến 22 giờ\nWebcam: Camera 12MP Center Stage có hỗ trợ chế độ Desk View; Quay video HD 1080p\nWi-Fi: 7 (802.11be)\nBluetooth: 6\nHệ điều hành: macOS\nKích thước: 1.68 x 35.57 x 24.81 cm (Cao x Rộng x Dài)\nKhối lượng: 2.15 kg",
+  "featured": false,
+  "images": [
+   "macbook-pro-16-m5-max-18cpu-40-gpu-48gb-2tb-125750-1.webp",
+   "macbook-pro-16-m5-max-18cpu-40-gpu-48gb-2tb-125750-2.webp",
+   "macbook-pro-16-m5-max-18cpu-40-gpu-48gb-2tb-125750-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/macbook-pro-16-m5-max-18cpu-40-gpu-48gb-2tb.html"
+ },
+ {
+  "cat": "LT",
+  "name": "ASUS Zenbook 14 UX3405CA",
+  "price": 31590000,
+  "desc": "ASUS Zenbook 14 UX3405CA là máy tính xách tay. Thông số chính: màn hình 14 inch, RAM 16 GB, ổ cứng 512 GB, đồ họa Intel Arc Graphics, độ phân giải 2880 x 1800 pixels.",
+  "specs": "Màn hình: 14 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core Ultra 5 225H 1.7 GHz (18MB Cache, up to 4.9 GHz, 14 lõi, 14 luồng)\nĐồ họa: Intel Arc Graphics\nĐộ phân giải: 2880 x 1800 pixels\nTần số quét: 120 Hz\nTấm nền: Oled\nLoại RAM: LPDDR5X on board\nPin: 75WHrs, 2S2P, 4-cell Li-ion\nWebcam: Camera FHD với chức năng hồng ngoại hỗ trợ Windows Hello; Có màn trập camera\nWi-Fi: 7(802.11be) (Tri-band)2*2\nBluetooth: 5.4\nHệ điều hành: Windows 11 Home\nKích thước: 31.24 x 22.01 x 1.49 ~ 1.49 cm (Dài x Rộng x Dày)\nKhối lượng: 1.20 kg",
+  "featured": false,
+  "images": [
+   "laptop-asus-zenbook-14-ux3405ca-st1713w-137232-1.webp",
+   "laptop-asus-zenbook-14-ux3405ca-st1713w-137232-2.webp",
+   "laptop-asus-zenbook-14-ux3405ca-st1713w-137232-3.webp",
+   "laptop-asus-zenbook-14-ux3405ca-st1713w-137232-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-asus-zenbook-14-ux3405ca-st1713w.html"
+ },
+ {
+  "cat": "LT",
+  "name": "ASUS Vivobook 14 X1407CA",
+  "price": 23890000,
+  "desc": "ASUS Vivobook 14 X1407CA là máy tính xách tay. Thông số chính: màn hình 14 inch, RAM 16 GB, ổ cứng 512 GB, đồ họa Intel Graphics, độ phân giải 1920 x 1200 pixels (WUXGA).",
+  "specs": "Màn hình: 14 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core Ultra 5 225H 1.7 GHz (18MB Cache, up to 4.9 GHz, 14 lõi, 14 luồng)\nĐồ họa: Intel Graphics\nĐộ phân giải: 1920 x 1200 pixels (WUXGA)\nTần số quét: 60Hz\nTấm nền: IPS\nLoại RAM: DDR5 on board\nPin: 42WHrs, 3S1P, 3-cell Li-ion\nWebcam: Camera FHD với chức năng hồng ngoại hỗ trợ Windows Hello; Có màn trập camera\nWi-Fi: 6(802.11ax) (Dual band) 1*1\nBluetooth: 5.2\nHệ điều hành: Windows 11 Home\nKích thước: 31.52 x 22.34 x 1.79 ~ 1.99 cm (Dài x Rộng x Dày)\nKhối lượng: 1.46 kg",
+  "featured": false,
+  "images": [
+   "laptop-asus-vivobook-14-x1407ca-ly203w-139037-1.webp",
+   "laptop-asus-vivobook-14-x1407ca-ly203w-139037-2.webp",
+   "laptop-asus-vivobook-14-x1407ca-ly203w-139037-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-asus-vivobook-14-x1407ca-ly203w.html"
+ },
+ {
+  "cat": "LT",
+  "name": "ASUS TUF Gaming A15 FA506NCG",
   "price": 25990000,
-  "desc": "DSLR APS-C 32,5 MP, chụp liên tiếp 10 khung hình/giây.",
-  "cat": "MA",
-  "image": "canon-eos-90d.webp",
-  "credit": "TPatSS",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_90D_with_EF-S_18-135mm.jpg"
+  "desc": "ASUS TUF Gaming A15 FA506NCG là máy tính xách tay. Thông số chính: màn hình 15.6 inch, RAM 16 GB, ổ cứng 512 GB, độ phân giải 1920 x 1080 pixels (FullHD), tần số quét 144Hz.",
+  "specs": "Màn hình: 15.6 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: AMD Ryzen 7 8845HS 3.8GHz (24MB Cache, up to 5.1 GHz, 8 lõi, 16 luồng)\nĐồ họa: NVIDIA GeForce RTX 3050 4GB GDDR6; AMD Radeon Graphics\nĐộ phân giải: 1920 x 1080 pixels (FullHD)\nTần số quét: 144Hz\nTấm nền: IPS\nLoại RAM: DDR5-5600 SO-DIMM\nPin: 48WHrs, 3S1P, 3-cell Li-ion\nWebcam: 720P HD camera\nWi-Fi: 6(802.11ax) (Dual band) 2*2\nBluetooth: 5.3\nHệ điều hành: Windows 11 Home\nKích thước: 35.9 x 25.6 x 2.28 ~ 2.45 cm (Dài x Rộng x Dày)\nKhối lượng: 2.30 Kg",
+  "featured": false,
+  "images": [
+   "laptop-asus-tuf-gaming-a15-fa506ncg-hn329w-131476-1.webp",
+   "laptop-asus-tuf-gaming-a15-fa506ncg-hn329w-131476-2.webp",
+   "laptop-asus-tuf-gaming-a15-fa506ncg-hn329w-131476-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn329w.html"
  },
  {
-  "title": "Nikon Z6",
-  "name": "Nikon Z6",
+  "cat": "LT",
+  "name": "Dell 14 DC14250",
+  "price": 27690000,
+  "desc": "Dell 14 DC14250 là máy tính xách tay. Thông số chính: màn hình 14 inch, RAM 16 GB, ổ cứng 512 GB, CPU Intel Core 5 120U (10 lõi, up to 5.0 GHz), đồ họa Intel Graphics.",
+  "specs": "Màn hình: 14 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core 5 120U (10 lõi, up to 5.0 GHz)\nĐồ họa: Intel Graphics\nĐộ phân giải: 1920 x 1200 pixels (FullHD+)\nTần số quét: 60 Hz\nTấm nền: WVA\nLoại RAM: DDR5 5200 MT/s\nPin: 4-Cell Battery, 54WHr\nWi-Fi: 6\nBluetooth: 5.2\nHệ điều hành: Windows 11 Home Single Language, Microsoft Office Home 2024 + Microsoft 365 Basic 1 year\nKích thước: 314 x 226.15 x 18.07 mm (Dài x Rộng x Dày)\nKhối lượng: 1.67 kg",
+  "featured": false,
+  "images": [
+   "laptop-dell-14-dc14250-dc4c5375w1-135170-1.webp",
+   "laptop-dell-14-dc14250-dc4c5375w1-135170-2.webp",
+   "laptop-dell-14-dc14250-dc4c5375w1-135170-3.webp",
+   "laptop-dell-14-dc14250-dc4c5375w1-135170-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-dell-14-dc14250-dc4c5375w1.html"
+ },
+ {
+  "cat": "LT",
+  "name": "Dell 15 DC15250",
+  "price": 21490000,
+  "desc": "Dell 15 DC15250 là máy tính xách tay. Thông số chính: màn hình 15.6 inch, RAM 16 GB, ổ cứng 512 GB, CPU Intel Core i5 1334U, đồ họa Intel Graphics.",
+  "specs": "Màn hình: 15.6 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core i5 1334U\nĐồ họa: Intel Graphics\nĐộ phân giải: 1920 x 1080 pixels (FullHD)\nTần số quét: 60 Hz\nTấm nền: IPS\nLoại RAM: DDR4 / DDR5\nPin: 3-cell, 41 Wh\nWebcam: HD RGB camera ( 1280 x 720 (HD) at 30 fps), 0.92 megapixel\nWi-Fi: Realtek RTL8821CE hoặc Realtek RTL8852BE\nBluetooth: 5.0 hoặc 5.3\nHệ điều hành: Windows 11\nKích thước: 358.50 x 235.56 x 18.99 mm (Dài x Rộng x Dày)\nKhối lượng: 1.90 kg",
+  "featured": false,
+  "images": [
+   "laptop-dell-15-dc15250-1xvhg-121562-1.webp",
+   "laptop-dell-15-dc15250-1xvhg-121562-2.webp",
+   "laptop-dell-15-dc15250-1xvhg-121562-3.webp",
+   "laptop-dell-15-dc15250-1xvhg-121562-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-dell-15-dc15250-1xvhg.html"
+ },
+ {
+  "cat": "LT",
+  "name": "HP OmniBook 5 AI 16",
+  "price": 25640000,
+  "desc": "HP OmniBook 5 AI 16 là máy tính xách tay. Thông số chính: màn hình 16 inch, RAM 16 GB, ổ cứng 512 GB, đồ họa Intel Graphics, độ phân giải 1920 x 1200 pixels (WUXGA).",
+  "specs": "Màn hình: 16 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core Ultra 5 225U (12 lõi) - Max Turbo Frequency: 4. 80 GHz\nĐồ họa: Intel Graphics\nĐộ phân giải: 1920 x 1200 pixels (WUXGA)\nTấm nền: IPS\nLoại RAM: LPDDR5X/ 7467MHz Onboard\nPin: 3 Cell Int (59.16Wh)\nWebcam: Camera IR HP True Vision FHD (màn trập riêng tư) với micrô mảng\nWi-Fi: 802.11 ax\nBluetooth: 5.3\nHệ điều hành: Windows 11 Home Single Language 64-bit + Office Home 2024\nKích thước: 35.77 x 25.48 x 1.79 cm (Dài x Rộng x Dày)\nKhối lượng: 1.725 kg",
+  "featured": false,
+  "images": [
+   "laptop-hp-omnibook-5-ai-16-af1048tu-bz7q9pa-110161-1.webp",
+   "laptop-hp-omnibook-5-ai-16-af1048tu-bz7q9pa-110161-2.webp",
+   "laptop-hp-omnibook-5-ai-16-af1048tu-bz7q9pa-110161-3.webp",
+   "laptop-hp-omnibook-5-ai-16-af1048tu-bz7q9pa-110161-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-hp-omnibook-5-ai-16-af1048tu-bz7q9pa.html"
+ },
+ {
+  "cat": "LT",
+  "name": "HP Victus 15",
+  "price": 27490000,
+  "desc": "HP Victus 15 là máy tính xách tay. Thông số chính: màn hình 15.6 inch, RAM 16 GB, ổ cứng 512 GB, độ phân giải 1920 x 1080 pixels (FullHD), tần số quét 144 Hz.",
+  "specs": "Màn hình: 15.6 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core i5-13420H (8 lõi) - Max Turbo Frequency: 4.60 GHz\nĐồ họa: NVIDIA GeForce RTX 4050 (6GB of GDDR6 SDRAM, Bus Width: 96- bit); Intel UHD Graphics\nĐộ phân giải: 1920 x 1080 pixels (FullHD)\nTần số quét: 144 Hz\nTấm nền: IPS\nLoại RAM: DDR5 5200MHz\nPin: 4 Cell Int (70.07Wh)\nWebcam: Camera HP Wide Vision HD và hệ thống micro đa kênh\nWi-Fi: 802.11 ax\nBluetooth: 5.4\nHệ điều hành: Windows 11 Home Single Language 64-bit\nKích thước: 35.8 x 25.5 x 2.35 cm (Dài x Rộng x Dày)\nKhối lượng: 2.2 kg",
+  "featured": false,
+  "images": [
+   "laptop-hp-victus-15-fa2451tx-d17wppa-126343-1.webp",
+   "laptop-hp-victus-15-fa2451tx-d17wppa-126343-2.webp",
+   "laptop-hp-victus-15-fa2451tx-d17wppa-126343-3.webp",
+   "laptop-hp-victus-15-fa2451tx-d17wppa-126343-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-hp-victus-15-fa2451tx-d17wppa.html"
+ },
+ {
+  "cat": "LT",
+  "name": "Lenovo LOQ 15IRH11E",
+  "price": 22990000,
+  "desc": "Lenovo LOQ 15IRH11E là máy tính xách tay. Thông số chính: màn hình 15.3 inch, RAM 8 GB, ổ cứng 512 GB, độ phân giải 1920 x 1200 pixels (WUXGA), tần số quét 165Hz.",
+  "specs": "Màn hình: 15.3 inch\nRAM: 8 GB\nỔ cứng: 512 GB\nCPU: Intel Core 5 205H, 8 lõi (4P + 4E) / 12 luồng, P-core 2.2 / 4.8GHz, E-core 1.6 / 3.6GHz, 12MB Intel Smart Cache\nĐồ họa: NVIDIA GeForce RTX 3050 6GB GDDR6, Boost Clock 1732MHz, TGP 75W, 142 AI TOPS\nĐộ phân giải: 1920 x 1200 pixels (WUXGA)\nTần số quét: 165Hz\nTấm nền: IPS\nLoại RAM: SODIMM DDR5-5200\nPin: 60Wh, 135W Slim Tip (3-pin)\nWebcam: HD 720p với E-shutter\nWi-Fi: 6, 802.11ax 2x2\nBluetooth: 5.3\nHệ điều hành: Windows 11 Home Single Language, English\nKích thước: 344.9 x 254.83 x 20.9-23.25 mm (Dài x Rộng x Dày)\nKhối lượng: 2.1 kg",
+  "featured": false,
+  "images": [
+   "laptop-lenovo-loq-15irh11e-83y9003vvn-144019-1.webp",
+   "laptop-lenovo-loq-15irh11e-83y9003vvn-144019-2.webp",
+   "laptop-lenovo-loq-15irh11e-83y9003vvn-144019-3.webp",
+   "laptop-lenovo-loq-15irh11e-83y9003vvn-144019-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-lenovo-loq-15irh11e-83y9003vvn.html"
+ },
+ {
+  "cat": "LT",
+  "name": "Lenovo Yoga Slim 7 14",
+  "price": 50440000,
+  "desc": "Lenovo Yoga Slim 7 14 là máy tính xách tay. Thông số chính: màn hình 14 inch, RAM 32 GB, ổ cứng 1 TB, đồ họa Intel Graphics, độ phân giải 1920 x 1200 pixels (WUXGA).",
+  "specs": "Màn hình: 14 inch\nRAM: 32 GB\nỔ cứng: 1 TB\nCPU: Intel Core Ultra 7 355, 8 lõi (4P + 4LPE) / 8 luồng, Max Turbo up to 4.7GHz, 12MB Intel Smart Cache\nĐồ họa: Intel Graphics\nĐộ phân giải: 1920 x 1200 pixels (WUXGA)\nTần số quét: 60Hz\nTấm nền: Oled\nLoại RAM: Soldered LPDDR5X-7467\nPin: 70Wh, 65W USB-C Slim (2-pin, Wall-mount)\nWebcam: 5.0MP + IR với E-shutter\nWi-Fi: 7, 802.11be 2x2\nBluetooth: 5.4\nHệ điều hành: Windows 11 Home Single Language, English + Microsoft 365 Basic + Office Home 2024 + Lenovo AI Now\nKích thước: 312 x 221 x 13.9 mm (Dài x Rộng x Dày)\nKhối lượng: 1.14 kg",
+  "featured": false,
+  "images": [
+   "laptop-lenovo-yoga-slim-7-14iph11-83qm002evn-132661-1.webp",
+   "laptop-lenovo-yoga-slim-7-14iph11-83qm002evn-132661-2.webp",
+   "laptop-lenovo-yoga-slim-7-14iph11-83qm002evn-132661-3.webp",
+   "laptop-lenovo-yoga-slim-7-14iph11-83qm002evn-132661-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-lenovo-yoga-slim-7-14iph11-83qm002evn.html"
+ },
+ {
+  "cat": "LT",
+  "name": "Lenovo ThinkPad E16 Gen 3",
+  "price": 33990000,
+  "desc": "Lenovo ThinkPad E16 Gen 3 là máy tính xách tay. Thông số chính: màn hình 16 inch, RAM 16 GB, ổ cứng 512 GB, đồ họa Intel Graphics, độ phân giải 1920 x 1200 pixels (WUXGA).",
+  "specs": "Màn hình: 16 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core Ultra 5 225U, 12 lõi (2P + 8E + 2LPE) / 14 luồng, Max Turbo up to 4.8GHz, 12MB Intel Smart Cache\nĐồ họa: Intel Graphics\nĐộ phân giải: 1920 x 1200 pixels (WUXGA)\nTần số quét: 60Hz\nTấm nền: IPS\nLoại RAM: SODIMM DDR5-5600\nPin: 48Wh, 65W USB-C (3-pin)\nWebcam: Camera lai FHD 1080p + hồng ngoại với màn che riêng tư\nWi-Fi: Intel Wi-Fi 6E AX211, 802.11ax 2x2\nBluetooth: 5.3\nHệ điều hành: Windows 11 Home Single Language, English (US) / English (UK)\nKích thước: 356 x 249 x 10.1 - 17.05 mm (Dài x Rộng x Dày)\nKhối lượng: 1.63 kg",
+  "featured": false,
+  "images": [
+   "laptop-lenovo-thinkpad-e16-gen-3-21sr004xvn-138964-1.webp",
+   "laptop-lenovo-thinkpad-e16-gen-3-21sr004xvn-138964-2.webp",
+   "laptop-lenovo-thinkpad-e16-gen-3-21sr004xvn-138964-3.webp",
+   "laptop-lenovo-thinkpad-e16-gen-3-21sr004xvn-138964-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-lenovo-thinkpad-e16-gen-3-21sr004xvn.html"
+ },
+ {
+  "cat": "LT",
+  "name": "Acer Predator Helios Neo 16S",
+  "price": 70990000,
+  "desc": "Acer Predator Helios Neo 16S là máy tính xách tay. Thông số chính: màn hình 16 inch, RAM 16 GB, ổ cứng 512 GB, độ phân giải 2560 x 1600 pixels (2K), tần số quét 165Hz.",
+  "specs": "Màn hình: 16 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core Ultra 9 386H (16 lõi / 16 luồng, 2.1 GHz - 4.9 GHz, 18 MB Intel Smart Cache)\nĐồ họa: NVIDIA GeForce RTX 5060 8 GB GDDR7 VRAM, hỗ trợ 3328 NVIDIA CUDA Cores\nĐộ phân giải: 2560 x 1600 pixels (2K)\nTần số quét: 165Hz\nTấm nền: Oled\nLoại RAM: DDR5 6400 MHz\nPin: 92Wh 4-cell Li-ion; 230W 5.5 PHY AC adapter\nWebcam: FHD camera + IR camera\nWi-Fi: Killer Wireless Wi-Fi 6E 1675i\nBluetooth: 5.4\nHệ điều hành: Windows 11 Home Single Language\nKích thước: 356.78 x 275.5 x 12/18.9 mm (Dài x Rộng x Dày)\nKhối lượng: 2.2 kg",
+  "featured": false,
+  "images": [
+   "laptop-acer-predator-helios-neo-16s-phn16s-i51-98cx-131928-1.webp",
+   "laptop-acer-predator-helios-neo-16s-phn16s-i51-98cx-131928-2.webp",
+   "laptop-acer-predator-helios-neo-16s-phn16s-i51-98cx-131928-3.webp",
+   "laptop-acer-predator-helios-neo-16s-phn16s-i51-98cx-131928-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-acer-predator-helios-neo-16s-phn16s-i51-98cx.html"
+ },
+ {
+  "cat": "LT",
+  "name": "MSI Cyborg 15 A13UC",
   "price": 28990000,
-  "desc": "Full-frame 24,5 MP, chống rung năm trục.",
-  "cat": "MA",
-  "image": "nikon-z6.webp",
-  "credit": "Phiarc",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Nikon_Z_6_with_Nikon_Z_24-70_f4_S_front_left.jpg"
+  "desc": "MSI Cyborg 15 A13UC là máy tính xách tay. Thông số chính: màn hình 15.6 inch, RAM 16 GB, ổ cứng 512 GB, đồ họa NVIDIA GeForce RTX 3050 4GB; Intel UHD Graphics, độ phân giải 1920 x 1080 pixels (FullHD).",
+  "specs": "Màn hình: 15.6 inch\nRAM: 16 GB\nỔ cứng: 512 GB\nCPU: Intel Core i7-13620H Gen 13th (10 lõi / 16 luồng, 24MB Cache)\nĐồ họa: NVIDIA GeForce RTX 3050 4GB; Intel UHD Graphics\nĐộ phân giải: 1920 x 1080 pixels (FullHD)\nTần số quét: 144 Hz\nTấm nền: IPS\nLoại RAM: DDR5 5600\nPin: 3 Cells 53.5 Whrs\nWebcam: HD type (30fps@720p)\nWi-Fi: Intel Wi-Fi 6E AX211\nBluetooth: V5.3\nHệ điều hành: Windows 11 Home\nKích thước: 359.36 x 250.34 x 21.95 mm (Dài x Rộng x Dày)\nKhối lượng: 1.98 kg",
+  "featured": false,
+  "images": [
+   "laptop-msi-cyborg-15-a13uc-2082vn-116688-1.webp",
+   "laptop-msi-cyborg-15-a13uc-2082vn-116688-2.webp",
+   "laptop-msi-cyborg-15-a13uc-2082vn-116688-3.webp",
+   "laptop-msi-cyborg-15-a13uc-2082vn-116688-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/laptop-msi-cyborg-15-a13uc-2082vn.html"
  },
  {
-  "title": "Nikon D850",
-  "name": "Nikon D850",
-  "price": 54990000,
-  "desc": "DSLR full-frame 45,7 MP, dải nhạy sáng rộng.",
-  "cat": "MA",
-  "image": "nikon-d850.webp",
-  "credit": "Granada",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:20171009_D850_front.jpg"
+  "cat": "MB",
+  "name": "iPad A16 128GB",
+  "price": 12090000,
+  "desc": "iPad A16 128GB là máy tính bảng. Thông số chính: màn hình 11 inch, bộ nhớ 128 GB, chip A16, pin Tích hợp pin sạc Li-Po 28,93 watt‑giờ, camera trước Camera 12MP, ƒ/2.4.",
+  "specs": "Màn hình: 11 inch\nBộ nhớ: 128 GB\nChip: A16\nPin: Tích hợp pin sạc Li-Po 28,93 watt‑giờ\nCamera sau: Camera góc rộng: 12MP, ƒ/1.8, Độ thu phóng kỹ thuật số lên đến 5x; Chụp ảnh toàn cảnh Panorama: 63MP\nCamera trước: Camera 12MP, ƒ/2.4\nCông nghệ màn hình: Liquid Retina\nĐộ phân giải: 2360 x 1640 pixel\nCổng sạc: USB Type-C\nÂm thanh: Loa stereo ở cạnh trên và cạnh dưới; Hai micrô để gọi, quay video và ghi âm\nWi-Fi: 6 (802.11ax) với 2x2 MIMO\nBluetooth: V5.3\nHệ điều hành: iPadOS 18\nKích thước: 248,6 x 179,5 x 7 mm\nKhối lượng: 477 g",
+  "featured": false,
+  "images": [
+   "ipad-a16-11-inch-101619-1.webp",
+   "ipad-a16-11-inch-101619-2.webp",
+   "ipad-a16-11-inch-101619-3.webp",
+   "ipad-a16-11-inch-101619-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/ipad-a16-11-inch.html"
  },
  {
-  "title": "Nikon D750",
-  "name": "Nikon D750",
-  "price": 24990000,
-  "desc": "DSLR full-frame 24,3 MP, màn hình lật.",
-  "cat": "MA",
-  "image": "nikon-d750.webp",
-  "credit": "Henry Söderlund from Helsinki, Finland",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Nikon_D750_01.jpg"
+  "cat": "MB",
+  "name": "iPad Air 11 inch M4 128GB",
+  "price": 20190000,
+  "desc": "iPad Air 11 inch M4 128GB là máy tính bảng. Thông số chính: màn hình 11 inch, RAM 12 GB, bộ nhớ 128 GB, chip Apple M4, pin Tích hợp pin sạc Li-Po 28,93 watt‑giờ.",
+  "specs": "Màn hình: 11 inch\nRAM: 12 GB\nBộ nhớ: 128 GB\nChip: Apple M4\nPin: Tích hợp pin sạc Li-Po 28,93 watt‑giờ\nCamera sau: 12MP, f/1.8, Độ thu phóng kỹ thuật số lên đến 5x; Chụp ảnh toàn cảnh Panorama (lên đến 63MP)\nCamera trước: 12MP Center Stage, ƒ/2.0\nCông nghệ màn hình: Liquid Retina\nĐộ phân giải: 2360 x 1640 pixel\nSạc: Nhanh qua USB-C (20W trở lên)\nCổng sạc: USB Type-C\nÂm thanh: Loa stereo ở cạnh trên và cạnh dưới; Hai micrô để gọi, quay video và ghi âm; Âm Thanh Không Gian\nWi-Fi: 7 (802.11be) với 2x2 MIMO5\nBluetooth: 6\nHệ điều hành: iPadOS 26\nKích thước: 247.6 x 178.5 x 6.1 mm\nKhối lượng: 464 g",
+  "featured": true,
+  "images": [
+   "apple-ipad-air-m4-11-inch-128gb-wifi-125581-1.webp",
+   "apple-ipad-air-m4-11-inch-128gb-wifi-125581-2.webp",
+   "apple-ipad-air-m4-11-inch-128gb-wifi-125581-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-ipad-air-m4-11-inch-128gb-wifi.html"
  },
  {
-  "title": "Nikon Z fc",
-  "name": "Nikon Z fc",
+  "cat": "MB",
+  "name": "iPad mini 7 128GB",
+  "price": 15990000,
+  "desc": "iPad mini 7 128GB là máy tính bảng. Thông số chính: màn hình 8.3 inch, bộ nhớ 128 GB, chip A17 Pro, pin Tích hợp pin sạc Li-Po 19,3 watt‑giờ, camera sau Camera Wide 12MP, khẩu độ ƒ/1.8.",
+  "specs": "Màn hình: 8.3 inch\nBộ nhớ: 128 GB\nChip: A17 Pro\nPin: Tích hợp pin sạc Li-Po 19,3 watt‑giờ\nCamera sau: Camera Wide 12MP, khẩu độ ƒ/1.8\nCamera trước: Ultra Wide 12MP, Khẩu độ ƒ/2.4\nCông nghệ màn hình: Liquid Retina\nĐộ phân giải: 2266 x 1488 pixels\nCổng sạc: USB Type-C\nÂm thanh: Loa stereo ở cạnh trên và cạnh dưới\nWi-Fi: Wi‑Fi 6E (802.11ax) với 2x2 MIMO\nBluetooth: 5.3\nHệ điều hành: iPadOS 18\nKích thước: 195.4 x 134.8 x 6.3 mm\nKhối lượng: 293 gram",
+  "featured": false,
+  "images": [
+   "ipad-mini-7-45060-1.webp",
+   "ipad-mini-7-45060-2.webp",
+   "ipad-mini-7-45060-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/ipad-mini-7.html"
+ },
+ {
+  "cat": "MB",
+  "name": "iPad Pro 11 inch M5 256GB",
+  "price": 33890000,
+  "desc": "iPad Pro 11 inch M5 256GB là máy tính bảng. Thông số chính: màn hình 11 inch, RAM 12 GB, bộ nhớ 256 GB, chip Apple M5, pin Sạc Li-Po 31.29 Wh.",
+  "specs": "Màn hình: 11 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Apple M5\nPin: Sạc Li-Po 31.29 Wh\nCamera sau: Camera 12MP Wide; Khẩu độ ƒ/1.8\nCamera trước: Camera 12MP Center Stage trên cạnh ngang; Khẩu độ ƒ/2.0\nCông nghệ màn hình: Ultra Retina XDR\nĐộ phân giải: 2420x1668 pixel\nSạc: Nhanh (50% trong 30 phút với bộ sạc ≥60W); Sạc qua USB-C\nCổng sạc: USB Type-C\nÂm thanh: Hệ thống bốn loa, Âm thanh không gian, 4 mic chuẩn studio\nWi-Fi: Wi‑Fi 7 (802.11be) với 2x2 MIMO\nBluetooth: 6\nHệ điều hành: iPadOS 26\nKích thước: 24.97 x 17.75 x 0.53 cm\nKhối lượng: 444gram",
+  "featured": false,
+  "images": [
+   "ipad-pro-m5-11-inch-256gb-115959-1.webp",
+   "ipad-pro-m5-11-inch-256gb-115959-2.webp",
+   "ipad-pro-m5-11-inch-256gb-115959-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/ipad-pro-m5-11-inch-256gb.html"
+ },
+ {
+  "cat": "MB",
+  "name": "Samsung Galaxy Tab S12 Ultra 256GB",
+  "price": 35990000,
+  "desc": "Samsung Galaxy Tab S12 Ultra 256GB là máy tính bảng. Thông số chính: màn hình 14.6 inch, RAM 12 GB, bộ nhớ 256 GB, chip MediaTek Dimensity 9500, pin 11600 mAh.",
+  "specs": "Màn hình: 14.6 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: MediaTek Dimensity 9500\nPin: 11600 mAh\nCamera sau: 13 MP; 8 MP\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: 1848 x 2960 Pixels\nSạc: Nhanh 2.0; Công suất sạc tối đa 45 W\nCổng sạc: USB Type-C\nÂm thanh: Dolby Atmos; AKG\nWi-Fi: 7; 802.11a/b/g/n/ac/ax/be; 2.4 GHz + 5 GHz + 6 GHz; EHT320; MIMO; 4096-QAM\nBluetooth: V6.0\nHệ điều hành: Android 16\nKích thước: 208.5 x 326.3 x 5.1 mm\nKhối lượng: 692 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-samsung-galaxy-tab-s12-ultra-wifi-143002-1.webp",
+   "may-tinh-bang-samsung-galaxy-tab-s12-ultra-wifi-143002-2.webp",
+   "may-tinh-bang-samsung-galaxy-tab-s12-ultra-wifi-143002-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s12-ultra-wifi.html"
+ },
+ {
+  "cat": "MB",
+  "name": "Samsung Galaxy Tab S11 128GB",
   "price": 20990000,
-  "desc": "Kiểu dáng cổ điển, cảm biến APS-C 20,9 MP.",
-  "cat": "MA",
-  "image": "nikon-z-fc.webp",
-  "credit": "昼落ち",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Nikon_Z_fc_3_aug_2021a.jpg"
+  "desc": "Samsung Galaxy Tab S11 128GB là máy tính bảng. Thông số chính: màn hình 11 inch, RAM 12 GB, bộ nhớ 128 GB, chip MediaTek Dimensity 9400, pin 8400 mAh.",
+  "specs": "Màn hình: 11 inch\nRAM: 12 GB\nBộ nhớ: 128 GB\nChip: MediaTek Dimensity 9400\nPin: 8400 mAh\nCamera sau: 13MP\nCamera trước: 12 MP\nCông nghệ màn hình: Dynamic AMOLED 2X\nĐộ phân giải: 2560 x 1600 (WQXGA)\nSạc: Nhanh 45W\nCổng sạc: USB Type-C\nÂm thanh: Dolby Atmos; AKG\nWi-Fi: 802.11 a/b/g/n/ac/ax (2.4GHz + 5GHz + 6GHz, HE160, MIMO, 1024-QAM), Wi-Fi Direct\nBluetooth: V5.4\nHệ điều hành: Android 16\nKích thước: 165.3 x 253.8 x 5.5 mm\nKhối lượng: 469 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-samsung-galaxy-tab-s11-wifi-112268-1.webp",
+   "may-tinh-bang-samsung-galaxy-tab-s11-wifi-112268-2.webp",
+   "may-tinh-bang-samsung-galaxy-tab-s11-wifi-112268-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s11-wifi.html"
  },
  {
-  "title": "Sony α7 III",
-  "name": "Sony Alpha 7 III",
-  "price": 34990000,
-  "desc": "Full-frame 24,2 MP, lấy nét theo mắt, quay 4K.",
-  "cat": "MA",
-  "image": "sony-alpha-7-iii.webp",
-  "credit": "昼落ち",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Sony_Alpha7_III_20_apr_2018f.jpg"
+  "cat": "MB",
+  "name": "Samsung Galaxy Tab S10 FE 128GB",
+  "price": 11290000,
+  "desc": "Samsung Galaxy Tab S10 FE 128GB là máy tính bảng. Thông số chính: màn hình 10.9 inch, RAM 8 GB, bộ nhớ 128 GB, chip Exynos 1580 (4 nm), pin 8,000 mAh.",
+  "specs": "Màn hình: 10.9 inch\nRAM: 8 GB\nBộ nhớ: 128 GB\nChip: Exynos 1580 (4 nm)\nPin: 8,000 mAh\nCamera sau: 13.0 MP\nCamera trước: 12.0 MP\nCông nghệ màn hình: TFT LCD\nĐộ phân giải: 2304 x 1440 pixels\nSạc: Siêu nhanh 45W\nCổng sạc: USB Type-C\nÂm thanh: Loa AKG\nWi-Fi: 802.11a/b/g/n/ac/ax 2.4GHz+5GHz, HE80, MIMO, 1024-QAM\nBluetooth: V5.3\nHệ điều hành: Android 15\nKích thước: 165.8 x 254.3 x 6.0 mm\nKhối lượng: 497 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-samsung-galaxy-tab-s10-fe-wifi-104324-1.webp",
+   "may-tinh-bang-samsung-galaxy-tab-s10-fe-wifi-104324-2.webp",
+   "may-tinh-bang-samsung-galaxy-tab-s10-fe-wifi-104324-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s10-fe-wifi.html"
  },
  {
-  "title": "Sony α7 IV",
-  "name": "Sony Alpha 7 IV",
-  "price": 47990000,
-  "desc": "Full-frame 33 MP, màn hình xoay lật, quay 4K 60p.",
-  "cat": "MA",
-  "image": "sony-alpha-7-iv.webp",
-  "credit": "Henry Söderlund from Helsinki, Finland, Finland",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Sony_A7_IV_(ILCE-7M4)_-_by_Henry_S%C3%B6derlund_(51739988735).jpg"
+  "cat": "MB",
+  "name": "Samsung Galaxy Tab A11 64GB",
+  "price": 3690000,
+  "desc": "Samsung Galaxy Tab A11 64GB là máy tính bảng. Thông số chính: màn hình 8.7 inch, RAM 4 GB, bộ nhớ 64 GB, chip MediaTek Helio G99, pin 5100 mAh, 15W.",
+  "specs": "Màn hình: 8.7 inch\nRAM: 4 GB\nBộ nhớ: 64 GB\nChip: MediaTek Helio G99\nPin: 5100 mAh, 15W\nCamera sau: 8MP\nCamera trước: 5MP\nCông nghệ màn hình: TFT LCD\nĐộ phân giải: 800 x 1340 pixels\nSạc: Nhanh 15 W\nCổng sạc: USB Type-C\nÂm thanh: Loa Stereo, Dolby Atmos\nWi-Fi: 5, Dual-band\nBluetooth: V5.3\nHệ điều hành: Android 15\nKích thước: 211 x 124.7 x 8 mm\nKhối lượng: 335 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-samsung-galaxy-tab-a11-wifi-110950-1.webp",
+   "may-tinh-bang-samsung-galaxy-tab-a11-wifi-110950-2.webp",
+   "may-tinh-bang-samsung-galaxy-tab-a11-wifi-110950-3.webp",
+   "may-tinh-bang-samsung-galaxy-tab-a11-wifi-110950-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-a11-wifi.html"
  },
  {
-  "title": "Sony α6400",
-  "name": "Sony Alpha 6400",
-  "price": 19990000,
-  "desc": "APS-C 24,2 MP, lấy nét nhanh 0,02 giây.",
-  "cat": "MA",
-  "image": "sony-alpha-6400.webp",
-  "credit": "Eckhard Henkel",
-  "license": "CC BY-SA 3.0 de",
-  "source": "https://commons.wikimedia.org/wiki/File:2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg"
+  "cat": "MB",
+  "name": "Xiaomi Pad 8 128GB",
+  "price": 11990000,
+  "desc": "Xiaomi Pad 8 128GB là máy tính bảng. Thông số chính: màn hình 11.2 inch, RAM 8 GB, bộ nhớ 128 GB, chip Snapdragon® 8s Gen 4, pin 9.200 mAh.",
+  "specs": "Màn hình: 11.2 inch\nRAM: 8 GB\nBộ nhớ: 128 GB\nChip: Snapdragon® 8s Gen 4\nPin: 9.200 mAh\nCamera sau: 13 MP, f/2.2\nCamera trước: 8 MP, f/2.28\nCông nghệ màn hình: LCD\nĐộ phân giải: 2136 x 3200 pixels\nSạc: Nhanh 45W, sạc ngược, tiết kiệm pin\nCổng sạc: USB Type-C\nÂm thanh: 4 loa; Dolby Atmos; Hi-Res Audio; Hi-Res Audio không dây; Tăng 200% âm lượng\nWi-Fi: 6; 2x2 MIMO; MU-MIMO; Wi-Fi Direct; Miracast\nBluetooth: V6.0\nHệ điều hành: Xiaomi HyperOS 3 (Android 16)\nKích thước: 251.22 x 173.42 x 5.75 mm\nKhối lượng: 485 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-xiaomi-pad-8-8gb-128gb-121955-1.webp",
+   "may-tinh-bang-xiaomi-pad-8-8gb-128gb-121955-2.webp",
+   "may-tinh-bang-xiaomi-pad-8-8gb-128gb-121955-3.webp",
+   "may-tinh-bang-xiaomi-pad-8-8gb-128gb-121955-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-xiaomi-pad-8-8gb-128gb.html"
  },
  {
-  "title": "Fujifilm X-T4",
-  "name": "Fujifilm X-T4",
-  "price": 36990000,
-  "desc": "APS-C 26,1 MP, chống rung trong thân, giả lập màu phim.",
-  "cat": "MA",
-  "image": "fujifilm-x-t4.webp",
-  "credit": "昼落ち",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T4_29_apr_2020a.jpg"
+  "cat": "MB",
+  "name": "Xiaomi Pad Mini 256GB",
+  "price": 12590000,
+  "desc": "Xiaomi Pad Mini 256GB là máy tính bảng. Thông số chính: màn hình 8.8 inch, RAM 8 GB, bộ nhớ 256 GB, chip MediaTek Dimensity 9400+, pin 7500 mAh.",
+  "specs": "Màn hình: 8.8 inch\nRAM: 8 GB\nBộ nhớ: 256 GB\nChip: MediaTek Dimensity 9400+\nPin: 7500 mAh\nCamera sau: 13MP 1/3,06\" 1,12μm kích thước điểm ảnh; f/2,2 PDAF\nCamera trước: 8MP 1/4\" 1,12μm kích thước điểm ảnh; f/2,28\nCông nghệ màn hình: LCD\nSạc: 67W HyperCharge, PD3.0/PD2.0, Sạc ngược 18W\nCổng sạc: USB Type-C\nWi-Fi: 7 / Wi-Fi 6, 2x2 MIMO, ba băng tần đồng thời, Wi-Fi Direct, Miracast\nBluetooth: V5.4\nHệ điều hành: Xiaomi HyperOS 2\nKích thước: 205.13 × 132.03 × 6.46 mm\nKhối lượng: 326 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-xiaomi-pad-mini-112015-1.webp",
+   "may-tinh-bang-xiaomi-pad-mini-112015-2.webp",
+   "may-tinh-bang-xiaomi-pad-mini-112015-3.webp",
+   "may-tinh-bang-xiaomi-pad-mini-112015-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-xiaomi-pad-mini.html"
  },
  {
-  "title": "Fujifilm X-T3",
-  "name": "Fujifilm X-T3",
-  "price": 25990000,
-  "desc": "APS-C 26,1 MP, quay 4K 60p.",
-  "cat": "MA",
-  "image": "fujifilm-x-t3.webp",
-  "credit": "昼落ち",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T3_7_sep_2018g.jpg"
+  "cat": "MB",
+  "name": "Lenovo Legion Tab Gen 5 256GB",
+  "price": 19600000,
+  "desc": "Lenovo Legion Tab Gen 5 256GB là máy tính bảng. Thông số chính: màn hình 8.8 inch, RAM 12 GB, bộ nhớ 256 GB, chip Snapdragon 8 Elite Gen 5, pin 9000 mAh.",
+  "specs": "Màn hình: 8.8 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Snapdragon 8 Elite Gen 5\nPin: 9000 mAh\nCamera sau: 50MP\nCamera trước: 8 MP\nCông nghệ màn hình: IPS LCD\nĐộ phân giải: 3040 x 1904 pixels\nSạc: Nhanh 68W\nCổng sạc: USB Type-C\nÂm thanh: 2 loa; Dolby Atmos\nWi-Fi: 7; 802.11be 2x2\nBluetooth: 6.0\nHệ điều hành: Android 16\nKích thước: 206.46 x 128.5 x 7.59 mm\nKhối lượng: 360 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-lenovo-legion-tab-gen-5-12gb-256gb-zah20030vn-127766-1.webp",
+   "may-tinh-bang-lenovo-legion-tab-gen-5-12gb-256gb-zah20030vn-127766-2.webp",
+   "may-tinh-bang-lenovo-legion-tab-gen-5-12gb-256gb-zah20030vn-127766-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-lenovo-legion-tab-gen-5-12gb-256gb-zah20030vn.html"
  },
  {
-  "title": "Fujifilm X100V",
-  "name": "Fujifilm X100V",
-  "price": 38990000,
-  "desc": "Máy compact ống kính 23 mm f/2, kính ngắm lai.",
-  "cat": "MA",
-  "image": "fujifilm-x100v.webp",
-  "credit": "Nienetwiler",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100_001.jpg"
+  "cat": "MB",
+  "name": "Lenovo Yoga Tab 256GB",
+  "price": 16190000,
+  "desc": "Lenovo Yoga Tab 256GB là máy tính bảng. Thông số chính: màn hình 11.1 inch, RAM 12 GB, bộ nhớ 256 GB, chip Qualcomm® Snapdragon® 8 Gen 3, pin 8860 mAh.",
+  "specs": "Màn hình: 11.1 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nChip: Qualcomm® Snapdragon® 8 Gen 3\nPin: 8860 mAh\nCamera sau: 13MP + 2MP\nCamera trước: 13MP\nCông nghệ màn hình: LTPS LCD\nĐộ phân giải: 3200 x 2000 pixel (3.2K)\nSạc: Nhanh tối đa 45W\nCổng sạc: USB Type-C\nÂm thanh: Hệ thống 4 loa (2 loa tweeter + 2 loa woofer), Dolby Atmos®\nWi-Fi: Wi-Fi® 7 (802.11be) 2x2\nBluetooth: V5.4\nHệ điều hành: Android™ 15\nKích thước: 255.52 × 165.84 × 6.2 mm\nKhối lượng: Khoảng 458 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-lenovo-yoga-tab-tb710-115737-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-lenovo-yoga-tab-tb710.html"
  },
  {
-  "title": "Panasonic Lumix DC-GH5",
-  "name": "Panasonic Lumix GH5",
-  "price": 27990000,
-  "desc": "Micro Four Thirds 20,3 MP, chuyên quay phim 4K.",
-  "cat": "MA",
-  "image": "panasonic-lumix-dc-gh5.webp",
-  "credit": "Bautsch",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Panasonic.Lumix.DC-GH5.jpg"
+  "cat": "MB",
+  "name": "Huawei MatePad 11.5 S 256GB",
+  "price": 11990000,
+  "desc": "Huawei MatePad 11.5 S 256GB là máy tính bảng. Thông số chính: màn hình 11.5 inch, RAM 12 GB, bộ nhớ 256 GB, pin 8800 mAh, camera sau 13 MP, f/1.8.",
+  "specs": "Màn hình: 11.5 inch\nRAM: 12 GB\nBộ nhớ: 256 GB\nPin: 8800 mAh\nCamera sau: 13 MP, f/1.8\nCamera trước: 8 MP, f/2.0\nCông nghệ màn hình: LCD\nĐộ phân giải: 2800 x 1840 pixels\nSạc: Nhanh tối đa 40W\nCổng sạc: USB Type-C\nÂm thanh: 4 loa; HUAWEI Histen 9.0\nWi-Fi: 802.11a/b/g/n/ac/ax; 2 × 2 MIMO; Tần số WLAN 2.4 GHz và 5 GHz\nBluetooth: 5.2\nHệ điều hành: HarmonyOS 4.3\nKích thước: 261 x 177.3 x 6.1 mm\nKhối lượng: 515 g",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-huawei-matepad-11-5-s-2026-127182-1.webp",
+   "may-tinh-bang-huawei-matepad-11-5-s-2026-127182-2.webp",
+   "may-tinh-bang-huawei-matepad-11-5-s-2026-127182-3.webp",
+   "may-tinh-bang-huawei-matepad-11-5-s-2026-127182-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-huawei-matepad-11-5-s-2026.html"
  },
  {
-  "title": "Leica Q2",
-  "name": "Leica Q2",
-  "price": 129990000,
-  "desc": "Compact full-frame 47,3 MP, ống kính Summilux 28 mm f/1.7.",
-  "cat": "MA",
-  "image": "leica-q2.webp",
-  "credit": "GillyBerlin from Berlin, Germany",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Leica_Q2_(40794004333).jpg"
+  "cat": "MB",
+  "name": "HONOR Pad 10 256GB",
+  "price": 9600000,
+  "desc": "HONOR Pad 10 256GB là máy tính bảng. Thông số chính: màn hình 12.1 inch, RAM 8 GB, bộ nhớ 256 GB, chip Snapdragon® 7 Gen 3, pin 10100 mAh.",
+  "specs": "Màn hình: 12.1 inch\nRAM: 8 GB\nBộ nhớ: 256 GB\nChip: Snapdragon® 7 Gen 3\nPin: 10100 mAh\nCamera sau: 8MP\nCamera trước: 8MP\nCông nghệ màn hình: TFT LCD\nĐộ phân giải: 2560 x 1600 pixels (2.5K)\nSạc: Nhanh 35W\nCổng sạc: USB Type-C\nÂm thanh: Hệ thống 6 loa\nWi-Fi: 6, 802.11 a/b/g/n/ac/ax, 2×2 MIMO (2.4GHz & 5GHz)\nBluetooth: V5.3\nHệ điều hành: MagicOS 9.0 (Android 15)\nKích thước: 277.07 × 179.28 × 6.29 mm\nKhối lượng: ~525g (có pin)",
+  "featured": false,
+  "images": [
+   "may-tinh-bang-honor-pad-10-118249-1.webp",
+   "may-tinh-bang-honor-pad-10-118249-2.webp",
+   "may-tinh-bang-honor-pad-10-118249-3.webp",
+   "may-tinh-bang-honor-pad-10-118249-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-tinh-bang-honor-pad-10.html"
  },
  {
-  "title": "PlayStation 5",
-  "name": "Sony PlayStation 5",
-  "price": 13990000,
-  "desc": "Ổ SSD tốc độ cao, tay cầm DualSense có phản hồi xúc giác.",
-  "cat": "GM",
-  "image": "playstation-5.webp",
-  "credit": "Howardcorn33",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+  "cat": "DH",
+  "name": "Apple Watch Series 12 42mm",
+  "price": 9590000,
+  "desc": "Apple Watch Series 12 42mm là đồng hồ thông minh. Thông số chính: chống nước 5 ATM, đường kính mặt 42 mm, vật liệu viền Nhôm, mặt kính Kính cường lực Ceramic Shield thế hệ 2, dây đeo Cao Su.",
+  "specs": "Tấm nền: Màn hình Retina OLED LTPO3 luôn bật, tần số quét 1Hz; Độ sáng tối đa 2000 nit, tối thiểu 1 nit\nChống nước: 5 ATM\nThời lượng pin: Lên đến 24 giờ; Chế độ nguồn điện thấp lên đến 38 giờ; Tập luyện ngoài trời lên đến 10 giờ\nĐường kính mặt: 42 mm\nVật liệu viền: Nhôm\nMặt kính: Kính cường lực Ceramic Shield thế hệ 2\nDây đeo: Cao Su\nĐộ phân giải: 374 x 446 pixel\nNghe gọi: Qua Bluetooth\nTương thích: IPhone 11 trở lên, bao gồm iPhone SE (thế hệ thứ 2 trở lên), sử dụng iOS 27 trở lên\nMôn thể thao: Golf, Đạp xe, Chạy bộ, Bơi lội\nKhối lượng: 32.2 gram",
+  "featured": true,
+  "images": [
+   "apple-watch-series-12-42mm-141656-1.webp",
+   "apple-watch-series-12-42mm-141656-2.webp",
+   "apple-watch-series-12-42mm-141656-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-watch-series-12-42mm.html"
  },
  {
-  "title": "PlayStation 4",
-  "name": "Sony PlayStation 4",
-  "price": 6990000,
-  "desc": "Kho trò chơi phong phú, tay cầm DualShock 4.",
-  "cat": "GM",
-  "image": "playstation-4.webp",
-  "credit": "JoeJohnson2 (complied cropped adjusted)",
-  "license": "CC BY 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:PS4_consoles_montage.jpg"
+  "cat": "DH",
+  "name": "Apple Watch Ultra 4 49mm",
+  "price": 23290000,
+  "desc": "Apple Watch Ultra 4 49mm là đồng hồ thông minh. Thông số chính: chống nước 10 ATM, đường kính mặt 49 mm, vật liệu viền Titanium, dây đeo Cao Su, độ phân giải 422 x 514 pixel.",
+  "specs": "Tấm nền: Màn hình Retina OLED LTPO3 luôn bật, tần số quét 1Hz\nChống nước: 10 ATM\nThời lượng pin: Lên đến 50 giờ khi sử dụng bình thường; Chế độ nguồn điện thấp lên đến 84 giờ\nĐường kính mặt: 49 mm\nVật liệu viền: Titanium\nMặt kính: Kính sapphire phẳng; Độ sáng tối đa 3000 nits, tối thiểu 1 nit\nDây đeo: Cao Su\nĐộ phân giải: 422 x 514 pixel\nDung lượng pin: Tích hợp pin sạc lithium-ion\nNghe gọi: Qua eSim\nTương thích: IPhone 11 trở lên, bao gồm iPhone SE (thế hệ thứ 2 trở lên), sử dụng iOS 27 trở lên\nMôn thể thao: Golf, Đạp xe, Chạy bộ, Lặn chuyên nghiệp, Bơi lội\nKhối lượng: Trọng lượng (màu tự nhiên): 63.0 gram; Trọng lượng (màu đen): 63.1 gram",
+  "featured": false,
+  "images": [
+   "apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean-141661-1.webp",
+   "apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean-141661-2.webp",
+   "apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean-141661-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean.html"
  },
  {
-  "title": "PlayStation Vita",
-  "name": "Sony PlayStation Vita",
+  "cat": "DH",
+  "name": "Apple Watch SE 3 40mm",
+  "price": 5790000,
+  "desc": "Apple Watch SE 3 40mm là đồng hồ thông minh. Thông số chính: chống nước 5 ATM, đường kính mặt 40 mm, vật liệu viền Nhôm, dây đeo Cao Su, độ phân giải 324 x 394 pixel.",
+  "specs": "Tấm nền: Màn hình Retina Luôn Bật với OLED và LTPO; Độ sáng đỉnh lên đến 1000 nit; Độ sáng tối thiểu 2 nit\nChống nước: 5 ATM\nThời lượng pin: Pin dùng cả ngày, lên đến 18 giờ khi sử dụng bình thường; Lên đến 32 giờ ở Chế Độ Nguồn Điện Thấp\nĐường kính mặt: 40 mm\nVật liệu viền: Nhôm\nMặt kính: Kính cường lực Ion-X ở mặt trước với khả năng chống nứt gấp 4 lần\nDây đeo: Cao Su\nĐộ phân giải: 324 x 394 pixel\nDung lượng pin: Tích hợp pin sạc lithium-ion\nNghe gọi: Qua Bluetooth\nTương thích: IPhone 11 trở lên, bao gồm iPhone SE (thế hệ thứ 2 trở lên), sử dụng iOS 26 trở lên\nMôn thể thao: Đạp xe, Chạy bộ, Bơi lội\nKhối lượng: 26.3 gram",
+  "featured": false,
+  "images": [
+   "apple-watch-se-3-40mm-112721-1.webp",
+   "apple-watch-se-3-40mm-112721-2.webp",
+   "apple-watch-se-3-40mm-112721-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-watch-se-3-40mm.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Samsung Galaxy Watch9 40mm",
+  "price": 8990000,
+  "desc": "Samsung Galaxy Watch9 40mm là đồng hồ thông minh. Thông số chính: màn hình 1.3 inch, tấm nền Super AMOLED, chống nước 5 ATM, thời lượng pin Tối đa 40 giờ (chế độ AOD tắt), đường kính mặt 40 mm.",
+  "specs": "Màn hình: 1.3 inch\nTấm nền: Super AMOLED\nChống nước: 5 ATM\nThời lượng pin: Tối đa 40 giờ (chế độ AOD tắt)\nĐường kính mặt: 40 mm\nVật liệu viền: Nhôm\nMặt kính: Kính Sapphire\nDây đeo: Silicone\nĐộ phân giải: 438 x 438 pixels\nDung lượng pin: 390 mAh\nNghe gọi: Qua Bluetooth\nMôn thể thao: Đạp xe, Chạy bộ, Bơi lội\nKhối lượng: 31.5 gram",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-samsung-galaxy-watch-9-136332-1.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-9-136332-2.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-9-136332-3.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-9-136332-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-samsung-galaxy-watch-9.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Samsung Galaxy Watch Ultra2",
+  "price": 16990000,
+  "desc": "Samsung Galaxy Watch Ultra2 là đồng hồ thông minh. Thông số chính: màn hình 1.52 inch, tấm nền Super AMOLED, độ sáng 5000 nits, chống nước 10 ATM, thời lượng pin Tối đa 100 giờ (chế độ AOD tắt), đường kính mặt 47 mm.",
+  "specs": "Màn hình: 1.52 inch\nTấm nền: Super AMOLED, độ sáng 5000 nits\nChống nước: 10 ATM\nThời lượng pin: Tối đa 100 giờ (chế độ AOD tắt)\nĐường kính mặt: 47 mm\nVật liệu viền: Titanium\nMặt kính: Kính Sapphire\nDây đeo: Silicone\nĐộ phân giải: 498 x 498 pixels\nDung lượng pin: 800 mAh\nNghe gọi: Qua eSim\nMôn thể thao: Leo núi, thám hiểm, Đạp xe, Chạy bộ, Lặn chuyên nghiệp, Bơi lội\nKhối lượng: 61.5 gram",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-samsung-galaxy-watch-ultra-2-97475-1.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-ultra-2-97475-2.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-ultra-2-97475-3.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-ultra-2-97475-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-samsung-galaxy-watch-ultra-2.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Samsung Galaxy Watch8 Classic 46mm",
+  "price": 7460000,
+  "desc": "Samsung Galaxy Watch8 Classic 46mm là đồng hồ thông minh. Thông số chính: màn hình 1.34 inch, tấm nền Super AMOLED; Độ sáng 3000 nits, chống nước 10 ATM, đường kính mặt 46 mm, vật liệu viền Thép.",
+  "specs": "Màn hình: 1.34 inch\nTấm nền: Super AMOLED; Độ sáng 3000 nits\nChống nước: 10 ATM\nThời lượng pin: Khoảng 40 giờ (Khi tắt Always-On-Display); Khoảng 30 giờ (Khi mở Always-On Display)\nĐường kính mặt: 46 mm\nVật liệu viền: Thép\nMặt kính: Kính Sapphire\nDây đeo: Da\nĐộ phân giải: 438 x 438 pixels\nDung lượng pin: 445 mAh\nNghe gọi: Qua Bluetooth\nTương thích: Android 12.0 trở lên (với bộ nhớ tối thiểu 1.5GB)\nMôn thể thao: Đạp xe, Chạy bộ, Bơi lội\nKhối lượng: 63.5 gram",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-samsung-galaxy-watch-8-classic-105887-1.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-8-classic-105887-2.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-8-classic-105887-3.webp",
+   "dong-ho-thong-minh-samsung-galaxy-watch-8-classic-105887-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-samsung-galaxy-watch-8-classic.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Garmin Forerunner 165",
   "price": 3990000,
-  "desc": "Máy cầm tay hai cần điều khiển, có mặt cảm ứng sau.",
-  "cat": "GM",
-  "image": "playstation-vita.webp",
-  "credit": "Evan-Amos",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.png"
+  "desc": "Garmin Forerunner 165 là đồng hồ thông minh. Thông số chính: màn hình 1.2 inch, tấm nền AMOLED, chống nước 5 ATM, đường kính mặt 43mm, vật liệu viền Nhựa.",
+  "specs": "Màn hình: 1.2 inch\nTấm nền: AMOLED\nChống nước: 5 ATM\nThời lượng pin: Chế độ đồng hồ thông minh Lên đến 11 ngày; Chế độ đồng hồ tiết kiệm pin Lên đến 20 ngày\nĐường kính mặt: 43mm\nVật liệu viền: Nhựa\nMặt kính: Kính cường lực\nDây đeo: Silicone\nĐộ phân giải: 390 x 390 pixels\nTương thích: Android, iOS\nKhối lượng: 39 g",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-garmin-forerunner-165-78315-1.webp",
+   "dong-ho-thong-minh-garmin-forerunner-165-78315-2.webp",
+   "dong-ho-thong-minh-garmin-forerunner-165-78315-3.webp",
+   "dong-ho-thong-minh-garmin-forerunner-165-78315-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-garmin-forerunner-165.html"
  },
  {
-  "title": "Nintendo 3DS",
-  "name": "Nintendo 3DS",
-  "price": 3490000,
-  "desc": "Máy cầm tay hiển thị 3D không cần kính.",
-  "cat": "GM",
-  "image": "nintendo-3ds.webp",
-  "credit": "Evan-Amos",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png"
+  "cat": "DH",
+  "name": "Garmin Forerunner 970",
+  "price": 16780000,
+  "desc": "Garmin Forerunner 970 là đồng hồ thông minh. Thông số chính: màn hình 1.4 inch, tấm nền AMOLED, chống nước 5 ATM, vật liệu viền Titanium, mặt kính Sapphire.",
+  "specs": "Màn hình: 1.4 inch\nTấm nền: AMOLED\nChống nước: 5 ATM\nThời lượng pin: Chế độ đồng hồ thông minh: Lên đến 15 ngày; GNSS chỉ GPS: Lên đến 26 giờ\nVật liệu viền: Titanium\nMặt kính: Sapphire\nDây đeo: Silicone\nĐộ phân giải: 454 x 454 pixel\nDung lượng pin: Ion Liti\nNghe gọi: Qua Bluetooth\nTương thích: iOS; Android\nMôn thể thao: Đạp xe, Chạy bộ\nKhối lượng: 56 gram",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-garmin-forerunner-970-106324-1.webp",
+   "dong-ho-thong-minh-garmin-forerunner-970-106324-2.webp",
+   "dong-ho-thong-minh-garmin-forerunner-970-106324-3.webp",
+   "dong-ho-thong-minh-garmin-forerunner-970-106324-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-garmin-forerunner-970.html"
  },
  {
-  "title": "Xbox One",
-  "name": "Xbox One",
-  "price": 5490000,
-  "desc": "Máy chơi game kiêm trung tâm giải trí gia đình.",
-  "cat": "GM",
-  "image": "xbox-one.webp",
-  "credit": "Evan-Amos (original photos)",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Xbox_One_consoles_montage.png"
+  "cat": "DH",
+  "name": "Garmin Fenix 8 47mm",
+  "price": 21200000,
+  "desc": "Garmin Fenix 8 47mm là đồng hồ thông minh. Thông số chính: màn hình 1.4 inch, tấm nền AMOLED, chống nước 10 ATM, đường kính mặt 47mm, vật liệu viền Thép.",
+  "specs": "Màn hình: 1.4 inch\nTấm nền: AMOLED\nChống nước: 10 ATM\nThời lượng pin: Chế độ thông minh: 16 ngày; Chế độ GPS: 47 giờ; GPS thám hiểm: 17 ngày\nĐường kính mặt: 47mm\nVật liệu viền: Thép\nMặt kính: Corning Gorillat\nĐộ phân giải: 454 x 454 Pixel\nNghe gọi: Qua Bluetooth\nMôn thể thao: Leo núi, thám hiểm, Đạp xe, Chạy bộ, Lặn chuyên nghiệp, Bơi lội\nKhối lượng: 73 gram",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-garmin-fenix-8-47mm-vien-thep-89661-1.webp",
+   "dong-ho-thong-minh-garmin-fenix-8-47mm-vien-thep-89661-2.webp",
+   "dong-ho-thong-minh-garmin-fenix-8-47mm-vien-thep-89661-3.webp",
+   "dong-ho-thong-minh-garmin-fenix-8-47mm-vien-thep-89661-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-garmin-fenix-8-47mm-vien-thep.html"
  },
  {
-  "title": "Steam Deck",
-  "name": "Valve Steam Deck",
-  "price": 12490000,
-  "desc": "Máy cầm tay chạy thư viện trò chơi PC trên Steam.",
-  "cat": "GM",
-  "image": "steam-deck.webp",
-  "credit": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png"
+  "cat": "DH",
+  "name": "Huawei Watch GT7 46mm",
+  "price": 5090000,
+  "desc": "Huawei Watch GT7 46mm là đồng hồ thông minh. Thông số chính: màn hình 1.47 inch, tấm nền AMOLED; Độ sáng 3000 nits, chống nước 5 ATM, đường kính mặt 46 mm, vật liệu viền Thép.",
+  "specs": "Màn hình: 1.47 inch\nTấm nền: AMOLED; Độ sáng 3000 nits\nChống nước: 5 ATM\nThời lượng pin: Tối đa 21 ngày; Sử dụng thường xuyên: Tối đa 12 ngày; Khi bật AOD: Tối đa 7 ngày\nĐường kính mặt: 46 mm\nVật liệu viền: Thép\nDây đeo: Cao Su\nĐộ phân giải: 466 × 466 pixel, PPI 317\nNghe gọi: Qua Bluetooth\nTương thích: Android 9.0 trở lên; iOS 13.0 trở lên\nMôn thể thao: Leo núi, thám hiểm, Đạp xe, Chạy bộ\nKhối lượng: Khoảng 51.3 g (không có dây đeo)",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-huawei-watch-gt7-141523-1.webp",
+   "dong-ho-thong-minh-huawei-watch-gt7-141523-2.webp",
+   "dong-ho-thong-minh-huawei-watch-gt7-141523-3.webp",
+   "dong-ho-thong-minh-huawei-watch-gt7-141523-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-huawei-watch-gt7.html"
  },
  {
-  "title": "Asus ROG Ally",
-  "name": "ASUS ROG Ally",
-  "price": 14990000,
-  "desc": "Máy cầm tay chạy Windows, màn hình 7 inch 120 Hz.",
-  "cat": "GM",
-  "image": "asus-rog-ally.webp",
-  "credit": "KKPCW (Kyu3)",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:ROG_ALLY_-_11.jpg"
- },
- {
-  "title": "Xbox Wireless Controller",
-  "name": "Tay cầm Xbox Wireless",
-  "price": 1490000,
-  "desc": "Kết nối Bluetooth với Xbox, PC và điện thoại.",
-  "cat": "GM",
-  "image": "xbox-wireless-controller.webp",
-  "credit": "Evan-Amos",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-controller.jpg"
- },
- {
-  "title": "Meta Quest 2",
-  "name": "Meta Quest 2",
-  "price": 7490000,
-  "desc": "Kính thực tế ảo độc lập, không cần nối máy tính.",
-  "cat": "GM",
-  "image": "meta-quest-2.webp",
-  "credit": "Maximilian Prandstätter",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Oculus_Quest_II_(50844634326).jpg"
- },
- {
-  "title": "Meta Quest 3",
-  "name": "Meta Quest 3",
-  "price": 13990000,
-  "desc": "Kính thực tế hỗn hợp, camera màu nhìn xuyên.",
-  "cat": "GM",
-  "image": "meta-quest-3.webp",
-  "credit": "IHazACatNamedMax",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_display_unit.jpg"
- },
- {
-  "title": "PlayStation VR",
-  "name": "Sony PlayStation VR",
+  "cat": "DH",
+  "name": "Huawei Watch Fit 5 Pro",
   "price": 4990000,
-  "desc": "Kính thực tế ảo dành cho PlayStation 4.",
+  "desc": "Huawei Watch Fit 5 Pro là đồng hồ thông minh. Thông số chính: màn hình 1.92 inch, tấm nền AMOLED LTPO 60 Hz, chống nước 5 ATM, vật liệu viền Hợp kim Titanium, mặt kính Kính sapphire 2.5D.",
+  "specs": "Màn hình: 1.92 inch\nTấm nền: AMOLED LTPO 60 Hz\nChống nước: 5 ATM\nThời lượng pin: Sử dụng cơ bản: tối đa 10 ngày; Sử dụng thông thường: 7 ngày; Khi bật AOD: 4 ngày\nVật liệu viền: Hợp kim Titanium\nMặt kính: Kính sapphire 2.5D\nDây đeo: Cao Su\nĐộ phân giải: 480 × 408 pixel, PPI 328; Độ sáng tối đa 3000 nit\nNghe gọi: Qua Bluetooth\nTương thích: Android 9.0 trở lên; iOS 13.0 trở lên\nMôn thể thao: Golf, Đạp xe, Chạy bộ, Lặn chuyên nghiệp, Bơi lội\nKhối lượng: Khoảng 30.4 g (không bao gồm dây đeo)",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-huawei-watch-fit-5-pro-131429-1.webp",
+   "dong-ho-thong-minh-huawei-watch-fit-5-pro-131429-2.webp",
+   "dong-ho-thong-minh-huawei-watch-fit-5-pro-131429-3.webp",
+   "dong-ho-thong-minh-huawei-watch-fit-5-pro-131429-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-huawei-watch-fit-5-pro.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Xiaomi Watch S5",
+  "price": 4190000,
+  "desc": "Xiaomi Watch S5 là đồng hồ thông minh. Thông số chính: màn hình 1.48 inch, tấm nền AMOLED, chống nước 5 ATM, đường kính mặt 46mm, vật liệu viền Thép.",
+  "specs": "Màn hình: 1.48 inch\nTấm nền: AMOLED\nChống nước: 5 ATM\nThời lượng pin: Siêu dài: 21 ngày; Sử dụng thông thường: 14 ngày; Bluetooth AOD — Sử dụng thông thường: 9 ngày\nĐường kính mặt: 46mm\nVật liệu viền: Thép\nMặt kính: Kính cường lực\nDây đeo: Cao Su\nĐộ phân giải: 480 x 480 pixel, độ sáng 2500 nits\nDung lượng pin: 815 mAh\nNghe gọi: Qua Bluetooth\nTương thích: Android 8.0 trở lên hoặc iOS 14.0 trở lên\nMôn thể thao: Đạp xe, Chạy bộ\nKhối lượng: 45.6 gram (không bao gồm dây đeo)",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-xiaomi-watch-s5-127795-1.webp",
+   "dong-ho-thong-minh-xiaomi-watch-s5-127795-2.webp",
+   "dong-ho-thong-minh-xiaomi-watch-s5-127795-3.webp",
+   "dong-ho-thong-minh-xiaomi-watch-s5-127795-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-xiaomi-watch-s5.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Xiaomi Mi Band 11",
+  "price": 1490000,
+  "desc": "Xiaomi Mi Band 11 là đồng hồ thông minh. Thông số chính: màn hình 1.72 inch, chống nước 5 ATM, thời lượng pin Kéo dài lên đến 21 ngày, vật liệu viền Nhôm, mặt kính Kính cường lực cong 2.5D.",
+  "specs": "Màn hình: 1.72 inch\nTấm nền: AMOLED; Màn hình luôn hiển thị màu AOD; Độ sáng cực đại 2000 nits; Tần số quét 60Hz\nChống nước: 5 ATM\nThời lượng pin: Kéo dài lên đến 21 ngày\nVật liệu viền: Nhôm\nMặt kính: Kính cường lực cong 2.5D\nDây đeo: Cao Su\nĐộ phân giải: 520 x 212 pixels\nDung lượng pin: 233 mAh\nTương thích: Android 8.0 hoặc iOS 14.0 trở lên\nMôn thể thao: Chạy bộ\nKhối lượng: 15.6 gram",
+  "featured": false,
+  "images": [
+   "vong-deo-tay-thong-minh-xiaomi-mi-band-11-141527-1.webp",
+   "vong-deo-tay-thong-minh-xiaomi-mi-band-11-141527-2.webp",
+   "vong-deo-tay-thong-minh-xiaomi-mi-band-11-141527-3.webp",
+   "vong-deo-tay-thong-minh-xiaomi-mi-band-11-141527-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/vong-deo-tay-thong-minh-xiaomi-mi-band-11.html"
+ },
+ {
+  "cat": "DH",
+  "name": "Amazfit T-Rex 3 Pro",
+  "price": 9480000,
+  "desc": "Amazfit T-Rex 3 Pro là đồng hồ thông minh. Thông số chính: màn hình 1.5 inch, tấm nền AMOLED, chống nước 10 ATM, đường kính mặt 48mm, vật liệu viền Polymer.",
+  "specs": "Màn hình: 1.5 inch\nTấm nền: AMOLED\nChống nước: 10 ATM\nThời lượng pin: Sử dụng thông thường Tuổi thọ pin: Lên đến 25 ngày; Tuổi thọ pin khi sử dụng nhiều: Lên đến 10 ngày\nĐường kính mặt: 48mm\nVật liệu viền: Polymer\nMặt kính: Kính Sapphire\nDây đeo: Silicone\nĐộ phân giải: 480 x 480 pixels, 322 PPI, độ sáng 3000 nits\nDung lượng pin: 700 mAh (giá trị định mức)\nNghe gọi: Qua Bluetooth\nTương thích: Android 7.0 trở lên, iOS 15.0 trở lên\nMôn thể thao: Leo núi, thám hiểm, Đạp xe, Chạy bộ, Lặn chuyên nghiệp, Bơi lội\nKhối lượng: 52 gram",
+  "featured": false,
+  "images": [
+   "dong-ho-thong-minh-amazfit-t-rex-3-pro-106541-1.webp",
+   "dong-ho-thong-minh-amazfit-t-rex-3-pro-106541-2.webp",
+   "dong-ho-thong-minh-amazfit-t-rex-3-pro-106541-3.webp",
+   "dong-ho-thong-minh-amazfit-t-rex-3-pro-106541-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/dong-ho-thong-minh-amazfit-t-rex-3-pro.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Apple AirPods Pro 3",
+  "price": 5490000,
+  "desc": "Apple AirPods Pro 3 là thiết bị âm thanh. Thông số chính: bluetooth 5.3, kiểu đeo In Ear, cổng sạc Sạc MagSafe; USB-C, điều khiển Cảm ứng chạm.",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: Tai nghe: lên đến 8 giờ; Tai nghe + hộp sạc: lên đến 24 giờ\nKiểu đeo: In Ear\nTính năng: Chống ồn, Điều khiển giọng nói, Xuyên âm, Có mic đàm thoại, Sạc không dây\nCổng sạc: Sạc MagSafe; USB-C\nĐiều khiển: Cảm ứng chạm\nKhối lượng: Tai Nghe: 5,55 gram; Hộp Sạc + Tai Nghe: 43,99 gram",
+  "featured": false,
+  "images": [
+   "apple-airpods-pro-3-112582-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-airpods-pro-3.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Apple AirPods 4",
+  "price": 2990000,
+  "desc": "Apple AirPods 4 là thiết bị âm thanh. Thông số chính: bluetooth 5.3, kiểu đeo In Ear, tính năng Có mic đàm thoại, cổng sạc USB-C, điều khiển Cảm biến lực.",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: Thời gian nghe lên đến 5 giờ với một lần sạc; Thời gian đàm thoại lên đến 4,5 giờ với một lần sạc\nKiểu đeo: In Ear\nTính năng: Có mic đàm thoại\nCổng sạc: USB-C\nĐiều khiển: Cảm biến lực\nKhối lượng: Tai nghe: 4.3g; Hộp sạc: 32.3g",
+  "featured": false,
+  "images": [
+   "apple-airpods-4-42499-1.webp",
+   "apple-airpods-4-42499-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-airpods-4.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Apple AirPods Max 2",
+  "price": 14490000,
+  "desc": "Apple AirPods Max 2 là thiết bị âm thanh. Thông số chính: bluetooth 5.3, kiểu đeo Chụp tai, cổng sạc Cáp Sạc USB-C.",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: Lên đến 20 giờ với một lần sạc khi bật tính năng Chủ Động Khử Tiếng Ồn\nKiểu đeo: Chụp tai\nTính năng: Xuyên âm, Có mic đàm thoại, Chống ồn chủ động ANC\nMicro: Tổng cộng chín micrô:; Tám micrô dành cho tính năng Chủ Động Khử Tiếng Ồn\nCổng sạc: Cáp Sạc USB-C\nKhối lượng: AirPods Max 2, bao gồm đệm tai: 386,2 gram; Smart Case: 134,5 gram",
+  "featured": true,
+  "images": [
+   "apple-airpods-max-2-127021-1.webp",
+   "apple-airpods-max-2-127021-2.webp",
+   "apple-airpods-max-2-127021-3.webp",
+   "apple-airpods-max-2-127021-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/apple-airpods-max-2.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Sony WH-1000XM6",
+  "price": 9700000,
+  "desc": "Sony WH-1000XM6 là thiết bị âm thanh. Thông số chính: bluetooth 5.3, thời lượng pin Tắt chống ồn: 40 giờ; Bật chống ồn: 30 giờ, kiểu đeo Chụp tai, thời gian sạc 3.5 giờ, cổng sạc Type-C.",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: Tắt chống ồn: 40 giờ; Bật chống ồn: 30 giờ\nKiểu đeo: Chụp tai\nTính năng: Chống ồn, Điều khiển giọng nói, Xuyên âm, Có mic đàm thoại\nThời gian sạc: 3.5 giờ\nCổng sạc: Type-C\nĐiều khiển: Nút bấm vật lý; Cảm ứng\nỨng dụng: Sound Connect\nKhối lượng: 254 g",
+  "featured": false,
+  "images": [
+   "tai-nghe-chup-tai-sony-wh-1000xm6-58850-1.webp",
+   "tai-nghe-chup-tai-sony-wh-1000xm6-58850-2.webp",
+   "tai-nghe-chup-tai-sony-wh-1000xm6-58850-3.webp",
+   "tai-nghe-chup-tai-sony-wh-1000xm6-58850-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tai-nghe-chup-tai-sony-wh-1000xm6.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Samsung Galaxy Buds 4 Pro",
+  "price": 5660000,
+  "desc": "Samsung Galaxy Buds 4 Pro là thiết bị âm thanh. Thông số chính: bluetooth 6.1, kiểu đeo Nhét tai, tính năng Chống ồn, Chống nước, ứng dụng Samsung Wearable, khối lượng Tai nghe: 5.1g; hộp sạc: 44.3g.",
+  "specs": "Bluetooth: 6.1\nKiểu đeo: Nhét tai\nTính năng: Chống ồn, Chống nước\nỨng dụng: Samsung Wearable\nKhối lượng: Tai nghe: 5.1g; hộp sạc: 44.3g",
+  "featured": false,
+  "images": [
+   "tai-nghe-samsung-galaxy-buds-4-pro-97714-1.webp",
+   "tai-nghe-samsung-galaxy-buds-4-pro-97714-2.webp",
+   "tai-nghe-samsung-galaxy-buds-4-pro-97714-3.webp",
+   "tai-nghe-samsung-galaxy-buds-4-pro-97714-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tai-nghe-samsung-galaxy-buds-4-pro.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Bose QuietComfort Ultra Earbuds",
+  "price": 7190000,
+  "desc": "Bose QuietComfort Ultra Earbuds là thiết bị âm thanh. Thông số chính: bluetooth 5.3, thời lượng pin Thời lượng 6 giờ, kiểu đeo In Ear, thời gian sạc Tai nghe: 1 giờ; Hộp đựng: 3 giờ, cổng sạc USB-C; Vỏ sạc không dây (phụ kiện mua rời).",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: Thời lượng 6 giờ\nKiểu đeo: In Ear\nTính năng: Chống ồn, Điều khiển giọng nói, Có mic đàm thoại, Sạc không dây\nThời gian sạc: Tai nghe: 1 giờ; Hộp đựng: 3 giờ\nCổng sạc: USB-C; Vỏ sạc không dây (phụ kiện mua rời)\nỨng dụng: Bose\nKhối lượng: Earbuds: 6.24 g; Hộp đựng: 59.8 g",
+  "featured": false,
+  "images": [
+   "tai-nghe-bluetooth-bose-quietcomfort-ultra-earbuds-2-108078-1.webp",
+   "tai-nghe-bluetooth-bose-quietcomfort-ultra-earbuds-2-108078-2.webp",
+   "tai-nghe-bluetooth-bose-quietcomfort-ultra-earbuds-2-108078-3.webp",
+   "tai-nghe-bluetooth-bose-quietcomfort-ultra-earbuds-2-108078-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tai-nghe-bluetooth-bose-quietcomfort-ultra-earbuds-2.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Marshall Major 5",
+  "price": 3100000,
+  "desc": "Marshall Major 5 là thiết bị âm thanh. Thông số chính: bluetooth 5.3, thời lượng pin 100 giờ, kiểu đeo Chụp tai, thời gian sạc 3 giờ, cổng sạc USB-C; Sạc không dây.",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: 100 giờ\nKiểu đeo: Chụp tai\nTính năng: Chống ồn, Điều khiển giọng nói, Có mic đàm thoại, Sạc không dây\nThời gian sạc: 3 giờ\nCổng sạc: USB-C; Sạc không dây\nĐiều khiển: Phím nhấn\nỨng dụng: Marshall Bluetooth\nKhối lượng: 186 g",
+  "featured": false,
+  "images": [
+   "tai-nghe-chup-tai-marshall-major-5-42485-1.webp",
+   "tai-nghe-chup-tai-marshall-major-5-42485-2.webp",
+   "tai-nghe-chup-tai-marshall-major-5-42485-3.webp",
+   "tai-nghe-chup-tai-marshall-major-5-42485-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tai-nghe-chup-tai-marshall-major-5.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Anker Soundcore Liberty 4 NC",
+  "price": 1490000,
+  "desc": "Anker Soundcore Liberty 4 NC là thiết bị âm thanh. Thông số chính: bluetooth 5.3, thời lượng pin Tai nghe: 10 giờ; Hộp sạc: 50 giờ, kiểu đeo In Ear, tính năng Chống ồn, Có mic đàm thoại, Có app phiên dịch, micro 6 micro.",
+  "specs": "Bluetooth: 5.3\nThời lượng pin: Tai nghe: 10 giờ; Hộp sạc: 50 giờ\nKiểu đeo: In Ear\nTính năng: Chống ồn, Có mic đàm thoại, Có app phiên dịch\nMicro: 6 micro\nThời gian sạc: 2 giờ\nCổng sạc: Type-C\nĐiều khiển: Chạm cảm ứng\nỨng dụng: Soundcore",
+  "featured": false,
+  "images": [
+   "tai-nghe-bluetooth-anker-soundcore-liberty-4-55556-1.webp",
+   "tai-nghe-bluetooth-anker-soundcore-liberty-4-55556-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tai-nghe-bluetooth-anker-soundcore-liberty-4.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Loa JBL Flip 7",
+  "price": 3190000,
+  "desc": "Loa JBL Flip 7 là thiết bị âm thanh. Thông số chính: công suất Woofer: 25W RMS; Tweeter: 10W RMS, bluetooth 5.4, thời lượng pin 14 giờ, chống nước IP68, thời gian sạc 2.5 giờ.",
+  "specs": "Công suất: Woofer: 25W RMS; Tweeter: 10W RMS\nBluetooth: 5.4\nThời lượng pin: 14 giờ\nChống nước: IP68\nTính năng: Chống nước, Kết nối nhiều loa cùng lúc, Chống bụi\nThời gian sạc: 2.5 giờ\nCổng sạc: USB-C\nDải tần: 60 Hz - 20 kHz\nỨng dụng: JBL Portable",
+  "featured": false,
+  "images": [
+   "loa-bluetooth-jbl-flip-7-42523-1.webp",
+   "loa-bluetooth-jbl-flip-7-42523-2.webp",
+   "loa-bluetooth-jbl-flip-7-42523-3.webp",
+   "loa-bluetooth-jbl-flip-7-42523-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/loa-bluetooth-jbl-flip-7.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Loa JBL Charge 6",
+  "price": 4590000,
+  "desc": "Loa JBL Charge 6 là thiết bị âm thanh. Thông số chính: bluetooth 5.4, thời lượng pin 28 giờ, chống nước IP68, thời gian sạc 3 giờ, cổng sạc USB-C.",
+  "specs": "Công suất: Woofer: 30W RMS; Tweeter: 10W RMS; Tổng công suất tối đa: 45W\nBluetooth: 5.4\nThời lượng pin: 28 giờ\nChống nước: IP68\nTính năng: Chống nước, Kết nối nhiều loa cùng lúc, Chống bụi\nThời gian sạc: 3 giờ\nCổng sạc: USB-C\nDải tần: 56 Hz - 20 kHz (-6 dB)\nỨng dụng: JBL Portable",
+  "featured": false,
+  "images": [
+   "loa-bluetooth-jbl-charge-6-42483-1.webp",
+   "loa-bluetooth-jbl-charge-6-42483-2.webp",
+   "loa-bluetooth-jbl-charge-6-42483-3.webp",
+   "loa-bluetooth-jbl-charge-6-42483-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/loa-bluetooth-jbl-charge-6.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Loa Marshall Acton III",
+  "price": 7070000,
+  "desc": "Loa Marshall Acton III là thiết bị âm thanh. Thông số chính: công suất 60 W, bluetooth 5.2, thời lượng pin Cắm nguồn trực tiếp, tính năng Kháng nước IP64, cổng sạc Nguồn C7.",
+  "specs": "Công suất: 60 W\nBluetooth: 5.2\nThời lượng pin: Cắm nguồn trực tiếp\nTính năng: Kháng nước IP64\nCổng sạc: Nguồn C7\nỨng dụng: Marshall Bluetooth",
+  "featured": false,
+  "images": [
+   "loa-bluetooth-marshall-acton-iii-42924-1.webp",
+   "loa-bluetooth-marshall-acton-iii-42924-2.webp",
+   "loa-bluetooth-marshall-acton-iii-42924-3.webp",
+   "loa-bluetooth-marshall-acton-iii-42924-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/loa-bluetooth-marshall-acton-iii.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Loa Harman Kardon Aura Studio 5",
+  "price": 7990000,
+  "desc": "Loa Harman Kardon Aura Studio 5 là thiết bị âm thanh. Thông số chính: công suất 2x 20 W + 1x 20W + 1x 100 W RMS, bluetooth 5.4, tính năng Có đèn LED, Kết nối nhiều loa cùng lúc, dải tần 45 Hz – 20 kHz (-6 dB), ứng dụng Harman Kardon One.",
+  "specs": "Công suất: 2x 20 W + 1x 20W + 1x 100 W RMS\nBluetooth: 5.4\nTính năng: Có đèn LED, Kết nối nhiều loa cùng lúc\nDải tần: 45 Hz – 20 kHz (-6 dB)\nỨng dụng: Harman Kardon One",
+  "featured": false,
+  "images": [
+   "loa-bluetooth-harman-kardon-aura-studio-5-101609-1.webp",
+   "loa-bluetooth-harman-kardon-aura-studio-5-101609-2.webp",
+   "loa-bluetooth-harman-kardon-aura-studio-5-101609-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/loa-bluetooth-harman-kardon-aura-studio-5.html"
+ },
+ {
+  "cat": "AT",
+  "name": "Loa Bose SoundLink Flex 2",
+  "price": 3719000,
+  "desc": "Loa Bose SoundLink Flex 2 là thiết bị âm thanh. Thông số chính: bluetooth 5.3, phạm vi tới 9m, thời lượng pin 12 giờ, chống nước Kháng nước, kháng bụi IP67, tính năng Có Mic đàm thoại, thời gian sạc 4 giờ.",
+  "specs": "Bluetooth: 5.3, phạm vi tới 9m\nThời lượng pin: 12 giờ\nChống nước: Kháng nước, kháng bụi IP67\nTính năng: Có Mic đàm thoại\nThời gian sạc: 4 giờ\nCổng sạc: USB-C",
+  "featured": false,
+  "images": [
+   "loa-bose-soundlink-flex-2-92407-1.webp",
+   "loa-bose-soundlink-flex-2-92407-2.webp",
+   "loa-bose-soundlink-flex-2-92407-3.webp",
+   "loa-bose-soundlink-flex-2-92407-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/loa-bose-soundlink-flex-2.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Canon EOS R50 kèm ống kính 18-45mm",
+  "price": 17490000,
+  "desc": "Canon EOS R50 kèm ống kính 18-45mm là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 24.2MP, cảm biến APS-C CMOS, quay phim 4K, loại máy Mirrorless (không gương lật), độ nhạy sáng ISO 100 đến 32000 (mở rộng: 51200).",
+  "specs": "Độ phân giải ảnh: 24.2MP\nCảm biến: APS-C CMOS\nQuay phim: 4K\nLoại máy: Mirrorless (không gương lật)\nĐộ nhạy sáng ISO: 100 đến 32000 (mở rộng: 51200)\nMàn hình: LCD 3.0\nChụp liên tục: Lên đến 15 khung hình/giây cho tối đa 28 Khung hình (JPEG)/7 Khung hình (RAW)\nMàn trập: Điện tử; 1/8000 đến 30 giây; Màn trập điện tử phía trước; 1/4000 đến 30 giây\nThẻ nhớ: SD/SDHC/SDXC\nKết nối: Wifi/Bluetooth\nPin: LP-E17 Rechargeable Lithium Polymer, 7.2 VDC, 1040 mAh\nKích thước: 116.3 x 85.5 x 68.8 mm\nKhối lượng: 375 g (gồm pin và thẻ nhớ); 328g (chỉ thân máy)",
+  "featured": false,
+  "images": [
+   "may-anh-canon-eos-r50-78226-1.webp",
+   "may-anh-canon-eos-r50-78226-2.webp",
+   "may-anh-canon-eos-r50-78226-3.webp",
+   "may-anh-canon-eos-r50-78226-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-canon-eos-r50.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Canon EOS R8",
+  "price": 26990000,
+  "desc": "Canon EOS R8 là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 24.2 Megapixel, cảm biến 24.2MP Full-Frame CMOS, quay phim 4K, loại máy Full-frame, độ nhạy sáng ISO 100 đến 102400 (Mở rộng: 50 đến 204.800).",
+  "specs": "Độ phân giải ảnh: 24.2 Megapixel\nCảm biến: 24.2MP Full-Frame CMOS\nQuay phim: 4K\nLoại máy: Full-frame\nNgàm ống kính: Canon RF; Loại Kính Ngắm Built-In Electronic (OLED)\nĐộ nhạy sáng ISO: 100 đến 102400 (Mở rộng: 50 đến 204.800)\nMàn hình: Cảm ứng LCD đa góc 3 inch\nChống rung: Sensor-Shift, 5-Axis (chỉ cho video)\nChụp liên tục: Màn trập điện tử; Lên đến 40 khung hình/giây cho tối đa 120 Khung hình (JPEG)/56 Khung hình (RAW)\nMàn trập: Điện tử; 1/16000 lên đến 30 giây ở Chế độ thủ công; 1/16000 lên đến 30 giây ở Chế độ Time\nThẻ nhớ: Khe cắm đơn: SD/SDHC/SDXC\nKết nối: 2.4 / 5 GHz; Bluetooth 4.2 Control\nPin: 1 x Pin LP-E17 Rechargeable Lithium Polymer\nKích thước: 132.59 x 86.11 x 70.1 mm\nKhối lượng: 461 g (bao gồm pin, thẻ nhớ); 414g (chỉ thân máy)",
+  "featured": false,
+  "images": [
+   "may-anh-canon-eos-r8-86275-1.webp",
+   "may-anh-canon-eos-r8-86275-2.webp",
+   "may-anh-canon-eos-r8-86275-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-canon-eos-r8.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Canon EOS R6 Mark III",
+  "price": 58490000,
+  "desc": "Canon EOS R6 Mark III là thiết bị ghi hình. Thông số chính: cảm biến Full-Frame, quay phim 4K, loại máy Full-frame, ngàm ống kính Canon RF, màn hình LCD cảm ứng khớp nối.",
+  "specs": "Độ phân giải ảnh: Thực tế: 25,6 Megapixel; Hiệu quả: 24,2 Megapixel (6000 × 4000)\nCảm biến: Full-Frame\nQuay phim: 4K\nLoại máy: Full-frame\nNgàm ống kính: Canon RF\nĐộ nhạy sáng ISO: 100-102.400 (tự động/ thủ công); Mở rộng 50-204.800\nMàn hình: LCD cảm ứng khớp nối\nChống rung: 5 trục (Sensor)\nChụp liên tục: Màn trập cơ: lên tới 12 khung hình/giây ở 24 MP (JPEG/RAW)\nMàn trập: Cơ: 1/8000 → 30 giây; Màn trập điện tử: 1/16000 → 30 giây\nThẻ nhớ: Dual Slot: SD/SDHC/SDXC (UHS-II)\nKết nối: WiFi, Bluetooth\nPin: LP-E6NH Lithium-Ion\nKích thước: 138,4 × 98,4 × 88,4 mm\nKhối lượng: 588 g (có pin, thẻ nhớ)",
+  "featured": false,
+  "images": [
+   "may-anh-canon-eos-r6-mark-iii-117567-1.webp",
+   "may-anh-canon-eos-r6-mark-iii-117567-2.webp",
+   "may-anh-canon-eos-r6-mark-iii-117567-3.webp",
+   "may-anh-canon-eos-r6-mark-iii-117567-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-canon-eos-r6-mark-iii.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Canon PowerShot V1",
+  "price": 21390000,
+  "desc": "Canon PowerShot V1 là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 22.3MP, cảm biến CMOS 1.4\", quay phim 4K, loại máy Compact (pns), ngàm ống kính Ống kính tương đương 16-50mm f/2.8-4.5.",
+  "specs": "Độ phân giải ảnh: 22.3MP\nCảm biến: CMOS 1.4\"\nQuay phim: 4K\nLoại máy: Compact (pns)\nNgàm ống kính: Ống kính tương đương 16-50mm f/2.8-4.5\nĐộ nhạy sáng ISO: Photo: 100 – 32,000 (mở rộng: 100 – 51,200); Video: 100 – 12,800 (mở rộng: 100 – 25,600)\nMàn hình: Cảm ứng xoay lật 3″ 1,04m điểm\nChụp liên tục: Lên đến 30 khung hình/giây\nThẻ nhớ: 1 khe: SD/SDHC/SDXC (UHS-II)\nKích thước: 118.3 x 68 x 52.5mm",
+  "featured": false,
+  "images": [
+   "may-anh-canon-powershot-v1-104437-1.webp",
+   "may-anh-canon-powershot-v1-104437-2.webp",
+   "may-anh-canon-powershot-v1-104437-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-canon-powershot-v1.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Sony Alpha 6700",
+  "price": 29990000,
+  "desc": "Sony Alpha 6700 là thiết bị ghi hình. Thông số chính: cảm biến Exmor R CMOS loại APS-C (23,3 x 15,5 mm), quay phim 4K, loại máy Mirrorless (không gương lật), ngàm ống kính E-mount, màn hình LCD TFT 7.5cm (3.0\"), cảm ứng.",
+  "specs": "Độ phân giải ảnh: Ảnh tĩnh: 26,0 MP (hiệu dụng), 27,0 MP (tổng), Phim: 19,9 MP\nCảm biến: Exmor R CMOS loại APS-C (23,3 x 15,5 mm)\nQuay phim: 4K\nLoại máy: Mirrorless (không gương lật)\nNgàm ống kính: E-mount\nĐộ nhạy sáng ISO: Ảnh tĩnh: 100-32000 (mở rộng 50-102400), Phim: 100-32000\nMàn hình: LCD TFT 7.5cm (3.0\"), cảm ứng\nChống rung: Cơ chế dịch chuyển cảm biến hình ảnh với tính năng bù 5 trục\nChụp liên tục: Hi+: 11 fps\nMàn trập: Cơ/Điện tử: 1/4000-30s (cơ), 1/8000-30s (điện tử)\nThẻ nhớ: 1x SD (UHS-I/II)\nKết nối: Wi-Fi (2.4/5GHz), Bluetooth 4.2\nPin: NP-FZ100\nKích thước: 122.0 x 69.0 x 75.1 mm\nKhối lượng: 493 g (với pin và thẻ nhớ)",
+  "featured": false,
+  "images": [
+   "may-anh-ky-thuat-so-sony-ilce-6700-body-only-102058-1.webp",
+   "may-anh-ky-thuat-so-sony-ilce-6700-body-only-102058-2.webp",
+   "may-anh-ky-thuat-so-sony-ilce-6700-body-only-102058-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-ky-thuat-so-sony-ilce-6700-body-only.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Sony Alpha 7 IV",
+  "price": 41990000,
+  "desc": "Sony Alpha 7 IV là thiết bị ghi hình. Thông số chính: độ phân giải ảnh Xấp xỉ 33 MP (hiệu dụng), 34.1 MP (tổng), quay phim 4K, loại máy Full-frame, ngàm ống kính Ngàm E-mount, độ nhạy sáng ISO Tự động, 100 đến 51200 (Mở rộng: 50 đến 204800).",
+  "specs": "Độ phân giải ảnh: Xấp xỉ 33 MP (hiệu dụng), 34.1 MP (tổng)\nCảm biến: Full-frame 35 mm (35,9 x 23,9 mm), cảm biến Exmor R CMOS\nQuay phim: 4K\nLoại máy: Full-frame\nNgàm ống kính: Ngàm E-mount\nĐộ nhạy sáng ISO: Tự động, 100 đến 51200 (Mở rộng: 50 đến 204800)\nMàn hình: TFT LCD 3.0\" (7,5 cm), cảm ứng\nChống rung: Cơ chế dịch chuyển cảm biến 5 trục, bù 5,5 stop (chuẩn CIPA)\nChụp liên tục: Lên đến 10 khung hình; giây ở 33 MP cho tối đa 828 khung hình (RAW); Không giới hạn khung hình (JPEG)\nMàn trập: Cơ / Điện tử, 1/8000s – 30s, Bulb\nThẻ nhớ: 2 khe (SD UHS-I/II, CFexpress Type A)\nKết nối: Wi-Fi, Bluetooth 4.1\nPin: NP-FZ100\nKích thước: 131,3 × 96,4 × 79,8 mm (thân)\nKhối lượng: 658 g (bao gồm pin và thẻ)",
+  "featured": false,
+  "images": [
+   "may-anh-sony-alpha-a7-mark-iv-85184-1.webp",
+   "may-anh-sony-alpha-a7-mark-iv-85184-2.webp",
+   "may-anh-sony-alpha-a7-mark-iv-85184-3.webp",
+   "may-anh-sony-alpha-a7-mark-iv-85184-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-sony-alpha-a7-mark-iv.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Sony ZV-E10 II",
+  "price": 23410000,
+  "desc": "Sony ZV-E10 II là thiết bị ghi hình. Thông số chính: cảm biến CMOS Exmor R APS-C 26MP Bộ xử lý BIONZ XR, quay phim 4K, loại máy Mirrorless (không gương lật), ngàm ống kính Ống kính rời; Ngàm Sony E-mount, màn hình LCD TFT 3.0\" cảm ứng.",
+  "specs": "Độ phân giải ảnh: 26.0MP (Ảnh tĩnh hiệu dụng); 27.0MP (Tổng số điểm ảnh)\nCảm biến: CMOS Exmor R APS-C 26MP Bộ xử lý BIONZ XR\nQuay phim: 4K\nLoại máy: Mirrorless (không gương lật)\nNgàm ống kính: Ống kính rời; Ngàm Sony E-mount\nĐộ nhạy sáng ISO: Ảnh tĩnh: ISO 100–32000 (mở rộng 50–102400); Phim: ISO 100–32000\nMàn hình: LCD TFT 3.0\" cảm ứng\nChụp liên tục: 11 fps\nMàn trập: Điện tử\nThẻ nhớ: 1 x SD (UHS-I/II)\nKết nối: Wi-Fi (2.4GHz / 5GHz); Bluetooth 4.2\nPin: NP-FZ100 có thể chụp khoảng 610 bức ảnh cho mỗi lần sạc\nKích thước: 114.8 x 67.5 x 54.2 mm\nKhối lượng: 292 g (Body)",
+  "featured": false,
+  "images": [
+   "may-anh-sony-zv-e10-ii-zv-e10m2-87963-1.webp",
+   "may-anh-sony-zv-e10-ii-zv-e10m2-87963-2.webp",
+   "may-anh-sony-zv-e10-ii-zv-e10m2-87963-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-sony-zv-e10-ii-zv-e10m2.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Fujifilm X100VI",
+  "price": 54500000,
+  "desc": "Fujifilm X100VI là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 40.2 MP (7728 × 5152), 14-bit, cảm biến APS-C, quay phim 6.2K, loại máy Compact (pns), ngàm ống kính FUJINON Single focal length lens 23mm F2.0.",
+  "specs": "Độ phân giải ảnh: 40.2 MP (7728 × 5152), 14-bit\nCảm biến: APS-C\nQuay phim: 6.2K\nLoại máy: Compact (pns)\nNgàm ống kính: FUJINON Single focal length lens 23mm F2.0\nĐộ nhạy sáng ISO: Ảnh: 125–12.800 (mở rộng 64–51.200); Video: 125–12.800 (mở rộng 25.600)\nMàn hình: LCD cảm ứng nghiêng\nChống rung: Dịch chuyển cảm biến, kỹ thuật số 5 trục (chỉ video)\nChụp liên tục: Màn trập điện tử:; Lên tới 13 fps – tối đa 80 JPEG / 38 RAW; Lên tới 8.9 fps – tối đa 84 JPEG / 38 RAW\nMàn trập: Cơ: 1/4000–15 phút (tùy chế độ), bulb đến 60 phút; Điện tử: 1/180000–15 phút\nThẻ nhớ: SD/SDHC/SDXC (Single slot)\nKết nối: Wi-Fi 5, Bluetooth 4.2\nPin: NP-W126S (310 ảnh)\nKích thước: 128 x 74.8 x 55.3 mm\nKhối lượng: 521 g (Có pin, thẻ nhớ); 471 g (Chỉ thân máy)",
+  "featured": true,
+  "images": [
+   "may-anh-fujifilm-x100vi-118357-1.webp",
+   "may-anh-fujifilm-x100vi-118357-2.webp",
+   "may-anh-fujifilm-x100vi-118357-3.webp",
+   "may-anh-fujifilm-x100vi-118357-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-fujifilm-x100vi.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Fujifilm X-T5",
+  "price": 35800000,
+  "desc": "Fujifilm X-T5 là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 40.2MP, cảm biến (APS-C) CMOS, quay phim 6.2K, loại máy Mirrorless (không gương lật), màn hình LCD nghiêng ba chiều.",
+  "specs": "Độ phân giải ảnh: 40.2MP\nCảm biến: (APS-C) CMOS\nQuay phim: 6.2K\nLoại máy: Mirrorless (không gương lật)\nĐộ nhạy sáng ISO: 125 đến 12.800 ở Chế độ Thủ công (Mở rộng: 125 đến 256.000)\nMàn hình: LCD nghiêng ba chiều\nChống rung: Sensor-Shift, 5-Axis\nChụp liên tục: 20 fps\nMàn trập: Cơ học: 1/8000 đến 30 giây ở chế độ Program\nThẻ nhớ: SD/SDHC/SDXC (UHS-II)\nKết nối: Wifi, Bluetooth\nPin: NP-W235 Rechargeable Lithium-Ion\nKích thước: 129.5 x 91 x 63.8 mm\nKhối lượng: 557 g (bao gồm pin, thẻ nhớ) 476g (chỉ thân máy)",
+  "featured": false,
+  "images": [
+   "may-anh-fujifilm-x-t5-91045-1.webp",
+   "may-anh-fujifilm-x-t5-91045-2.webp",
+   "may-anh-fujifilm-x-t5-91045-3.webp",
+   "may-anh-fujifilm-x-t5-91045-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-fujifilm-x-t5.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Fujifilm X-M5",
+  "price": 20900000,
+  "desc": "Fujifilm X-M5 là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 26.1MP hiệu dụng (6240 x 4160), cảm biến APS-C CMOS (23.5 x 15.6 mm), quay phim 6.2K, loại máy Mirrorless (không gương lật), ngàm ống kính Ngàm FUJIFILM X.",
+  "specs": "Độ phân giải ảnh: 26.1MP hiệu dụng (6240 x 4160)\nCảm biến: APS-C CMOS (23.5 x 15.6 mm)\nQuay phim: 6.2K\nLoại máy: Mirrorless (không gương lật)\nNgàm ống kính: Ngàm FUJIFILM X\nĐộ nhạy sáng ISO: Ảnh: 160–12.800 (mở rộng 80–51.200); Video: 125–12.800 (mở rộng 25.600)\nMàn hình: LCD cảm ứng xoay nghiêng 3 chiều\nChống rung: Điện tử (video)\nChụp liên tục: Điện tử: tối đa 30 fps @20.9MP, 20 fps @26.1MP, 10 fps, 8 fps; Cơ học: tối đa 8 fps @26.1MP\nMàn trập: Cơ học: 1/4000 – 900s, bulb tối đa 60 phút; Điện tử: 1/32000 – 900s, bulb tối đa 1 giây\nThẻ nhớ: 1 khe SD/SDHC/SDXC\nKết nối: Wi-Fi (802.11b/g/n), Bluetooth 4.2\nPin: Lithium-Ion sạc lại\nKích thước: 111.9 × 66.6 × 38 mm\nKhối lượng: 355 g (thân máy)",
+  "featured": false,
+  "images": [
+   "may-anh-fujifilm-x-m5-114771-1.webp",
+   "may-anh-fujifilm-x-m5-114771-2.webp",
+   "may-anh-fujifilm-x-m5-114771-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-fujifilm-x-m5.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Ricoh GR IV",
+  "price": 39990000,
+  "desc": "Ricoh GR IV là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 25.74 Megapixel, cảm biến CMOS APS-C (23.3 x 15.5 mm), quay phim Full HD, loại máy Compact (pns), ngàm ống kính Cố định, 7 thành phần trong 5 nhóm.",
+  "specs": "Độ phân giải ảnh: 25.74 Megapixel\nCảm biến: CMOS APS-C (23.3 x 15.5 mm)\nQuay phim: Full HD\nLoại máy: Compact (pns)\nNgàm ống kính: Cố định, 7 thành phần trong 5 nhóm\nĐộ nhạy sáng ISO: 100 – 204.800\nMàn hình: LCD cảm ứng cố định 3 inch\nChống rung: Sensor-Shift 5 trục\nMàn trập: Cơ học, 1/4000s – 30s\nThẻ nhớ: 1 khe microSD/microSDHC/microSDXC (UHS-I)\nKết nối: Wi-Fi 6 (2.4/5 GHz 802.11ax), Bluetooth 5.3\nPin: DB-120, 1800 mAh, ~250 ảnh\nKích thước: 109,4 x 61,1 x 32,7 mm (không gồm phần lồi)\nKhối lượng: 228 g (thân máy), 262 g (có pin & thẻ nhớ)",
+  "featured": false,
+  "images": [
+   "may-anh-ricoh-gr-iv-114707-1.webp",
+   "may-anh-ricoh-gr-iv-114707-2.webp",
+   "may-anh-ricoh-gr-iv-114707-3.webp",
+   "may-anh-ricoh-gr-iv-114707-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-ricoh-gr-iv.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Fujifilm Instax Mini Evo",
+  "price": 5490000,
+  "desc": "Fujifilm Instax Mini Evo là thiết bị ghi hình. Thông số chính: độ phân giải ảnh 2560 x 1920, cảm biến CMOS 1/5 inch, loại máy Chụp in liền, độ nhạy sáng ISO 100 đến 1600, màn hình LCD 3.0 inch.",
+  "specs": "Độ phân giải ảnh: 2560 x 1920\nCảm biến: CMOS 1/5 inch\nLoại máy: Chụp in liền\nĐộ nhạy sáng ISO: 100 đến 1600\nMàn hình: LCD 3.0 inch\nMàn trập: 1/4 - 1/8000 giây\nThẻ nhớ: MicroSD/MicroSDHC\nKết nối: Bluetooth 4.2\nPin: Lithium ion (không thể tháo rời)\nKích thước: 87 x 122.9 x 36 mm\nKhối lượng: 285 g",
+  "featured": false,
+  "images": [
+   "may-anh-fujifilm-instax-mini-evo-64352-1.webp",
+   "may-anh-fujifilm-instax-mini-evo-64352-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-anh-fujifilm-instax-mini-evo.html"
+ },
+ {
+  "cat": "MA",
+  "name": "DJI Osmo Pocket 3",
+  "price": 9204000,
+  "desc": "DJI Osmo Pocket 3 là thiết bị ghi hình. Thông số chính: cảm biến CMOS, pin 1300 mAh, chống rung ActiveTrack 6.0, thẻ nhớ MicroSD (tối đa 512 GB), kết nối Bluetooth; Wi-Fi.",
+  "specs": "Quay phim: 4K (16:9): 3840×2160@24/25/30/48/50/60fps; 2.7K (16:9): 2688×1512@24/25/30/48/50/60fps\nCảm biến: CMOS\nPin: 1300 mAh\nChống rung: ActiveTrack 6.0\nMàn hình: Cảm ứng: 2.0 inch; Độ phân giải: 314×556; Độ sáng: 700 nits\nThẻ nhớ: MicroSD (tối đa 512 GB)\nKết nối: Bluetooth; Wi-Fi\nKích thước: 139.7 × 42.2 × 33.5 mm (L×W×H)\nKhối lượng: 179 g",
+  "featured": false,
+  "images": [
+   "may-quay-chong-rung-dji-osmo-pocket-3-standard-4k-71385-1.webp",
+   "may-quay-chong-rung-dji-osmo-pocket-3-standard-4k-71385-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-quay-chong-rung-dji-osmo-pocket-3-standard-4k.html"
+ },
+ {
+  "cat": "MA",
+  "name": "GoPro Hero 13 Black",
+  "price": 9000000,
+  "desc": "GoPro Hero 13 Black là thiết bị ghi hình. Thông số chính: pin Tích hợp cho phép sử dụng lên đến 5 giờ, chống rung HyperSmooth 6.0 với AutoBoost, kết nối Bluetooth.",
+  "specs": "Quay phim: 5.3K60/50 ips, 4K120/100 ips, 2.7K240/200 ips, 1080p240/200 ips; Tỷ lệ khung hình 16:9, 9:16, 4:3, 8:7\nPin: Tích hợp cho phép sử dụng lên đến 5 giờ\nChống rung: HyperSmooth 6.0 với AutoBoost\nMàn hình: Cảm ứng phía sau 2.27 inch; Màn hình phía trước 1,4 inch để hiển thị xem trước hoặc trạng thái\nKết nối: Bluetooth",
+  "featured": false,
+  "images": [
+   "camera-hanh-trinh-gopro-hero-13-black-87608-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/camera-hanh-trinh-gopro-hero-13-black.html"
+ },
+ {
+  "cat": "MA",
+  "name": "Insta360 X4",
+  "price": 11290000,
+  "desc": "Insta360 X4 là thiết bị ghi hình. Thông số chính: cảm biến Kích thước cảm biến 1/2 inch, kích thước 46 x 123.6 x 37.6mm, khối lượng 203 g.",
+  "specs": "Quay phim: 360°: 8K: 7680 x 3840 ở tốc độ 30/25/24 khung hình/giây; 5,7K+: 5760 x 2880 ở tốc độ 30/25/24 khung hình/giây\nCảm biến: Kích thước cảm biến 1/2 inch\nMàn hình: Cảm ứng 2,5 inch; kính cường lực Corning Gorilla Glass\nThẻ nhớ: Nên sử dụng thẻ SD ở định dạng exFAT, loại tốc độ UHS-I V30, có dung lượng lưu trữ tối đa 1 TB\nKết nối: 2.4GHz, 5GHz 802.11a/b/g/n/ac (Hỗ trợ không dây đầy đủ có sẵn cho iOS và Android)\nKích thước: 46 x 123.6 x 37.6mm\nKhối lượng: 203 g",
+  "featured": false,
+  "images": [
+   "camera-hanh-trinh-insta-360-x4-78144-1.webp",
+   "camera-hanh-trinh-insta-360-x4-78144-2.webp",
+   "camera-hanh-trinh-insta-360-x4-78144-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/camera-hanh-trinh-insta-360-x4.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Robot hút bụi Dreame X60 Ultra",
+  "price": 25390000,
+  "desc": "Robot hút bụi Dreame X60 Ultra là thiết bị cho nhà thông minh. Thông số chính: lực hút 36.000Pa, pin 6.400 mAh, dung tích nước Nước sạch: 4,2L; Nước bẩn: 3,0L, ứng dụng Dreamhome.",
+  "specs": "Lực hút: 36.000Pa\nPin: 6.400 mAh\nDung tích nước: Nước sạch: 4,2L; Nước bẩn: 3,0L\nỨng dụng: Dreamhome\nKích thước: Robot: 35 x 35 x 7.95cm; Kích thước trạm sạc: 39 x 42.3 x 49.9cm\nKhối lượng: Trọng lượng robot hút bụi: 4,7kg; Trọng lượng trạm sạc: 10,6kg",
+  "featured": false,
+  "images": [
+   "robot-hut-bui-dreame-x60-ultra-126702-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/robot-hut-bui-dreame-x60-ultra.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Robot hút bụi Roborock Qrevo 2 Pro",
+  "price": 12490000,
+  "desc": "Robot hút bụi Roborock Qrevo 2 Pro là thiết bị cho nhà thông minh. Thông số chính: lực hút 25.000 Pa, pin 5200 mAh, dung tích nước Robot 67ml; Trạm: nước sạch 4L, nước bẩn 3L, ứng dụng Roborock App.",
+  "specs": "Lực hút: 25.000 Pa\nPin: 5200 mAh\nDung tích nước: Robot 67ml; Trạm: nước sạch 4L, nước bẩn 3L\nChế độ hút: Hút bụi; Hút & lau đồng thời; Lau xoay kép 200 vòng/phút, 30 cấp độ nước\nỨng dụng: Roborock App\nKích thước: Robot 352 × 350 × 96.6 mm; Dock sạc 402 × 494 × 450 mm",
+  "featured": false,
+  "images": [
+   "robot-hut-bui-lau-nha-roborock-qrevo-2-pro-135050-1.webp",
+   "robot-hut-bui-lau-nha-roborock-qrevo-2-pro-135050-2.webp",
+   "robot-hut-bui-lau-nha-roborock-qrevo-2-pro-135050-3.webp",
+   "robot-hut-bui-lau-nha-roborock-qrevo-2-pro-135050-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/robot-hut-bui-lau-nha-roborock-qrevo-2-pro.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Robot hút bụi Ecovacs X11 OmniCyclone",
+  "price": 19449000,
+  "desc": "Robot hút bụi Ecovacs X11 OmniCyclone là thiết bị cho nhà thông minh. Thông số chính: lực hút 19.500 Pa, pin 6400 mAh, dung tích nước Nước sạch: 3.2 Lít; Nước bẩn: 2.7 L, ứng dụng Ecovacs Home, khối lượng Robot: 5.3 kg; Trạm sạc: 10.3 kg.",
+  "specs": "Lực hút: 19.500 Pa\nPin: 6400 mAh\nDung tích nước: Nước sạch: 3.2 Lít; Nước bẩn: 2.7 L\nChế độ hút: Chỉ hút bụi; Làm sạch điểm; Hút và lau nhà đồng thời; Hút bụi trước lau nhà sau\nỨng dụng: Ecovacs Home\nKích thước: Robot: 35.3 x 35.1 x 9.8 cm; Trạm sạc: 38 x 33.5 x 46.5 cm\nKhối lượng: Robot: 5.3 kg; Trạm sạc: 10.3 kg",
+  "featured": false,
+  "images": [
+   "robot-hut-bui-ecovacs-x11-omni-cyclone-112213-1.webp",
+   "robot-hut-bui-ecovacs-x11-omni-cyclone-112213-2.webp",
+   "robot-hut-bui-ecovacs-x11-omni-cyclone-112213-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/robot-hut-bui-ecovacs-x11-omni-cyclone.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Robot hút bụi Xiaomi H50",
+  "price": 6990000,
+  "desc": "Robot hút bụi Xiaomi H50 là thiết bị cho nhà thông minh. Thông số chính: lực hút 10.000Pa, pin 4800 mAh, dung tích nước Nước sạch: 4L; Nước bẩn: 4L, ứng dụng Xiaomi Home, kích thước 355 × 353.5 × 93mm.",
+  "specs": "Lực hút: 10.000Pa\nPin: 4800 mAh\nDung tích nước: Nước sạch: 4L; Nước bẩn: 4L\nChế độ hút: Hút bụi trước khi lau; Hút bụi; Lau nhà; Hút & lau\nỨng dụng: Xiaomi Home\nKích thước: 355 × 353.5 × 93mm\nKhối lượng: 3.7 kg",
+  "featured": false,
+  "images": [
+   "robot-hut-bui-xiaomi-vacuum-h50-127292-1.webp",
+   "robot-hut-bui-xiaomi-vacuum-h50-127292-2.webp",
+   "robot-hut-bui-xiaomi-vacuum-h50-127292-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/robot-hut-bui-xiaomi-vacuum-h50.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Robot hút bụi DJI ROMO S",
+  "price": 13990000,
+  "desc": "Robot hút bụi DJI ROMO S là thiết bị cho nhà thông minh. Thông số chính: lực hút 25.000 Pa, pin 5.000 mAh, chế độ hút Hút + lau; Chỉ hút; Chỉ lau; Hút rồi lau, ứng dụng DJI Home, khối lượng Robot: 4,4 kg; Trạm sạc: 10 kg.",
+  "specs": "Lực hút: 25.000 Pa\nPin: 5.000 mAh\nDung tích nước: Bình chứa nước sạch: 4 lít; Bình chứa nước thải: 3,2 lít\nChế độ hút: Hút + lau; Chỉ hút; Chỉ lau; Hút rồi lau\nỨng dụng: DJI Home\nKích thước: Robot: 35.1 × 35.1 × 9.8 cm; Trạm sạc: 45.3 × 42.5 × 44 cm\nKhối lượng: Robot: 4,4 kg; Trạm sạc: 10 kg",
+  "featured": false,
+  "images": [
+   "robot-hut-bui-lau-nha-dji-romo-s-128660-1.webp",
+   "robot-hut-bui-lau-nha-dji-romo-s-128660-2.webp",
+   "robot-hut-bui-lau-nha-dji-romo-s-128660-3.webp",
+   "robot-hut-bui-lau-nha-dji-romo-s-128660-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/robot-hut-bui-lau-nha-dji-romo-s.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Robot hút bụi Eufy Omni E28",
+  "price": 9490000,
+  "desc": "Robot hút bụi Eufy Omni E28 là thiết bị cho nhà thông minh. Thông số chính: lực hút 20000 Pa, chế độ hút Tự động; Cạnh tường; Tại chỗ; Hẹn giờ.",
+  "specs": "Lực hút: 20000 Pa\nChế độ hút: Tự động; Cạnh tường; Tại chỗ; Hẹn giờ\nKích thước: Omni Station: 14.63 x 19.06 x 18.28 in; Portable Deep Cleaner: 15.25 x 14.23x11.90 in",
+  "featured": false,
+  "images": [
+   "robot-hut-bui-eufy-omni-e28-109838-109838-1.webp",
+   "robot-hut-bui-eufy-omni-e28-109838-109838-2.webp",
+   "robot-hut-bui-eufy-omni-e28-109838-109838-3.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/robot-hut-bui-eufy-omni-e28-109838.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Camera EZVIZ C6N G1 8MP",
+  "price": 780000,
+  "desc": "Camera EZVIZ C6N G1 8MP là thiết bị cho nhà thông minh. Thông số chính: độ phân giải 8MP (3840 × 2160 px), góc xoay Xoay dọc 85°; Xoay ngang 350°, tầm nhìn đêm 10 mét ban đêm, kết nối Cổng Ethernet; Wi-Fi, lưu trữ Hỗ trợ thẻ nhớ, Lưu trữ đám mây.",
+  "specs": "Độ phân giải: 8MP (3840 × 2160 px)\nGóc xoay: Xoay dọc 85°; Xoay ngang 350°\nTầm nhìn đêm: 10 mét ban đêm\nKết nối: Cổng Ethernet; Wi-Fi\nLưu trữ: Hỗ trợ thẻ nhớ, Lưu trữ đám mây\nNguồn điện: DC5V / 2A, 8W\nỨng dụng: EZVIZ\nKích thước: 8.8 × 8.8 × 11.3 cm\nKhối lượng: 222 g",
+  "featured": false,
+  "images": [
+   "camera-ezviz-ip-wifi-hong-ngoai-c6n-g1-8mp-113622-1.webp",
+   "camera-ezviz-ip-wifi-hong-ngoai-c6n-g1-8mp-113622-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/camera-ezviz-ip-wifi-hong-ngoai-c6n-g1-8mp.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Camera Imou A52P 5MP",
+  "price": 550000,
+  "desc": "Camera Imou A52P 5MP là thiết bị cho nhà thông minh. Thông số chính: độ phân giải 5MP (2688 x 1664 px), tầm nhìn đêm Ban đêm: 10m (Hồng ngoại và ánh sáng ấm), kết nối Wi-Fi; Cổng Ethernet, lưu trữ Hỗ trợ thẻ nhớ, nguồn điện Nguồn cấp: DC5V/ 1A, công suất < 3.31W.",
+  "specs": "Độ phân giải: 5MP (2688 x 1664 px)\nGóc xoay: Hỗ trợ quay quét 355 độ theo chiều ngang; Từ -5 đến 80 độ theo chiều dọc\nTầm nhìn đêm: Ban đêm: 10m (Hồng ngoại và ánh sáng ấm)\nKết nối: Wi-Fi; Cổng Ethernet\nLưu trữ: Hỗ trợ thẻ nhớ\nNguồn điện: Nguồn cấp: DC5V/ 1A, công suất < 3.31W\nKích thước: 7.74× 7.74 × 10.81 cm\nKhối lượng: 197 g",
+  "featured": false,
+  "images": [
+   "camera-ip-hong-ngoai-khong-day-5mp-imou-ipc-a52p-87199-1.webp",
+   "camera-ip-hong-ngoai-khong-day-5mp-imou-ipc-a52p-87199-2.webp",
+   "camera-ip-hong-ngoai-khong-day-5mp-imou-ipc-a52p-87199-3.webp",
+   "camera-ip-hong-ngoai-khong-day-5mp-imou-ipc-a52p-87199-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/camera-ip-hong-ngoai-khong-day-5mp-imou-ipc-a52p.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Camera TP-Link Tapo C212",
+  "price": 390000,
+  "desc": "Camera TP-Link Tapo C212 là thiết bị cho nhà thông minh. Thông số chính: độ phân giải 3MP (2304 x 1296 px), góc xoay 360º theo chiều ngang và 114º theo chiều dọc, tầm nhìn đêm Ban đêm: 10m, kết nối Wi-Fi; Cổng Ethernet, lưu trữ Hỗ trợ thẻ nhớ, Lưu trữ đám mây.",
+  "specs": "Độ phân giải: 3MP (2304 x 1296 px)\nGóc xoay: 360º theo chiều ngang và 114º theo chiều dọc\nTầm nhìn đêm: Ban đêm: 10m\nKết nối: Wi-Fi; Cổng Ethernet\nLưu trữ: Hỗ trợ thẻ nhớ, Lưu trữ đám mây\nKích thước: 8.66 x 8.5 x 11.77 cm",
+  "featured": false,
+  "images": [
+   "camera-ip-tp-link-tapo-c212-wifi-360-hong-ngoai-3-mp-89086-1.webp",
+   "camera-ip-tp-link-tapo-c212-wifi-360-hong-ngoai-3-mp-89086-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/camera-ip-tp-link-tapo-c212-wifi-360-hong-ngoai-3-mp.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Camera ngoài trời EZVIZ H9C 10MP",
+  "price": 1410000,
+  "desc": "Camera ngoài trời EZVIZ H9C 10MP là thiết bị cho nhà thông minh. Thông số chính: độ phân giải 10MP (2880 x 1620 px) (5 + 5 MP), góc xoay Xoay ngang: 350°; Xoay dọc: 80°, tầm nhìn đêm Ban đêm: 30 m, kết nối Cổng Ethernet; Wi-Fi, lưu trữ Hỗ trợ thẻ nhớ, Lưu trữ đám mây.",
+  "specs": "Độ phân giải: 10MP (2880 x 1620 px) (5 + 5 MP)\nGóc xoay: Xoay ngang: 350°; Xoay dọc: 80°\nTầm nhìn đêm: Ban đêm: 30 m\nKết nối: Cổng Ethernet; Wi-Fi\nLưu trữ: Hỗ trợ thẻ nhớ, Lưu trữ đám mây\nNguồn điện: DC 12V / 1A\nỨng dụng: Ezviz\nKích thước: 14.5 x 11.6 x 14.2 cm\nKhối lượng: 668 g",
+  "featured": false,
+  "images": [
+   "camera-ezviz-h9c-10mp-ip-wifi-2-ong-kinh-ngoai-troi-78320-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/camera-ezviz-h9c-10mp-ip-wifi-2-ong-kinh-ngoai-troi.html"
+ },
+ {
+  "cat": "TM",
+  "name": "Máy lọc không khí Levoit Core 600S",
+  "price": 5890000,
+  "desc": "Máy lọc không khí Levoit Core 600S là thiết bị cho nhà thông minh. Thông số chính: diện tích 147m², lượng gió 693m3/h, độ ồn 26 dB, màng lọc Thô; Màng lọc HEPA H13; Bộ lọc than hoạt tính, ứng dụng VeSync.",
+  "specs": "Diện tích: 147m²\nLượng gió: 693m3/h\nĐộ ồn: 26 dB\nMàng lọc: Thô; Màng lọc HEPA H13; Bộ lọc than hoạt tính\nỨng dụng: VeSync\nCông suất: 70W\nKích thước: 30.48 x 30.48 x 33.02 cm\nKhối lượng: 9.718 kg",
+  "featured": false,
+  "images": [
+   "may-loc-khong-khi-levoit-core-600s-78476-1.webp",
+   "may-loc-khong-khi-levoit-core-600s-78476-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-loc-khong-khi-levoit-core-600s.html"
+ },
+ {
   "cat": "GM",
-  "image": "playstation-vr.webp",
-  "credit": "Evan-Amos",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-4-PSVR-Headset-Mk1-FL.jpg"
+  "name": "Sony PlayStation 5 Slim",
+  "price": 19990000,
+  "desc": "Sony PlayStation 5 Slim là thiết bị chơi game. Thông số chính: kích thước 358 × 96 × 216 mm, khối lượng 3.2 kg.",
+  "specs": "CPU: x86-64-AMD Ryzen ™ “Zen 2” 8 lõi / 16 luồng 3,5 GHz\nĐồ họa: Công cụ đồ họa dựa trên AMD Radeon™ RDNA 2 2,23 GHz (10,3 TFLOPS)\nBộ nhớ: Hệ thống: GDDR6 16GB 448GB/giây; Bộ nhớ SSD: 1TB 5,5 GB/giây (Thô)\nCổng kết nối: Cổng USB Type-C® (USB siêu tốc 10Gbps); Cổng USB Type-C® (USB tốc độ cao)\nKích thước: 358 × 96 × 216 mm\nKhối lượng: 3.2 kg",
+  "featured": false,
+  "images": [
+   "may-choi-game-sony-playstation-5-slim-70923-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-choi-game-sony-playstation-5-slim.html"
  },
  {
-  "title": "Raspberry Pi 4",
-  "name": "Raspberry Pi 4 Model B 4GB",
-  "price": 1690000,
-  "desc": "Máy tính một bo mạch, hai cổng micro HDMI, Gigabit Ethernet.",
-  "cat": "TM",
-  "image": "raspberry-pi-4.webp",
-  "credit": "Laserlicht",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg"
+  "cat": "GM",
+  "name": "ASUS ROG Xbox Ally X",
+  "price": 27490000,
+  "desc": "ASUS ROG Xbox Ally X là thiết bị chơi game. Thông số chính: độ phân giải 1920 x 1080 pixels (FullHD), pin 80WHrs, 4S1P, 4-cell Li-ion, đồ họa AMD Radeon™ Graphics, kích thước 29.0 x 12.1 x 2.75 ~ 5.09 cm, khối lượng 715 g.",
+  "specs": "Độ phân giải: 1920 x 1080 pixels (FullHD)\nPin: 80WHrs, 4S1P, 4-cell Li-ion\nCPU: 8 cores, 16 threads, xung nhịp 2.0GHz (tối đa 5.0GHz), cache 24MB\nĐồ họa: AMD Radeon™ Graphics\nKích thước: 29.0 x 12.1 x 2.75 ~ 5.09 cm\nKhối lượng: 715 g",
+  "featured": false,
+  "images": [
+   "rog-xbox-ally-x-111558-1.webp",
+   "rog-xbox-ally-x-111558-2.webp",
+   "rog-xbox-ally-x-111558-3.webp",
+   "rog-xbox-ally-x-111558-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/rog-xbox-ally-x.html"
  },
  {
-  "title": "Raspberry Pi",
-  "name": "Raspberry Pi",
-  "price": 1290000,
-  "desc": "Máy tính một bo mạch cho học tập và dự án điện tử.",
-  "cat": "TM",
-  "image": "raspberry-pi.webp",
-  "credit": "SimonWaldherr",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_1,_Pi_5,_Pi_400,_Pico_and_Zero_2_(cropped).jpg"
+  "cat": "GM",
+  "name": "MSI Claw 8 AI Plus",
+  "price": 28490000,
+  "desc": "MSI Claw 8 AI Plus là thiết bị chơi game. Thông số chính: độ phân giải 1920 x 1200 pixels (FullHD+), pin 6 cell 80 Whr, đồ họa Intel® Arc Graphics, kích thước 29.9 x 12.6 x 2.4 cm, khối lượng 795 g.",
+  "specs": "Độ phân giải: 1920 x 1200 pixels (FullHD+)\nPin: 6 cell 80 Whr\nCPU: Intel® Core™ Ultra 7 258V với 47 NPU TOPS (tổng 119 AI TOPS)\nĐồ họa: Intel® Arc Graphics\nCổng kết nối: 2 x Type-C (USB / DP / Thunderbolt™ 4) with PD charging; 1 x Mic-in/Headphone-out Combo Jack\nKích thước: 29.9 x 12.6 x 2.4 cm\nKhối lượng: 795 g",
+  "featured": false,
+  "images": [
+   "may-choi-game-msi-claw-8-ai-plus-a2vm-079vn-105601-1.webp",
+   "may-choi-game-msi-claw-8-ai-plus-a2vm-079vn-105601-2.webp",
+   "may-choi-game-msi-claw-8-ai-plus-a2vm-079vn-105601-3.webp",
+   "may-choi-game-msi-claw-8-ai-plus-a2vm-079vn-105601-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-choi-game-msi-claw-8-ai-plus-a2vm-079vn.html"
  },
  {
-  "title": "Arduino Uno",
-  "name": "Arduino Uno R3",
+  "cat": "GM",
+  "name": "MSI Claw A8",
+  "price": 25990000,
+  "desc": "MSI Claw A8 là thiết bị chơi game. Thông số chính: độ phân giải 1920 x 1200 pixels, pin 4 cell / 80 Whr, CPU AMD Ryzen™ Z2 Extreme, kích thước 299.5 x 126.2 x 24.0mm, khối lượng 765 g.",
+  "specs": "Độ phân giải: 1920 x 1200 pixels\nPin: 4 cell / 80 Whr\nCPU: AMD Ryzen™ Z2 Extreme\nKích thước: 299.5 x 126.2 x 24.0mm\nKhối lượng: 765 g",
+  "featured": false,
+  "images": [
+   "may-choi-game-msi-claw-a8-bz2em-115142-1.webp",
+   "may-choi-game-msi-claw-a8-bz2em-115142-2.webp",
+   "may-choi-game-msi-claw-a8-bz2em-115142-3.webp",
+   "may-choi-game-msi-claw-a8-bz2em-115142-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/may-choi-game-msi-claw-a8-bz2em.html"
+ },
+ {
+  "cat": "GM",
+  "name": "Tay cầm IINE Hecate L1261",
+  "price": 890000,
+  "desc": "Tay cầm IINE Hecate L1261 là thiết bị chơi game. Thông số chính: tương thích Switch, Switch 2, Android, iOS và PC/Steam, cổng kết nối Cổng 3.5 mm.",
+  "specs": "Tương thích: Switch, Switch 2, Android, iOS và PC/Steam\nCảm biến: Gyro 6 trục; Cảm biến Hall Effect; Cảm biến gia tốc (Accelerometer)\nCổng kết nối: Cổng 3.5 mm",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-iine-hecate-l1261-145477-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-iine-hecate-l1261.html"
+ },
+ {
+  "cat": "GM",
+  "name": "Tay cầm IINE Astraea L1260",
+  "price": 890000,
+  "desc": "Tay cầm IINE Astraea L1260 là thiết bị chơi game. Thông số chính: pin 600 mAh, cảm biến Chuyển động 6 trục, cổng kết nối Cổng tai nghe 3,5 mm.",
+  "specs": "Tương thích: Nintendo Switch, Switch 2, Android, iOS, PC/Steam\nPin: 600 mAh\nCảm biến: Chuyển động 6 trục\nCổng kết nối: Cổng tai nghe 3,5 mm",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-iine-astraea-l1260-transparent-145444-1.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-iine-astraea-l1260-transparent.html"
+ },
+ {
+  "cat": "GM",
+  "name": "Tay cầm IINE Athena L969",
+  "price": 569000,
+  "desc": "Tay cầm IINE Athena L969 là thiết bị chơi game. Thông số chính: tương thích Máy chơi game; Máy tính để bàn; Laptop, pin 1000 mAh, thời gian sạc 4giờ, kích thước 15.7 × 12.1 × 6.2 cm, khối lượng 225.1 g.",
+  "specs": "Tương thích: Máy chơi game; Máy tính để bàn; Laptop\nPin: 1000 mAh\nThời gian sạc: 4giờ\nKích thước: 15.7 × 12.1 × 6.2 cm\nKhối lượng: 225.1 g",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-iine-athena-l969-140050-1.webp",
+   "tay-cam-choi-game-iine-athena-l969-140050-2.webp",
+   "tay-cam-choi-game-iine-athena-l969-140050-3.webp",
+   "tay-cam-choi-game-iine-athena-l969-140050-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-iine-athena-l969.html"
+ },
+ {
+  "cat": "GM",
+  "name": "Tay cầm IINE Retro Chronos L1194",
   "price": 590000,
-  "desc": "Bo mạch vi điều khiển ATmega328P cho người mới học điện tử.",
-  "cat": "TM",
-  "image": "arduino-uno.webp",
-  "credit": "oomlout",
-  "license": "CC BY-SA 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_006.jpg"
+  "desc": "Tay cầm IINE Retro Chronos L1194 là thiết bị chơi game. Thông số chính: pin 600 mAh, thời gian sạc Khoảng 2 giờ, kích thước 124 x 65 x 21 mm, khối lượng 83 g.",
+  "specs": "Tương thích: Nintendo Switch, Nintendo Switch 2, PC/Steam, Android\nPin: 600 mAh\nThời gian sạc: Khoảng 2 giờ\nCảm biến: Cần analog Hall Effect; Cảm biến chuyển động 6 trục\nKích thước: 124 x 65 x 21 mm\nKhối lượng: 83 g",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-iine-palm-sized-retro-chronos-l1194-145355-1.webp",
+   "tay-cam-choi-game-iine-palm-sized-retro-chronos-l1194-145355-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-iine-palm-sized-retro-chronos-l1194.html"
  },
  {
-  "title": "Mac Mini",
-  "name": "Apple Mac mini",
-  "price": 14990000,
-  "desc": "Máy tính để bàn cỡ nhỏ, nhiều cổng kết nối.",
-  "cat": "TM",
-  "image": "mac-mini.webp",
-  "credit": "LoMit",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Apple_Mac_Mini_M4.svg"
+  "cat": "GM",
+  "name": "Tay cầm Dareu H101X",
+  "price": 470000,
+  "desc": "Tay cầm Dareu H101X là thiết bị chơi game. Thông số chính: pin 650 mAh, thời gian sạc Khoảng 2.5 tiếng, kích thước 160 x 105 x 62 mm, khối lượng 220 g.",
+  "specs": "Pin: 650 mAh\nThời gian sạc: Khoảng 2.5 tiếng\nKích thước: 160 x 105 x 62 mm\nKhối lượng: 220 g",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-dareu-h101x-77808-1.webp",
+   "tay-cam-choi-game-dareu-h101x-77808-2.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-dareu-h101x.html"
  },
  {
-  "title": "Mac Studio",
-  "name": "Apple Mac Studio",
-  "price": 49990000,
-  "desc": "Máy trạm nhỏ gọn cho dựng phim và đồ họa.",
-  "cat": "TM",
-  "image": "mac-studio.webp",
-  "credit": "Yasu ( talk )",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Mac_Studio_(2022)_front.jpg"
+  "cat": "GM",
+  "name": "Tay cầm Dareu H102",
+  "price": 440000,
+  "desc": "Tay cầm Dareu H102 là thiết bị chơi game. Thông số chính: pin 500 mAh, thời gian sạc 2 – 2.5 giờ, kích thước 205 ± 5g, khối lượng 14.7 x 10.3 x 6.2 cm.",
+  "specs": "Pin: 500 mAh\nThời gian sạc: 2 – 2.5 giờ\nKích thước: 205 ± 5g\nKhối lượng: 14.7 x 10.3 x 6.2 cm",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-dareu-h102-130100-1.webp",
+   "tay-cam-choi-game-dareu-h102-130100-2.webp",
+   "tay-cam-choi-game-dareu-h102-130100-3.webp",
+   "tay-cam-choi-game-dareu-h102-130100-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-dareu-h102.html"
  },
  {
-  "title": "Next Unit of Computing",
-  "name": "Intel NUC",
-  "price": 9990000,
-  "desc": "Máy tính mini lắp gọn sau màn hình.",
-  "cat": "TM",
-  "image": "next-unit-of-computing.webp",
-  "credit": "Laserlicht",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Intel_NUC8.jpg"
+  "cat": "GM",
+  "name": "Tay cầm Dareu H105",
+  "price": 570000,
+  "desc": "Tay cầm Dareu H105 là thiết bị chơi game. Thông số chính: pin 930 mAh, thời gian sạc Khoảng 3.5 tiếng, kích thước 156 x 113 x 65 mm, khối lượng 210 g.",
+  "specs": "Pin: 930 mAh\nThời gian sạc: Khoảng 3.5 tiếng\nKích thước: 156 x 113 x 65 mm\nKhối lượng: 210 g",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-dareu-h105-77773-1.webp",
+   "tay-cam-choi-game-dareu-h105-77773-2.webp",
+   "tay-cam-choi-game-dareu-h105-77773-3.webp",
+   "tay-cam-choi-game-dareu-h105-77773-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-dareu-h105.html"
  },
  {
-  "title": "Chromecast",
-  "name": "Google Chromecast",
-  "price": 990000,
-  "desc": "Chiếu nội dung từ điện thoại lên TV qua HDMI.",
-  "cat": "TM",
-  "image": "chromecast.webp",
-  "credit": "Y2kcrazyjoker4",
-  "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Collection_of_Chromecast_devices.jpg"
+  "cat": "GM",
+  "name": "Tay cầm Rapoo V610M",
+  "price": 690000,
+  "desc": "Tay cầm Rapoo V610M là thiết bị chơi game. Thông số chính: pin 1000 mAh; Thời lượng: 10 – 15 giờ, kích thước 15.41 × 10.61 × 5.98 cm, khối lượng 270 g.",
+  "specs": "Tương thích: PC, Nintendo Switch, smartphone, đi kèm giá đỡ điện thoại\nPin: 1000 mAh; Thời lượng: 10 – 15 giờ\nCảm biến: Hệ thống cảm biến chuyển động SIXAXIS (con quay hồi chuyển ba trục + gia tốc kế ba trục)\nCổng kết nối: 1 x Cổng USB Type-C® (USB tốc độ cao); 1 x Giắc cắm tai nghe âm thanh nổi; Các đầu sạc\nKích thước: 15.41 × 10.61 × 5.98 cm\nKhối lượng: 270 g",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-khong-day-rapoo-v610m-111291-1.webp",
+   "tay-cam-choi-game-khong-day-rapoo-v610m-111291-2.webp",
+   "tay-cam-choi-game-khong-day-rapoo-v610m-111291-3.webp",
+   "tay-cam-choi-game-khong-day-rapoo-v610m-111291-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-khong-day-rapoo-v610m.html"
  },
  {
-  "title": "AirTag",
-  "name": "Apple AirTag",
-  "price": 790000,
-  "desc": "Thẻ định vị đồ vật qua mạng Tìm.",
-  "cat": "TM",
-  "image": "airtag.webp",
-  "credit": "Apple",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Apple_AirTag.svg"
+  "cat": "GM",
+  "name": "Tay cầm Rapoo V600SE",
+  "price": 469000,
+  "desc": "Tay cầm Rapoo V600SE là thiết bị chơi game. Thông số chính: pin 5 - 7 tiếng.",
+  "specs": "Pin: 5 - 7 tiếng",
+  "featured": false,
+  "images": [
+   "tay-cam-choi-game-khong-day-rapoo-v600se-98168-1.webp",
+   "tay-cam-choi-game-khong-day-rapoo-v600se-98168-2.webp",
+   "tay-cam-choi-game-khong-day-rapoo-v600se-98168-3.webp",
+   "tay-cam-choi-game-khong-day-rapoo-v600se-98168-4.webp"
+  ],
+  "credit": "CellphoneS, bản quyền thuộc hãng sản xuất và cửa hàng",
+  "source": "https://cellphones.com.vn/tay-cam-choi-game-khong-day-rapoo-v600se.html"
  }
 ]

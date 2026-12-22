@@ -60,6 +60,33 @@ function query_with(array $current, array $changes): string
     return $merged ? '?' . http_build_query($merged) : '?';
 }
 
+function icon(string $name, int $size = 20): string
+{
+    static $paths = null;
+    $paths ??= require APP_ROOT . '/views/icons.php';
+    return '<svg class="icon" width="' . $size . '" height="' . $size . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . ($paths[$name] ?? $paths['box']) . '</svg>';
+}
+
+function category_icon(string $slug): string
+{
+    return [
+        'dien-thoai' => 'smartphone', 'laptop' => 'laptop', 'may-tinh-bang' => 'tablet', 'dong-ho-thong-minh' => 'watch',
+        'am-thanh' => 'headphones', 'may-anh' => 'camera', 'may-choi-game' => 'gamepad-2', 'nha-thong-minh' => 'house',
+    ][$slug] ?? 'box';
+}
+
+function spec_rows(?string $specs): array
+{
+    $rows = [];
+    foreach (preg_split('/\R/u', (string) $specs) ?: [] as $line) {
+        [$label, $value] = array_map('trim', explode(':', $line, 2)) + [1 => ''];
+        if ($label !== '' && $value !== '') {
+            $rows[] = [$label, $value];
+        }
+    }
+    return $rows;
+}
+
 function csrf_field(): string
 {
     return '<input type="hidden" name="_token" value="' . e(Volta\Core\Session::csrfToken()) . '">';

@@ -6,7 +6,7 @@ test('CH01 Trang chủ hiện danh mục và sản phẩm mới', async ({ page 
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText(/thiết bị điện\stử/);
   expect(await page.locator('.cats li').count()).toBeGreaterThanOrEqual(5);
-  await expect(page.locator('.grid .card')).toHaveCount(8);
+  await expect(page.locator('.latest .card')).toHaveCount(8);
 });
 
 test('CH02 Danh sách có phân trang', async ({ page }) => {
@@ -30,7 +30,7 @@ test('CH03 Tìm kiếm theo tên', async ({ page }) => {
 
 test('CH04 Lọc theo danh mục và khoảng giá', async ({ page }) => {
   await page.goto('/san-pham');
-  await page.getByLabel('Danh mục').selectOption('may-anh');
+  await page.getByLabel('Danh mục', { exact: true }).selectOption('may-anh');
   await page.getByLabel('Giá từ').fill('20.000.000');
   await page.getByLabel('Giá đến').fill('40.000.000');
   await page.getByRole('button', { name: 'Áp dụng' }).click();

@@ -1,10 +1,10 @@
 <h1>Tổng quan</h1>
 <dl class="figures">
-  <div><dt>Sản phẩm</dt><dd><?= number($products['total']) ?></dd><dd class="sub"><?= number($products['active']) ?> đang bán, <?= number($products['hidden']) ?> đang ẩn</dd></div>
-  <div><dt>Danh mục</dt><dd><?= count($categories) ?></dd><dd class="sub">đang dùng để phân loại</dd></div>
-  <div><dt>Tài khoản</dt><dd><?= number($users['total']) ?></dd><dd class="sub"><?= $users['admins'] ?> quản trị, <?= $users['staff'] ?> nhân viên, <?= $users['locked'] ?> bị khóa</dd></div>
-  <div><dt>Giá trị tồn kho</dt><dd><?= number(round($products['inventory_value'] / 1_000_000)) ?> tr</dd><dd class="sub"><?= number($products['units']) ?> sản phẩm trong kho</dd></div>
-  <div><dt>Sắp hết hàng</dt><dd><?= number($products['low_stock']) ?></dd><dd class="sub">trong đó <?= number($products['sold_out']) ?> đã hết</dd></div>
+  <div><dt><?= icon('package') ?>Sản phẩm</dt><dd><?= number($products['total']) ?></dd><dd class="sub"><?= number($products['active']) ?> đang bán, <?= number($products['hidden']) ?> đang ẩn</dd></div>
+  <div><dt><?= icon('tags') ?>Danh mục</dt><dd><?= count($categories) ?></dd><dd class="sub">đang dùng để phân loại</dd></div>
+  <div><dt><?= icon('users') ?>Tài khoản</dt><dd><?= number($users['total']) ?></dd><dd class="sub"><?= $users['admins'] ?> quản trị, <?= $users['staff'] ?> nhân viên, <?= $users['locked'] ?> bị khóa</dd></div>
+  <div><dt><?= icon('wallet') ?>Giá trị tồn kho</dt><dd><?= number(round($products['inventory_value'] / 1_000_000)) ?> tr</dd><dd class="sub"><?= number($products['units']) ?> sản phẩm trong kho</dd></div>
+  <div><dt><?= icon('triangle-alert') ?>Sắp hết hàng</dt><dd><?= number($products['low_stock']) ?></dd><dd class="sub">trong đó <?= number($products['sold_out']) ?> đã hết</dd></div>
 </dl>
 <div class="two">
   <section class="panel">

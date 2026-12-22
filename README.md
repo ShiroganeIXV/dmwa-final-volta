@@ -7,7 +7,7 @@ Bài cuối môn Deployment & Maintenance Web Apps. Ứng dụng PHP 8.3, MySQL 
 | Phân hệ | Chức năng |
 |---|---|
 | Khách hàng | Danh sách sản phẩm có phân trang, chi tiết sản phẩm, tìm theo tên, lọc theo danh mục và khoảng giá, sắp xếp theo giá và ngày cập nhật |
-| Nhân viên | Đăng nhập, quản lý sản phẩm, ảnh sản phẩm và danh mục, đổi mật khẩu; từ v1.1 xuất CSV và lọc sản phẩm sắp hết hàng |
+| Nhân viên | Đăng nhập, quản lý sản phẩm, ảnh sản phẩm và danh mục, đổi mật khẩu; từ v1.1 xuất CSV và lọc sản phẩm sắp hết hàng; từ v1.2 nhập thông số kỹ thuật và chọn sản phẩm bày ở trang chủ |
 | Quản trị viên | Toàn bộ quyền của nhân viên, thêm dashboard, tài khoản, phân quyền, nhật ký thao tác, thông tin hệ thống |
 
 ## 2. Cấu trúc thư mục
@@ -93,7 +93,7 @@ ufw allow 22/tcp && ufw allow 80/tcp && ufw allow 443/tcp && ufw enable
 
 | Việc | Lệnh |
 |---|---|
-| Lên phiên bản | `scripts/trien-khai.sh v1.1.0` |
+| Lên phiên bản | `scripts/trien-khai.sh v1.2.0` |
 | Quay về phiên bản trước | `scripts/rollback.sh` hoặc `scripts/rollback.sh v1.0.0` |
 | Sao lưu ngay | `scripts/sao-luu.sh` |
 | Phục hồi toàn bộ | `scripts/phuc-hoi.sh moi-nhat` |
@@ -130,7 +130,14 @@ bash tests/tai/chay.sh
 |---|---|
 | v1.0.0 | Đủ chức năng cửa hàng và quản trị |
 | v1.1.0 | Xuất danh sách sản phẩm ra CSV theo bộ lọc, đặt mức báo và thống kê sản phẩm sắp hết hàng |
+| v1.2.0 | Giao diện mới, thông số kỹ thuật và bộ ảnh cho từng sản phẩm, kệ hàng nổi bật ở trang chủ, danh mục mẫu 116 sản phẩm đang bán trên thị trường |
 
 ## 10. Ảnh sản phẩm
 
-Ảnh lấy từ Wikimedia Commons. Tác giả, giấy phép và đường dẫn gốc ghi trong `database/san-pham.json` và ở từng trang sản phẩm. Giá bán và tồn kho là dữ liệu mẫu.
+Ảnh, thông số và giá tham khảo lấy từ trang CellphoneS ngày 22/12/2026, chỉ dùng cho bài tập. Bản quyền ảnh thuộc hãng sản xuất và cửa hàng. Đường dẫn gốc ghi trong `database/san-pham.json` và ở từng trang sản phẩm. Tồn kho là số liệu mẫu.
+
+Bộ thu thập nằm ở `tools/du-lieu`, chạy lần lượt `tai-ve.py`, `loc-anh.py`, `tao-du-lieu.py` (cần Pillow, OpenCV). Máy chủ đã có dữ liệu cũ thì sao lưu rồi thay danh mục mẫu bằng lệnh sau; tài khoản và nhật ký được giữ:
+
+```bash
+docker compose --env-file ../.env exec -u www-data app php bin/nap-lai-san-pham.php --xac-nhan
+```
