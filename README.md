@@ -115,9 +115,13 @@ bash tests/tai/chay.sh
 
 `tests/tai/chay.sh` dựng một cụm riêng với 20.000 sản phẩm, đo 10, 50 và 100 người dùng ảo trong 60 giây ở hai trạng thái trước và sau tối ưu rồi tự dọn.
 
-## 8. CI/CD
+## 8. Quy trình tự động
 
-GitHub Actions (`.github/workflows/ci.yml`) kiểm tra cú pháp, build image, chạy cụm dịch vụ và toàn bộ kiểm thử Playwright cho mỗi lần đẩy mã và mỗi tag. Tag đã đạt CI được đưa lên máy chủ bằng `trien-khai.sh`.
+1. `scripts/kiem-tra.sh`: lấy đúng mã của một commit hoặc tag, dựng một cụm sạch, kiểm tra cú pháp, tạo bảng, nạp dữ liệu rồi chạy toàn bộ Playwright. Lệnh trả mã lỗi khác 0 nếu có bước không đạt.
+2. Gắn tag và đẩy lên GitHub.
+3. `scripts/trien-khai.sh <tag>` trên máy chủ: sao lưu, build, nâng cấp cơ sở dữ liệu, kiểm tra sức khỏe, tự quay về khi lỗi.
+
+`ops/github-actions/ci.yml` là bản GitHub Actions tương đương bước 1. Chép tệp này vào `.github/workflows/` để GitHub tự chạy mỗi lần đẩy mã.
 
 ## 9. Ảnh sản phẩm
 
