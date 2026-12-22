@@ -7,7 +7,7 @@ Bài cuối môn Deployment & Maintenance Web Apps. Ứng dụng PHP 8.3, MySQL 
 | Phân hệ | Chức năng |
 |---|---|
 | Khách hàng | Danh sách sản phẩm có phân trang, chi tiết sản phẩm, tìm theo tên, lọc theo danh mục và khoảng giá, sắp xếp theo giá và ngày cập nhật |
-| Nhân viên | Đăng nhập, quản lý sản phẩm, ảnh sản phẩm và danh mục, đổi mật khẩu |
+| Nhân viên | Đăng nhập, quản lý sản phẩm, ảnh sản phẩm và danh mục, đổi mật khẩu; từ v1.1 xuất CSV và lọc sản phẩm sắp hết hàng |
 | Quản trị viên | Toàn bộ quyền của nhân viên, thêm dashboard, tài khoản, phân quyền, nhật ký thao tác, thông tin hệ thống |
 
 ## 2. Cấu trúc thư mục
@@ -40,10 +40,11 @@ Mở http://localhost:8090. Trang quản trị ở `/quan-tri`, tài khoản m�
 
 Mã nguồn được gắn thẳng vào container nên sửa là thấy ngay. MySQL mở ở `127.0.0.1:33090`.
 
-Không muốn dùng `seed.php` thì nạp thẳng file mẫu:
+File SQL mẫu `database/volta-mau.sql` có đủ bảng và dữ liệu, mật khẩu mọi tài khoản là `Volta@2026`. Nạp vào cơ sở dữ liệu trống thay cho `migrate.php` và `seed.php`:
 
 ```bash
 docker compose exec -T db sh -c 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" volta' < database/volta-mau.sql
+docker compose exec app php bin/nap-anh-mau.php
 ```
 
 ## 4. Khác nhau giữa hai môi trường
@@ -77,10 +78,10 @@ docker compose --env-file ../.env exec -e SEED_PASSWORD="$(sed -n 's/^SEED_PASSW
 Cấu hình tên miền và HTTPS:
 
 ```bash
-certbot certonly --webroot -w /var/www/html -d ten-mien-cua-ban
-sed 's/TEN_MIEN/ten-mien-cua-ban/g' ops/nginx/volta.conf > /etc/nginx/sites-enabled/volta.conf
-nginx -t && systemctl reload nginx
+/opt/volta/ma-nguon/scripts/cau-hinh-ten-mien.sh ten-mien-cua-ban
 ```
+
+Script mở site HTTP, xin chứng chỉ Let's Encrypt, bật HTTPS và tự gỡ site nếu cấu hình nginx lỗi.
 
 Tường lửa chỉ mở SSH, HTTP và HTTPS:
 
@@ -123,6 +124,13 @@ bash tests/tai/chay.sh
 
 `ops/github-actions/ci.yml` là bản GitHub Actions tương đương bước 1. Chép tệp này vào `.github/workflows/` để GitHub tự chạy mỗi lần đẩy mã.
 
-## 9. Ảnh sản phẩm
+## 9. Lịch sử phiên bản
+
+| Phiên bản | Nội dung |
+|---|---|
+| v1.0.0 | Đủ chức năng cửa hàng và quản trị |
+| v1.1.0 | Xuất danh sách sản phẩm ra CSV theo bộ lọc, đặt mức báo và thống kê sản phẩm sắp hết hàng |
+
+## 10. Ảnh sản phẩm
 
 Ảnh lấy từ Wikimedia Commons. Tác giả, giấy phép và đường dẫn gốc ghi trong `database/san-pham.json` và ở từng trang sản phẩm. Giá bán và tồn kho là dữ liệu mẫu.
