@@ -1,0 +1,8 @@
+[Unit]
+Description=Giám sát tài nguyên và dịch vụ Volta (@TEN@)
+After=docker.service
+
+[Service]
+Type=oneshot
+Environment=VOLTA_HOME=@HOME@
+ExecStart=/bin/bash @HOME@/ma-nguon/scripts/giam-sat.sh

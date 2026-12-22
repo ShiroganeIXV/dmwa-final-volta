@@ -1,0 +1,9 @@
+[Unit]
+Description=Sao lưu cơ sở dữ liệu, ảnh và mã nguồn Volta (@TEN@)
+After=docker.service
+
+[Service]
+Type=oneshot
+Environment=VOLTA_HOME=@HOME@
+ExecStart=/bin/bash @HOME@/ma-nguon/scripts/sao-luu.sh
+Nice=10

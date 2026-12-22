@@ -1,0 +1,15 @@
+[Unit]
+Description=Khởi động cụm dịch vụ Volta (@TEN@)
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+Environment=VAR_DIR=@HOME@/var
+WorkingDirectory=@HOME@/ma-nguon
+ExecStart=/usr/bin/docker compose --env-file @HOME@/.env up -d --no-build
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=Sao lưu Volta lúc 02:00 hằng ngày theo giờ Việt Nam (@TEN@)
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 Asia/Ho_Chi_Minh
+Persistent=true
+
+[Install]
+WantedBy=timers.target
