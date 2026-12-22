@@ -11,7 +11,7 @@ bat_phien_ban() {
   fi
   compose up -d --wait db
   if [ "${2:-}" = nang-cap ]; then
-    compose run --rm --no-deps -T -e DB_ROOT_PASSWORD="$(doc_env DB_ROOT_PASSWORD)" app php bin/migrate.php
+    compose run --rm --no-deps -T -e DB_ROOT_PASSWORD="$(doc_env DB_ROOT_PASSWORD)" app php bin/migrate.php </dev/null
   fi
   compose up -d --no-build app web
   sed -i "s/^APP_VERSION=.*/APP_VERSION=$phien_ban/" "$TEP_ENV"

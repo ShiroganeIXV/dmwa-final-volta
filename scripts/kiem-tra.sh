@@ -30,7 +30,7 @@ docker compose exec -T -e DB_ROOT_PASSWORD app php bin/migrate.php
 docker compose exec -T -e SEED_PASSWORD app php bin/seed.php
 echo "[4/4] Kiểm thử Playwright tại http://localhost:$CONG"
 if [ -n "${LENH_KIEM_THU:-}" ]; then
-  bash -c "$LENH_KIEM_THU"
+  BASE_URL="http://localhost:$CONG" bash -c "$LENH_KIEM_THU"
 else
   cd tests/e2e
   npm ci --no-audit --no-fund --silent
