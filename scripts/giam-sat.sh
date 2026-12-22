@@ -26,7 +26,7 @@ do_cpu() {
 }
 
 main() {
-  local cpu ram disk web app db http truoc hien dv so ten
+  local cpu ram disk web app db http truoc hien dv so ten so_sp sp_truoc
   mkdir -p "$VAR_DIR"
   cpu="$(do_cpu)"
   ram="$(free | awk '/^Mem:/ {printf "%.1f", 100*($2-$7)/$2}')"
@@ -68,6 +68,14 @@ main() {
   if [ "$http" != 200 ]; then
     hien=loi
     canh_bao "SỰ CỐ: /health trả về mã $http"
+  fi
+  so_sp="$(mysql_root mysql -uroot -N -B -e "SELECT COUNT(*) FROM \`$(doc_env DB_NAME)\`.products" 2>/dev/null || true)"
+  if [[ "$so_sp" =~ ^[0-9]+$ ]]; then
+    sp_truoc="$(cat "$VAR_DIR/so-san-pham" 2>/dev/null || echo 0)"
+    if [ "$sp_truoc" -ge 10 ] && [ $((so_sp * 100)) -lt $((sp_truoc * 80)) ]; then
+      canh_bao "SỰ CỐ: số sản phẩm giảm đột ngột từ $sp_truoc xuống $so_sp, có thể bị xóa nhầm"
+    fi
+    echo "$so_sp" > "$VAR_DIR/so-san-pham"
   fi
   truoc="$(cat "$VAR_DIR/trang-thai" 2>/dev/null || echo tot)"
   if [ "$truoc" = loi ] && [ "$hien" = tot ]; then
