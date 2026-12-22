@@ -35,7 +35,7 @@ final class ImageService
         return self::store($upload['tmp']);
     }
 
-    public static function store(string $path): string
+    public static function store(string $path, ?string $name = null): string
     {
         $mime = (new \finfo(FILEINFO_MIME_TYPE))->file($path);
         $size = @getimagesize($path);
@@ -49,10 +49,15 @@ final class ImageService
         if (!$image) {
             throw new RuntimeException('Không đọc được ảnh này. Hãy chọn ảnh khác.');
         }
-        $name = bin2hex(random_bytes(12));
+        $name ??= bin2hex(random_bytes(12));
         self::write($image, $size[0], $size[1], 1000, "$name.webp");
         self::write($image, $size[0], $size[1], 400, "$name-nho.webp");
         return "$name.webp";
+    }
+
+    public static function storeSample(string $path): string
+    {
+        return self::store($path, substr(hash('sha256', basename($path)), 0, 24));
     }
 
     private static function write(\GdImage $source, int $width, int $height, int $limit, string $name): void

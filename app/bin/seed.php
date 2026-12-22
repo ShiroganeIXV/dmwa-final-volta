@@ -64,7 +64,7 @@ foreach ($items as $index => $item) {
          VALUES (?, ?, ?, ?, ?, ?, ?, ?, NOW() - INTERVAL $createdDays DAY, NOW() - INTERVAL $updatedMinutes MINUTE)",
         [$sku, $item['name'], ProductRepository::uniqueSlug($item['name']), $categoryIds[$item['cat']], $item['desc'], $item['price'], $stock, $index % 34 === 33 ? 'hidden' : 'active']
     );
-    ProductRepository::addImage($id, ImageService::store(DATABASE_DIR . '/seed-images/' . $item['image']), mb_substr($item['credit'] . ' (' . $item['license'] . ')', 0, 400), $item['source']);
+    ProductRepository::addImage($id, ImageService::storeSample(DATABASE_DIR . '/seed-images/' . $item['image']), mb_substr($item['credit'] . ' (' . $item['license'] . ')', 0, 400), $item['source']);
     if ($index % 2 === 0) {
         $author = $staff[$index % count($staff)];
         Db::run("INSERT INTO activity_logs (user_id, username, action, entity, entity_id, detail, ip, created_at) VALUES (?, ?, 'create', 'product', ?, ?, '127.0.0.1', NOW() - INTERVAL $createdDays DAY)", [$userIds[$author], $author, $id, "Thêm sản phẩm $sku {$item['name']}"]);

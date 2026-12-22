@@ -16,7 +16,7 @@ final class ProductRepository
         'gia-giam' => 'p.price DESC, p.id DESC',
     ];
 
-    private const LIST_COLUMNS = 'p.id, p.sku, p.name, p.slug, p.price, p.stock, p.status, p.created_at, p.updated_at,
+    private const LIST_COLUMNS = 'p.id, p.sku, p.name, p.slug, p.price, p.stock, p.low_stock_threshold, p.status, p.created_at, p.updated_at,
         c.name AS category_name, c.slug AS category_slug, i.file_name AS image';
 
     private const LIST_JOINS = 'FROM products p
@@ -48,6 +48,9 @@ final class ProductRepository
         } elseif (in_array($filters['status'] ?? '', ['active', 'hidden'], true)) {
             $where[] = 'p.status = ?';
             $params[] = $filters['status'];
+        }
+        if (!empty($filters['low_stock'])) {
+            $where[] = 'p.stock <= p.low_stock_threshold';
         }
         if (!empty($filters['category_id'])) {
             $where[] = 'p.category_id = ?';
@@ -116,16 +119,16 @@ final class ProductRepository
     public static function create(array $data): int
     {
         return Db::insert(
-            'INSERT INTO products (sku, name, slug, category_id, description, price, stock, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['status']]
+            'INSERT INTO products (sku, name, slug, category_id, description, price, stock, low_stock_threshold, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['low_stock_threshold'], $data['status']]
         );
     }
 
     public static function update(int $id, array $data): void
     {
         Db::run(
-            'UPDATE products SET sku = ?, name = ?, slug = ?, category_id = ?, description = ?, price = ?, stock = ?, status = ?, updated_at = NOW() WHERE id = ?',
-            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['status'], $id]
+            'UPDATE products SET sku = ?, name = ?, slug = ?, category_id = ?, description = ?, price = ?, stock = ?, low_stock_threshold = ?, status = ?, updated_at = NOW() WHERE id = ?',
+            [$data['sku'], $data['name'], $data['slug'], $data['category_id'], $data['description'], $data['price'], $data['stock'], $data['low_stock_threshold'], $data['status'], $id]
         );
     }
 
@@ -160,9 +163,23 @@ final class ProductRepository
         });
     }
 
+    public static function lowStock(int $limit): array
+    {
+        return Db::all('SELECT ' . self::LIST_COLUMNS . ' ' . self::LIST_JOINS . " WHERE p.stock <= p.low_stock_threshold ORDER BY p.stock, p.id LIMIT $limit");
+    }
+
+    public static function export(array $filters): \Generator
+    {
+        [$where, $params] = self::conditions($filters, false);
+        $statement = Db::run('SELECT ' . self::LIST_COLUMNS . ', p.description ' . self::LIST_JOINS . " $where ORDER BY p.sku", $params);
+        while ($row = $statement->fetch()) {
+            yield $row;
+        }
+    }
+
     public static function statistics(): array
     {
         return Db::one("SELECT COUNT(*) AS total, COALESCE(SUM(status = 'active'), 0) AS active, COALESCE(SUM(status = 'hidden'), 0) AS hidden,
-            COALESCE(SUM(stock = 0), 0) AS sold_out, COALESCE(SUM(stock), 0) AS units, COALESCE(SUM(price * stock), 0) AS inventory_value FROM products");
+            COALESCE(SUM(stock = 0), 0) AS sold_out, COALESCE(SUM(stock <= low_stock_threshold), 0) AS low_stock, COALESCE(SUM(stock), 0) AS units, COALESCE(SUM(price * stock), 0) AS inventory_value FROM products");
     }
 }

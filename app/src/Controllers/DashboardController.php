@@ -18,6 +18,7 @@ final class DashboardController
         View::render('admin/dashboard', [
             'title' => 'Tổng quan',
             'products' => ProductRepository::statistics(),
+            'lowStock' => ProductRepository::lowStock(8),
             'categories' => CategoryRepository::all(),
             'users' => UserRepository::statistics(),
             'system' => SystemInfo::collect(),

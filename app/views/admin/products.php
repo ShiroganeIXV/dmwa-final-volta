@@ -1,8 +1,9 @@
-<div class="head"><h1>Sản phẩm</h1><a class="btn" href="/quan-tri/san-pham/them">Thêm sản phẩm</a></div>
+<div class="head"><h1>Sản phẩm</h1><div class="head-actions"><a class="btn btn-plain" href="/quan-tri/san-pham/xuat-csv<?= e(query_with($query, [])) ?>">Xuất CSV</a><a class="btn" href="/quan-tri/san-pham/them">Thêm sản phẩm</a></div></div>
 <form class="toolbar" action="/quan-tri/san-pham">
   <input type="search" name="q" aria-label="Tìm sản phẩm" placeholder="Tên hoặc mã sản phẩm" value="<?= e($query['q']) ?>">
   <select name="danh-muc" aria-label="Danh mục"><option value="">Mọi danh mục</option><?php foreach ($categories as $row): ?><option value="<?= (int) $row['id'] ?>" <?= (string) $row['id'] === $query['danh-muc'] ? 'selected' : '' ?>><?= e($row['name']) ?></option><?php endforeach ?></select>
   <select name="trang-thai" aria-label="Trạng thái"><option value="">Mọi trạng thái</option><option value="active" <?= $query['trang-thai'] === 'active' ? 'selected' : '' ?>>Đang bán</option><option value="hidden" <?= $query['trang-thai'] === 'hidden' ? 'selected' : '' ?>>Đang ẩn</option></select>
+  <select name="ton-kho" aria-label="Tồn kho"><option value="">Mọi mức tồn kho</option><option value="sap-het" <?= $query['ton-kho'] === 'sap-het' ? 'selected' : '' ?>>Sắp hết hàng</option></select>
   <button class="btn">Tìm</button>
 </form>
 <p class="muted"><?= number($result['total']) ?> sản phẩm</p>
@@ -14,7 +15,7 @@
     <td class="nowrap"><?= e($row['sku']) ?></td>
     <td class="wide"><a href="/quan-tri/san-pham/<?= (int) $row['id'] ?>"><?= e($row['name']) ?></a></td>
     <td><?= e($row['category_name']) ?></td>
-    <td class="num nowrap"><?= money($row['price']) ?></td><td class="num"><?= number($row['stock']) ?></td>
+    <td class="num nowrap"><?= money($row['price']) ?></td><td class="num"><?php if ((int) $row['stock'] <= (int) $row['low_stock_threshold']): ?><span class="tag tag-low"><?= number($row['stock']) ?></span><?php else: ?><?= number($row['stock']) ?><?php endif ?></td>
     <td class="nowrap"><span class="tag <?= $row['status'] === 'active' ? 'tag-on' : 'tag-off' ?>"><?= $row['status'] === 'active' ? 'Đang bán' : 'Đang ẩn' ?></span></td>
     <td class="nowrap"><?= datetime($row['updated_at']) ?></td>
     <td><form method="post" action="/quan-tri/san-pham/<?= (int) $row['id'] ?>/xoa" data-confirm="Xóa <?= e($row['name']) ?>? Ảnh của sản phẩm cũng bị xóa."><?= csrf_field() ?><button class="linkish danger">Xóa</button></form></td>

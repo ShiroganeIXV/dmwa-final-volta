@@ -17,7 +17,10 @@ $id = (int) $product['id'];
     <?= $field(['name' => 'price', 'label' => 'Giá bán (đ)', 'type' => 'number', 'value' => $product['price'], 'attributes' => 'min="1000" step="1" required']) ?>
     <?= $field(['name' => 'stock', 'label' => 'Tồn kho', 'type' => 'number', 'value' => $product['stock'], 'attributes' => 'min="0" step="1" required']) ?>
   </div>
+  <div class="pair">
+  <?= $field(['name' => 'low_stock_threshold', 'label' => 'Báo sắp hết khi còn', 'type' => 'number', 'value' => $product['low_stock_threshold'], 'attributes' => 'min="0" step="1" required']) ?>
   <?= $field(['name' => 'status', 'label' => 'Trạng thái', 'type' => 'select', 'options' => ['active' => 'Đang bán', 'hidden' => 'Đang ẩn'], 'value' => $product['status']]) ?>
+  </div>
   <div class="field">
     <label for="images">Thêm ảnh</label>
     <input id="images" name="images[]" type="file" accept="image/jpeg,image/png,image/webp" multiple>

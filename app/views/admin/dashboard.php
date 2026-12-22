@@ -1,9 +1,10 @@
 <h1>Tổng quan</h1>
 <dl class="figures">
   <div><dt>Sản phẩm</dt><dd><?= number($products['total']) ?></dd><dd class="sub"><?= number($products['active']) ?> đang bán, <?= number($products['hidden']) ?> đang ẩn</dd></div>
-  <div><dt>Danh mục</dt><dd><?= count($categories) ?></dd><dd class="sub"><?= number($products['units']) ?> sản phẩm trong kho</dd></div>
+  <div><dt>Danh mục</dt><dd><?= count($categories) ?></dd><dd class="sub">đang dùng để phân loại</dd></div>
   <div><dt>Tài khoản</dt><dd><?= number($users['total']) ?></dd><dd class="sub"><?= $users['admins'] ?> quản trị, <?= $users['staff'] ?> nhân viên, <?= $users['locked'] ?> bị khóa</dd></div>
-  <div><dt>Giá trị tồn kho</dt><dd><?= number(round($products['inventory_value'] / 1_000_000)) ?> tr</dd><dd class="sub"><?= number($products['sold_out']) ?> sản phẩm hết hàng</dd></div>
+  <div><dt>Giá trị tồn kho</dt><dd><?= number(round($products['inventory_value'] / 1_000_000)) ?> tr</dd><dd class="sub"><?= number($products['units']) ?> sản phẩm trong kho</dd></div>
+  <div><dt>Sắp hết hàng</dt><dd><?= number($products['low_stock']) ?></dd><dd class="sub">trong đó <?= number($products['sold_out']) ?> đã hết</dd></div>
 </dl>
 <div class="two">
   <section class="panel">
@@ -30,4 +31,17 @@
     </dl>
   </section>
 </div>
+<section class="panel">
+  <h2>Sản phẩm sắp hết hàng</h2>
+  <?php if ($lowStock): ?>
+  <div class="scroll"><table>
+    <thead><tr><th>Mã</th><th>Tên sản phẩm</th><th>Danh mục</th><th class="num">Tồn kho</th><th class="num">Mức báo</th></tr></thead>
+    <tbody><?php foreach ($lowStock as $row): ?><tr>
+      <td class="nowrap"><?= e($row['sku']) ?></td><td class="wide"><a href="/quan-tri/san-pham/<?= (int) $row['id'] ?>"><?= e($row['name']) ?></a></td><td><?= e($row['category_name']) ?></td>
+      <td class="num"><span class="tag <?= (int) $row['stock'] === 0 ? 'tag-off' : 'tag-low' ?>"><?= (int) $row['stock'] === 0 ? 'Hết hàng' : number($row['stock']) ?></span></td><td class="num"><?= number($row['low_stock_threshold']) ?></td>
+    </tr><?php endforeach ?></tbody>
+  </table></div>
+  <p><a href="/quan-tri/san-pham?ton-kho=sap-het">Xem tất cả <?= number($products['low_stock']) ?> sản phẩm sắp hết</a></p>
+  <?php else: ?><p class="muted">Mọi sản phẩm đều trên mức báo.</p><?php endif ?>
+</section>
 <section class="panel"><h2>Thao tác gần đây</h2><?= Volta\Core\View::capture('admin/activity-table', ['items' => $activities]) ?><p><a href="/quan-tri/nhat-ky">Xem toàn bộ nhật ký</a></p></section>

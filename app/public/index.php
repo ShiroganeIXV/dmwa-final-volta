@@ -19,6 +19,7 @@ $router->add('GET', '/quan-tri/mat-khau', [AuthController::class, 'passwordForm'
 $router->add('POST', '/quan-tri/mat-khau', [AuthController::class, 'changePassword'], 'login');
 $router->add('GET', '/quan-tri', [DashboardController::class, 'index'], 'login');
 $router->add('GET', '/quan-tri/san-pham', [ProductController::class, 'index'], 'login');
+$router->add('GET', '/quan-tri/san-pham/xuat-csv', [ProductController::class, 'export'], 'login');
 $router->add('GET', '/quan-tri/san-pham/them', [ProductController::class, 'create'], 'login');
 $router->add('POST', '/quan-tri/san-pham/them', [ProductController::class, 'store'], 'login');
 $router->add('GET', '/quan-tri/san-pham/{id}', [ProductController::class, 'edit'], 'login');

@@ -12,7 +12,7 @@ use Volta\Services\ImageService;
 final class ProductController
 {
     private const PER_PAGE = 15;
-    private const BLANK = ['id' => 0, 'sku' => '', 'name' => '', 'category_id' => 0, 'description' => '', 'price' => '', 'stock' => '', 'status' => 'active'];
+    private const BLANK = ['id' => 0, 'sku' => '', 'name' => '', 'category_id' => 0, 'description' => '', 'price' => '', 'stock' => '', 'low_stock_threshold' => 10, 'status' => 'active'];
 
     public function index(): void
     {
@@ -31,13 +31,38 @@ final class ProductController
             'q' => mb_substr($input->raw('q'), 0, 100),
             'danh-muc' => ctype_digit($input->raw('danh-muc')) ? $input->raw('danh-muc') : '',
             'trang-thai' => in_array($input->raw('trang-thai'), ['active', 'hidden'], true) ? $input->raw('trang-thai') : '',
+            'ton-kho' => $input->raw('ton-kho') === 'sap-het' ? 'sap-het' : '',
             'sap-xep' => array_key_exists($input->raw('sap-xep'), ProductRepository::SORTS) ? $input->raw('sap-xep') : '',
         ];
     }
 
     public static function filters(array $query): array
     {
-        return ['q' => $query['q'], 'category_id' => $query['danh-muc'], 'status' => $query['trang-thai'], 'sort' => $query['sap-xep']];
+        return ['q' => $query['q'], 'category_id' => $query['danh-muc'], 'status' => $query['trang-thai'], 'low_stock' => $query['ton-kho'] !== '', 'sort' => $query['sap-xep']];
+    }
+
+    public function export(): void
+    {
+        $query = self::listQuery();
+        header('Content-Type: text/csv; charset=utf-8');
+        header('Content-Disposition: attachment; filename="san-pham-' . date('Ymd-His') . '.csv"');
+        $output = fopen('php://output', 'w');
+        fwrite($output, "\xEF\xBB\xBF");
+        fputcsv($output, ['Mã', 'Tên sản phẩm', 'Danh mục', 'Mô tả', 'Giá bán', 'Tồn kho', 'Mức báo sắp hết', 'Trạng thái', 'Ngày tạo', 'Ngày cập nhật'], ',', '"', '');
+        $count = 0;
+        foreach (ProductRepository::export(self::filters($query)) as $row) {
+            $cells = [$row['sku'], $row['name'], $row['category_name'], $row['description'], $row['price'], $row['stock'], $row['low_stock_threshold'], $row['status'] === 'active' ? 'Đang bán' : 'Đang ẩn', $row['created_at'], $row['updated_at']];
+            fputcsv($output, array_map(self::safeCell(...), $cells), ',', '"', '');
+            $count++;
+        }
+        fclose($output);
+        ActivityRepository::record('export', 'product', null, "Xuất $count sản phẩm ra CSV");
+    }
+
+    private static function safeCell(string|int $value): string
+    {
+        $text = (string) $value;
+        return preg_match('/^[=+\-@\t\r]/', $text) ? "'" . $text : $text;
     }
 
     public function create(): void
@@ -144,6 +169,7 @@ final class ProductController
             'description' => $input->text('description', 'mô tả', 10, 5000),
             'price' => $input->integer('price', 'giá bán', 1000, 2_000_000_000),
             'stock' => $input->integer('stock', 'tồn kho', 0, 1_000_000),
+            'low_stock_threshold' => $input->integer('low_stock_threshold', 'mức báo sắp hết', 0, 1_000_000),
             'status' => $input->choice('status', 'trạng thái', ['active', 'hidden']),
         ];
         if (!isset($input->errors['sku']) && !preg_match('/^[A-Z0-9-]+$/', $data['sku'])) {
@@ -174,7 +200,7 @@ final class ProductController
 
     private static function describeChanges(array $before, array $after, int $newImages): string
     {
-        $labels = ['sku' => 'mã', 'name' => 'tên', 'category_id' => 'danh mục', 'price' => 'giá', 'stock' => 'tồn kho', 'status' => 'trạng thái'];
+        $labels = ['sku' => 'mã', 'name' => 'tên', 'category_id' => 'danh mục', 'price' => 'giá', 'stock' => 'tồn kho', 'low_stock_threshold' => 'mức báo sắp hết', 'status' => 'trạng thái'];
         $changes = [];
         foreach ($labels as $field => $label) {
             if ((string) $before[$field] !== (string) $after[$field]) {
