@@ -2,6 +2,9 @@
 
 Bài cuối môn Deployment & Maintenance Web Apps. Ứng dụng PHP 8.3, MySQL 8.4, HTML, CSS và JavaScript thuần, đóng gói bằng Docker Compose, chạy sau nginx có HTTPS.
 
+- Website: https://volta-172-93-167-47.sslip.io
+- Trang quản trị: https://volta-172-93-167-47.sslip.io/quan-tri/dang-nhap
+
 ## 1. Chức năng
 
 | Phân hệ | Chức năng |
